@@ -1445,7 +1445,7 @@
     "product": "Ground Force Aero 300 Gi - Blue",
     "size": "A1L",
     "price": 79.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/ground-force-aero-300-gi-blue",
     "previous_price": 79.0
   },
@@ -6405,7 +6405,7 @@
     "product": "Balistico 4.0 Brazilian Jiu Jitsu Gi - 2024 edition",
     "size": "A2L / White",
     "price": 154.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/balistico-4-0-brazilian-jiu-jitsu-gi-2024-edition",
     "previous_price": 154.0
   },
@@ -13315,7 +13315,7 @@
     "product": "Atama Mundial 10 BJJ Gi",
     "size": "A4 / Blue",
     "price": 194.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/atama-mundial",
     "previous_price": 194.0
   },
@@ -15045,7 +15045,7 @@
     "product": "Ground Force Premium Gi",
     "size": "A3L / Black",
     "price": 99.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/ground-force-premium-gi",
     "previous_price": 99.0
   },
@@ -26715,7 +26715,7 @@
     "product": "Kingz Casual Rip Stop Gi Pant- Sage",
     "size": "A3",
     "price": 58.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kingz-casual-rip-stop-gi-pant-sage",
     "previous_price": 58.0
   },
@@ -29675,7 +29675,7 @@
     "product": "V2 Rashguard Try Hard Millenium Black Pink",
     "size": "M",
     "price": 44.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/v2-rashguard-try-hard-millenium-black-pink",
     "previous_price": 44.0
   },
@@ -30515,7 +30515,7 @@
     "product": "Rashguard Kingz Ranked Performance V3 Short Sleeve - Negro",
     "size": "M",
     "price": 50.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/rashguard-kingz-ranked-performance-v3-short-sleeve-negro",
     "previous_price": 50.0
   },
@@ -31345,7 +31345,7 @@
     "product": "Kimono BJJ (Gi) Maeda Red Label 3.0 verde militar - CINTURÓN BLANCO INCLUIDO",
     "size": "A1",
     "price": 85.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-maeda-red-label-3-0-verde-militar-cinturon-blanco-incluido",
     "previous_price": 85.0
   },
@@ -31975,7 +31975,7 @@
     "product": "Progress Academy Rashguard- Negro",
     "size": "S",
     "price": 40.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/progress-academy-rashguard-negro-copia",
     "previous_price": 40.0
   },
@@ -33125,7 +33125,7 @@
     "product": "Moya 24 Ranked Training Shorts- Morado",
     "size": "M",
     "price": 59.9,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/moya-24-ranked-training-shorts-morado",
     "previous_price": 59.9
   },
@@ -37545,7 +37545,7 @@
     "product": "Kimono BJJ (Gi) Kingz Kore V2- Negro-Con cinturón blanco incluido",
     "size": "A2L",
     "price": 85.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-kore-v2-negro-2024-edition",
     "previous_price": 85.0
   },
@@ -38645,7 +38645,7 @@
     "product": "Kingz Convertible Backpack 2.0- Verde",
     "size": "Default Title",
     "price": 110.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kingz-convertible-backpack-2-0-verde",
     "previous_price": 110.0
   },
@@ -39215,7 +39215,7 @@
     "product": "Meerkatsu Heavenly Obi V2.0- Morado",
     "size": "A1 / Morado",
     "price": 25.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/meerkatsu-heavenly-obi-v2-0-morado",
     "previous_price": 25.0
   },
@@ -40885,7 +40885,7 @@
     "product": "Kimono BJJ (Gi) Kingz Kore Youth 2.0. Negro con cinturón blanco",
     "size": "M0",
     "price": 70.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-kore-youth-2-0-negro-con-cinturon-blanco",
     "previous_price": 70.0
   },
@@ -41395,7 +41395,7 @@
     "product": "Kimono BJJ (Gi) Kingz Balístico 4.0 - Azul",
     "size": "A2H",
     "price": 150.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-balistico-4-0-azul",
     "previous_price": 150.0
   },
@@ -42815,7 +42815,7 @@
     "product": "Llavero Moskova- Marble White",
     "size": "Default Title",
     "price": 9.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/llavero-moskova-marble-white",
     "previous_price": 9.95
   },
@@ -43035,7 +43035,7 @@
     "product": "Esparadrapo Try Hard- Negro",
     "size": "Default Title",
     "price": 12.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/esparadrapo-try-hard-negro",
     "previous_price": 12.0
   },
@@ -45855,7 +45855,7 @@
     "product": "Kingz Convertible Backpack 2.0- Negro",
     "size": "Default Title",
     "price": 110.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kingz-convertible-backpack-2-0-negro",
     "previous_price": 110.0
   },
@@ -49955,7 +49955,7 @@
     "product": "Yokkao Sport Shirt Flame Zwart",
     "size": "M",
     "price": 29.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fightstyle.nl/products/yokkao-sport-shirt-flame-zwart",
     "previous_price": 29.95
   },
@@ -50295,7 +50295,7 @@
     "product": "Hayabusa MMA Shorts Mid-Thigh Apex Dusk Blue",
     "size": "S",
     "price": 59.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fightstyle.nl/products/hayabusa-mma-shorts-mid-thigh-apex-dusk-blue",
     "previous_price": 59.95
   },
@@ -52595,7 +52595,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "M / XS / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52615,7 +52615,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "M / S / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52655,7 +52655,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "M / L / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52675,7 +52675,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "M / XL / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52695,7 +52695,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "M / XXL / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52715,7 +52715,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "M / XXXL / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52735,7 +52735,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "L / XS / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52755,7 +52755,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "L / S / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52795,7 +52795,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "L / L / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52815,7 +52815,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "L / XL / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52835,7 +52835,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "L / XXL / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52855,7 +52855,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "L / XXXL / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52875,7 +52875,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "XL / XS / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52895,7 +52895,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "XL / S / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52935,7 +52935,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "XL / L / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52955,7 +52955,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "XL / XL / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52975,7 +52975,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "XL / XXL / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -52995,7 +52995,7 @@
     "product": "Instinct No-Gi Kit",
     "size": "XL / XXXL / Cream",
     "price": 82.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-no-gi-kit",
     "previous_price": 82.49
   },
@@ -53665,7 +53665,7 @@
     "product": "Instinct Rash Guard",
     "size": "Cream / M",
     "price": 41.24,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-rash-guard",
     "previous_price": 41.24
   },
@@ -53675,7 +53675,7 @@
     "product": "Instinct Rash Guard",
     "size": "Cream / L",
     "price": 41.24,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-rash-guard",
     "previous_price": 41.24
   },
@@ -53685,7 +53685,7 @@
     "product": "Instinct Rash Guard",
     "size": "Cream / XL",
     "price": 41.24,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/instinct-rash-guard",
     "previous_price": 41.24
   },
@@ -54565,7 +54565,7 @@
     "product": "Blacked Out No-Gi Bundle",
     "size": "XXXXL / Short Sleeve / Small",
     "price": 64.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/blacked-out-no-gi-bundle",
     "previous_price": 64.49
   },
@@ -54575,7 +54575,7 @@
     "product": "Blacked Out No-Gi Bundle",
     "size": "XXXXL / Short Sleeve / Medium",
     "price": 64.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/blacked-out-no-gi-bundle",
     "previous_price": 64.49
   },
@@ -54585,7 +54585,7 @@
     "product": "Blacked Out No-Gi Bundle",
     "size": "XXXXL / Short Sleeve / Large",
     "price": 64.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/blacked-out-no-gi-bundle",
     "previous_price": 64.49
   },
@@ -54595,7 +54595,7 @@
     "product": "Blacked Out No-Gi Bundle",
     "size": "XXXXL / Short Sleeve / X-Large",
     "price": 64.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/blacked-out-no-gi-bundle",
     "previous_price": 64.49
   },
@@ -54605,7 +54605,7 @@
     "product": "Blacked Out No-Gi Bundle",
     "size": "XXXXL / Short Sleeve / XX-Large",
     "price": 64.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/blacked-out-no-gi-bundle",
     "previous_price": 64.49
   },
@@ -54615,7 +54615,7 @@
     "product": "Blacked Out No-Gi Bundle",
     "size": "XXXXL / Short Sleeve / XXX-Large",
     "price": 64.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/blacked-out-no-gi-bundle",
     "previous_price": 64.49
   },
@@ -56625,7 +56625,7 @@
     "product": "Finest City Rash Guard",
     "size": "XL / White",
     "price": 37.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/finest-city-rash-guard",
     "previous_price": 37.49
   },
@@ -63525,7 +63525,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "XS / Short Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -63575,7 +63575,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "XS / Long Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -63625,7 +63625,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "S / Short Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -63675,7 +63675,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "S / Long Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -63725,7 +63725,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "M / Short Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -63775,7 +63775,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "M / Long Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -63825,7 +63825,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "L / Short Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -63875,7 +63875,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "L / Long Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -63925,7 +63925,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "XL / Short Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -63975,7 +63975,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "XL / Long Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -64025,7 +64025,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "XXL / Short Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -64075,7 +64075,7 @@
     "product": "Women's No-Gi Bundle",
     "size": "XXL / Long Sleeve / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-bundle",
     "previous_price": 67.49
   },
@@ -64835,7 +64835,7 @@
     "product": "Womens' Leggings and Sports Bra Bundle",
     "size": "M / XS",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-leggings-and-sports-bra-bundle",
     "previous_price": 67.49
   },
@@ -64845,7 +64845,7 @@
     "product": "Womens' Leggings and Sports Bra Bundle",
     "size": "M / S",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-leggings-and-sports-bra-bundle",
     "previous_price": 67.49
   },
@@ -64855,7 +64855,7 @@
     "product": "Womens' Leggings and Sports Bra Bundle",
     "size": "M / M",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-leggings-and-sports-bra-bundle",
     "previous_price": 67.49
   },
@@ -64865,7 +64865,7 @@
     "product": "Womens' Leggings and Sports Bra Bundle",
     "size": "M / L",
     "price": 67.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-leggings-and-sports-bra-bundle",
     "previous_price": 67.49
   },
@@ -66295,7 +66295,7 @@
     "product": "Women's No-Gi Leggings",
     "size": "M",
     "price": 37.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-no-gi-leggings",
     "previous_price": 37.49
   },
@@ -69815,7 +69815,7 @@
     "product": "Ninja Bundle",
     "size": "A0 / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69825,7 +69825,7 @@
     "product": "Ninja Bundle",
     "size": "A0H / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69835,7 +69835,7 @@
     "product": "Ninja Bundle",
     "size": "A1 / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69845,7 +69845,7 @@
     "product": "Ninja Bundle",
     "size": "A1H / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69855,7 +69855,7 @@
     "product": "Ninja Bundle",
     "size": "A1L / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69865,7 +69865,7 @@
     "product": "Ninja Bundle",
     "size": "A2 / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69875,7 +69875,7 @@
     "product": "Ninja Bundle",
     "size": "A2H / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69885,7 +69885,7 @@
     "product": "Ninja Bundle",
     "size": "A2L / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69895,7 +69895,7 @@
     "product": "Ninja Bundle",
     "size": "A3 / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69905,7 +69905,7 @@
     "product": "Ninja Bundle",
     "size": "A3H / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69915,7 +69915,7 @@
     "product": "Ninja Bundle",
     "size": "A3L / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69925,7 +69925,7 @@
     "product": "Ninja Bundle",
     "size": "A4 / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -69935,7 +69935,7 @@
     "product": "Ninja Bundle",
     "size": "A5 / XXXXL",
     "price": 193.48,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 193.48
   },
@@ -76695,7 +76695,7 @@
     "product": "Foundation Rash Guard",
     "size": "XXXXL / Black / Short Sleeve",
     "price": 32.24,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-rash-guard",
     "previous_price": 32.24
   },
@@ -77415,7 +77415,7 @@
     "product": "Aeroweave Ultralight Gi",
     "size": "A1 / Navy",
     "price": 100.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/aeroweave-ultralight-gi",
     "previous_price": 100.49
   },
@@ -79577,7 +79577,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79587,7 +79587,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79597,7 +79597,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79607,7 +79607,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79617,7 +79617,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79627,7 +79627,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79637,7 +79637,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79647,7 +79647,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79657,7 +79657,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79667,7 +79667,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79677,7 +79677,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79687,7 +79687,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79697,7 +79697,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79707,7 +79707,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79717,7 +79717,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79727,7 +79727,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79737,7 +79737,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79747,7 +79747,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79757,7 +79757,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79767,7 +79767,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79777,7 +79777,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79787,7 +79787,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79797,7 +79797,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79807,7 +79807,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79817,7 +79817,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79827,7 +79827,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79837,7 +79837,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79847,7 +79847,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79857,7 +79857,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79867,7 +79867,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79875,9 +79875,9 @@
     "product": "Kingz Slide Rash Guard",
     "size": "Green / XS",
     "price": 60.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79887,7 +79887,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79897,7 +79897,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79907,7 +79907,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79917,7 +79917,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79927,7 +79927,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79937,7 +79937,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gradient-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79947,7 +79947,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gradient-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79957,7 +79957,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gradient-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79967,7 +79967,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gradient-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79977,7 +79977,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gradient-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79987,7 +79987,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gradient-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -79997,7 +79997,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-brown-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80007,7 +80007,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-brown-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80017,7 +80017,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-brown-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80027,7 +80027,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-brown-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80037,7 +80037,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-brown-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80047,7 +80047,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-brown-radio-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80057,7 +80057,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80067,7 +80067,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80077,7 +80077,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80087,7 +80087,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80097,7 +80097,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80107,7 +80107,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80117,7 +80117,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80127,7 +80127,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80137,7 +80137,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80147,7 +80147,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80157,7 +80157,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80167,7 +80167,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80177,7 +80177,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80187,7 +80187,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80197,7 +80197,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80207,7 +80207,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80217,7 +80217,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80227,7 +80227,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80237,7 +80237,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80247,7 +80247,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80257,7 +80257,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80267,7 +80267,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80277,7 +80277,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80287,7 +80287,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-noise-wave-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80297,7 +80297,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-digital-camo-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80307,7 +80307,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-digital-camo-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80317,7 +80317,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-digital-camo-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80327,7 +80327,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-digital-camo-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80337,7 +80337,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-digital-camo-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80347,7 +80347,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-digital-camo-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80357,7 +80357,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80367,7 +80367,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80377,7 +80377,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80387,7 +80387,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80397,7 +80397,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80407,7 +80407,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80417,7 +80417,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80427,7 +80427,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80437,7 +80437,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80447,7 +80447,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80457,7 +80457,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80467,7 +80467,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-sky-blue-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80477,7 +80477,7 @@
     "price": 140.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80487,7 +80487,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80495,9 +80495,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Blue",
     "size": "Blue / A0L",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80507,7 +80507,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80517,7 +80517,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80525,9 +80525,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Blue",
     "size": "Blue / A1H",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80537,7 +80537,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80547,7 +80547,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80557,7 +80557,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80567,7 +80567,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80575,9 +80575,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Blue",
     "size": "Blue / A3L",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80587,7 +80587,7 @@
     "price": 140.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80597,7 +80597,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80607,7 +80607,7 @@
     "price": 140.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-blue",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80615,9 +80615,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - White",
     "size": "White / A00",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80627,7 +80627,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80635,9 +80635,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - White",
     "size": "White / A0L",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80647,7 +80647,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80655,9 +80655,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - White",
     "size": "White / A1L",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80665,9 +80665,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - White",
     "size": "White / A1H",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80677,7 +80677,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80687,7 +80687,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80695,9 +80695,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - White",
     "size": "White / A2H",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80707,7 +80707,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80715,9 +80715,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - White",
     "size": "White / A3L",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80725,9 +80725,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - White",
     "size": "White / A3H",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80737,7 +80737,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80747,7 +80747,7 @@
     "price": 140.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-white",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80755,9 +80755,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Black",
     "size": "Black / A00",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80765,9 +80765,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Black",
     "size": "Black / A0",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80775,9 +80775,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Black",
     "size": "Black / A0L",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80787,7 +80787,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80795,9 +80795,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Black",
     "size": "Black / A1L",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80805,9 +80805,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Black",
     "size": "Black / A1H",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80817,7 +80817,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80827,7 +80827,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80837,7 +80837,7 @@
     "price": 140.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80847,7 +80847,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80855,9 +80855,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Black",
     "size": "Black / A3L",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80865,9 +80865,9 @@
     "product": "Kingz The One V2 Sky Blue Gi - Black",
     "size": "Black / A3H",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80877,7 +80877,7 @@
     "price": 140.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80887,7 +80887,7 @@
     "price": 140.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-sky-blue-gi-black",
-    "previous_price": null
+    "previous_price": 140.0
   },
   {
     "shop": "Kingz Europe",
@@ -80895,9 +80895,9 @@
     "product": "Kingz Guava Rash Guard",
     "size": "Black / XS",
     "price": 60.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-guava-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80905,9 +80905,9 @@
     "product": "Kingz Guava Rash Guard",
     "size": "Black / S",
     "price": 60.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-guava-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80917,7 +80917,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-guava-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80927,7 +80927,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-guava-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80937,7 +80937,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-guava-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80947,7 +80947,7 @@
     "price": 60.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-guava-rash-guard",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80957,7 +80957,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-guava-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80967,7 +80967,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-guava-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80977,7 +80977,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-guava-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80987,7 +80987,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-guava-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -80997,7 +80997,7 @@
     "price": 60.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-guava-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -81007,7 +81007,7 @@
     "price": 60.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-guava-grappling-shorts",
-    "previous_price": null
+    "previous_price": 60.0
   },
   {
     "shop": "Kingz Europe",
@@ -81015,9 +81015,9 @@
     "product": "Kingz The One V2 Women's Gi Guava - White",
     "size": "White / F0",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81027,7 +81027,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81035,9 +81035,9 @@
     "product": "Kingz The One V2 Women's Gi Guava - White",
     "size": "White / F2",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81045,9 +81045,9 @@
     "product": "Kingz The One V2 Women's Gi Guava - White",
     "size": "White / F3",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81055,9 +81055,9 @@
     "product": "Kingz The One V2 Women's Gi Guava - White",
     "size": "White / F4",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81067,7 +81067,7 @@
     "price": 130.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81077,7 +81077,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81087,7 +81087,7 @@
     "price": 130.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81097,7 +81097,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81107,7 +81107,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81117,7 +81117,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81127,7 +81127,7 @@
     "price": 130.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81135,9 +81135,9 @@
     "product": "Kingz The One V2 Guava - White",
     "size": "White / A00",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81147,7 +81147,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81157,7 +81157,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81167,7 +81167,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81175,9 +81175,9 @@
     "product": "Kingz The One V2 Guava - White",
     "size": "White / A1L",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81185,9 +81185,9 @@
     "product": "Kingz The One V2 Guava - White",
     "size": "White / A1H",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81197,7 +81197,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81207,7 +81207,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81215,9 +81215,9 @@
     "product": "Kingz The One V2 Guava - White",
     "size": "White / A2H",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81227,7 +81227,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81235,9 +81235,9 @@
     "product": "Kingz The One V2 Guava - White",
     "size": "White / A3L",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81245,9 +81245,9 @@
     "product": "Kingz The One V2 Guava - White",
     "size": "White / A3H",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81257,7 +81257,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81267,7 +81267,7 @@
     "price": 130.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-white",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81277,7 +81277,7 @@
     "price": 130.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81285,9 +81285,9 @@
     "product": "Kingz The One V2 Guava - Black",
     "size": "Black / A0",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81297,7 +81297,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81307,7 +81307,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81317,7 +81317,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81325,9 +81325,9 @@
     "product": "Kingz The One V2 Guava - Black",
     "size": "Black / A1H",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81337,7 +81337,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81347,7 +81347,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81355,9 +81355,9 @@
     "product": "Kingz The One V2 Guava - Black",
     "size": "Black / A2H",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81367,7 +81367,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81375,9 +81375,9 @@
     "product": "Kingz The One V2 Guava - Black",
     "size": "Black / A3L",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81385,9 +81385,9 @@
     "product": "Kingz The One V2 Guava - Black",
     "size": "Black / A3H",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81395,9 +81395,9 @@
     "product": "Kingz The One V2 Guava - Black",
     "size": "Black / A4",
     "price": 130.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81407,7 +81407,7 @@
     "price": 130.0,
     "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -81845,7 +81845,7 @@
     "product": "Born to Rule Jiu Jitsu Gi",
     "size": "Black / A3",
     "price": 160.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/born-to-rule-jiu-jitsu-gi",
     "previous_price": 160.0
   },
@@ -81885,7 +81885,7 @@
     "product": "Born to Rule Jiu Jitsu Gi",
     "size": "Black / A5",
     "price": 160.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/born-to-rule-jiu-jitsu-gi",
     "previous_price": 160.0
   },
@@ -83615,7 +83615,7 @@
     "product": "Kingz Comp V6 Youth BJJ Gi - Blue",
     "size": "Blue / M00",
     "price": 89.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/comp-v6-youth-jiu-jitsu-gi-blue",
     "previous_price": 89.95
   },
@@ -84325,7 +84325,7 @@
     "product": "Kingz Kore V2 Men's Hoodie",
     "size": "Brown / M",
     "price": 60.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-v2-hoodie",
     "previous_price": 60.0
   },
@@ -84365,7 +84365,7 @@
     "product": "Kingz Kore V2 Men's Hoodie",
     "size": "Latte / XS",
     "price": 60.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-v2-hoodie",
     "previous_price": 60.0
   },
@@ -84415,7 +84415,7 @@
     "product": "Kingz Kore V2 Men's Hoodie",
     "size": "Latte / XXL",
     "price": 60.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-v2-hoodie",
     "previous_price": 60.0
   },
@@ -84565,7 +84565,7 @@
     "product": "Kingz Kore V2 Men's Crewneck",
     "size": "Oliver / M",
     "price": 55.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-v2-crewneck",
     "previous_price": 55.0
   },
@@ -85565,7 +85565,7 @@
     "product": "Kingz No Days Off Men's Zip Up Hoodie",
     "size": "S / Black",
     "price": 60.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/no-days-off-zip-up-hoodie",
     "previous_price": 60.0
   },
@@ -86905,7 +86905,7 @@
     "product": "Kingz Comp 450 V6 Women's BJJ Gi - White",
     "size": "F2 / White",
     "price": 90.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v6-womens-gi-white",
     "previous_price": 90.0
   },
@@ -87115,7 +87115,7 @@
     "product": "Kingz Classic 3.0 Men's BJJ Gi - Blue",
     "size": "A0",
     "price": 110.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/classic-2-0-jiu-jitsu-gi-blue",
     "previous_price": 110.0
   },
@@ -87905,7 +87905,7 @@
     "product": "Kingz Always Hunting Men's Grappling Shorts",
     "size": "S / Green/Camo",
     "price": 55.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/always-hunting-shorts",
     "previous_price": 55.0
   },
@@ -88195,7 +88195,7 @@
     "product": "Kingz MI-K Roots Men's BJJ Gi",
     "size": "A1 / White",
     "price": 160.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-mik-roots-gi",
     "previous_price": 160.0
   },
@@ -88265,7 +88265,7 @@
     "product": "Kingz MI-K Roots Men's BJJ Gi",
     "size": "A2 / Blue",
     "price": 160.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-mik-roots-gi",
     "previous_price": 160.0
   },
@@ -88315,7 +88315,7 @@
     "product": "Kingz MI-K Roots Men's BJJ Gi",
     "size": "A3 / White",
     "price": 160.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-mik-roots-gi",
     "previous_price": 160.0
   },
@@ -89265,7 +89265,7 @@
     "product": "Kingz Gentle Art Men's Tee",
     "size": "XXL / Grey",
     "price": 30.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/gentle-art-tee",
     "previous_price": 30.0
   },
@@ -91655,7 +91655,7 @@
     "product": "Kingz Gold Label V2 Youth BJJ Belt - Black Stripe",
     "size": "M4 / Grey/Black",
     "price": 14.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-kids-belt-black-stripe",
     "previous_price": 14.0
   },
@@ -91815,7 +91815,7 @@
     "product": "Kingz Gold Label V2 Youth BJJ Belt - White Stripe",
     "size": "M0 / Grey/White",
     "price": 15.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-kids-belt-white-stripe-1",
     "previous_price": 15.0
   },
@@ -91855,7 +91855,7 @@
     "product": "Kingz Gold Label V2 Youth BJJ Belt - White Stripe",
     "size": "M1 / Grey/White",
     "price": 15.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-kids-belt-white-stripe-1",
     "previous_price": 15.0
   },
@@ -91895,7 +91895,7 @@
     "product": "Kingz Gold Label V2 Youth BJJ Belt - White Stripe",
     "size": "M2 / Grey/White",
     "price": 15.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-kids-belt-white-stripe-1",
     "previous_price": 15.0
   },
@@ -93165,7 +93165,7 @@
     "product": "Kingz Nano 3.0 Terra Limited Edition Men's BJJ Gi",
     "size": "A2 / White",
     "price": 120.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/nano-3-0-terra-limited-edition-jiu-jitsu-gi",
     "previous_price": 120.0
   },
@@ -93175,7 +93175,7 @@
     "product": "Kingz Nano 3.0 Terra Limited Edition Men's BJJ Gi",
     "size": "A2 / Black",
     "price": 120.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/nano-3-0-terra-limited-edition-jiu-jitsu-gi",
     "previous_price": 120.0
   },
@@ -94865,7 +94865,7 @@
     "product": "Kingz Ultralight 2.0 Men's BJJ Gi - Black Out Limited Edition",
     "size": "A2 / Black",
     "price": 150.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/ultralight-2-0-jiu-jitsu-gi-black-out-limited-edition",
     "previous_price": 150.0
   },
@@ -95355,7 +95355,7 @@
     "product": "Kingz Casual Men's Gi Shorts - Khaki",
     "size": "A1 / Khaki",
     "price": 45.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/casual-gi-shorts-tan",
     "previous_price": 45.0
   },
@@ -95365,7 +95365,7 @@
     "product": "Kingz Casual Men's Gi Shorts - Khaki",
     "size": "A2 / Khaki",
     "price": 45.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/casual-gi-shorts-tan",
     "previous_price": 45.0
   },
@@ -95475,7 +95475,7 @@
     "product": "Kingz Casual Rip Stop Men's Gi Pants - Black",
     "size": "A2 / Black",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-casual-rip-stop-gi-pant-black",
     "previous_price": 60.0
   },
@@ -95515,7 +95515,7 @@
     "product": "Kingz Casual Rip Stop Men's Gi Pants - Black",
     "size": "A4 / Black",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-casual-rip-stop-gi-pant-black",
     "previous_price": 60.0
   },
@@ -96795,7 +96795,7 @@
     "product": "Kingz Trooper Youth Rashguard",
     "size": "XS / Black/Green",
     "price": 45.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/trooper-youth-rashguard",
     "previous_price": 45.0
   },
@@ -97195,7 +97195,7 @@
     "product": "Kore Women's Tee",
     "size": "S / Natural",
     "price": 25.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-womens-tee",
     "previous_price": 25.0
   },
@@ -98495,7 +98495,7 @@
     "product": "Kingz Kore V2 Men's BJJ Gi - Blue",
     "size": "A2H / Blue",
     "price": 85.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kore-v2-jiu-jitsu-gi-blue-2024-edition",
     "previous_price": 85.0
   },
@@ -98945,7 +98945,7 @@
     "product": "Kingz Patchwork Men's Grappling Shorts",
     "size": "XS / Black/Patchwork",
     "price": 50.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/patchwork-shorts",
     "previous_price": 50.0
   },
@@ -99075,7 +99075,7 @@
     "product": "Kingz Gold Label V2 BJJ Belts",
     "size": "A0 / White",
     "price": 18.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-bjj-belts",
     "previous_price": 18.0
   },
@@ -99135,7 +99135,7 @@
     "product": "Kingz Gold Label V2 BJJ Belts",
     "size": "A1 / White",
     "price": 18.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-bjj-belts",
     "previous_price": 18.0
   },
@@ -99145,7 +99145,7 @@
     "product": "Kingz Gold Label V2 BJJ Belts",
     "size": "A1 / Blue",
     "price": 18.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-bjj-belts",
     "previous_price": 18.0
   },
@@ -99195,7 +99195,7 @@
     "product": "Kingz Gold Label V2 BJJ Belts",
     "size": "A2 / White",
     "price": 18.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-bjj-belts",
     "previous_price": 18.0
   },
@@ -99255,7 +99255,7 @@
     "product": "Kingz Gold Label V2 BJJ Belts",
     "size": "A3 / White",
     "price": 18.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-bjj-belts",
     "previous_price": 18.0
   },
@@ -99315,7 +99315,7 @@
     "product": "Kingz Gold Label V2 BJJ Belts",
     "size": "A4 / White",
     "price": 18.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-bjj-belts",
     "previous_price": 18.0
   },
@@ -99375,7 +99375,7 @@
     "product": "Kingz Gold Label V2 BJJ Belts",
     "size": "A5 / White",
     "price": 18.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-bjj-belts",
     "previous_price": 18.0
   },
@@ -99775,7 +99775,7 @@
     "product": "Kingz Galaxy Men's Grappling Shorts",
     "size": "XL / Black/Galaxy",
     "price": 55.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/galaxy-shorts",
     "previous_price": 55.0
   },
@@ -101045,7 +101045,7 @@
     "product": "Kingz Sport 2.0 Men's BJJ Gi - Blue",
     "size": "A4 / Blue",
     "price": 100.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/sport-jiu-jitsu-gi-black-copy",
     "previous_price": 100.0
   },
@@ -102825,7 +102825,7 @@
     "product": "Kingz Casual Men's Gi Pants - Light Denim",
     "size": "A1 / Light Denim",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/casual-rip-stop-gi-pant-light-denim",
     "previous_price": 60.0
   },
@@ -102845,7 +102845,7 @@
     "product": "Kingz Casual Men's Gi Pants - Light Denim",
     "size": "A2 / Light Denim",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/casual-rip-stop-gi-pant-light-denim",
     "previous_price": 60.0
   },
@@ -103065,7 +103065,7 @@
     "product": "Kingz Casual Rip Stop Men's Gi Pants - Khaki",
     "size": "A1 / Khaki",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/casual-rip-stop-gi-pant-khaki",
     "previous_price": 60.0
   },
@@ -103085,7 +103085,7 @@
     "product": "Kingz Casual Rip Stop Men's Gi Pants - Khaki",
     "size": "A2 / Khaki",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/casual-rip-stop-gi-pant-khaki",
     "previous_price": 60.0
   },
@@ -103105,7 +103105,7 @@
     "product": "Kingz Casual Rip Stop Men's Gi Pants - Khaki",
     "size": "A3 / Khaki",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/casual-rip-stop-gi-pant-khaki",
     "previous_price": 60.0
   },
@@ -103665,7 +103665,7 @@
     "product": "Kingz Canvas Men's Jacket",
     "size": "Black / L",
     "price": 90.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/canvas-jacket",
     "previous_price": 90.0
   },
@@ -103675,7 +103675,7 @@
     "product": "Kingz Canvas Men's Jacket",
     "size": "Black / XL",
     "price": 90.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/canvas-jacket",
     "previous_price": 90.0
   },
@@ -105305,7 +105305,7 @@
     "product": "Kingz Absolute Premium BJJ Belt",
     "size": "A2 / Blue",
     "price": 30.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-performance-belt",
     "previous_price": 30.0
   },
@@ -105315,7 +105315,7 @@
     "product": "Kingz Absolute Premium BJJ Belt",
     "size": "A2 / Purple",
     "price": 30.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-performance-belt",
     "previous_price": 30.0
   },
@@ -105335,7 +105335,7 @@
     "product": "Kingz Absolute Premium BJJ Belt",
     "size": "A2 / Black",
     "price": 30.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-performance-belt",
     "previous_price": 30.0
   },
@@ -105355,7 +105355,7 @@
     "product": "Kingz Absolute Premium BJJ Belt",
     "size": "A3 / Blue",
     "price": 30.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-performance-belt",
     "previous_price": 30.0
   },
@@ -105365,7 +105365,7 @@
     "product": "Kingz Absolute Premium BJJ Belt",
     "size": "A3 / Purple",
     "price": 30.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-performance-belt",
     "previous_price": 30.0
   },
@@ -105375,7 +105375,7 @@
     "product": "Kingz Absolute Premium BJJ Belt",
     "size": "A3 / Brown",
     "price": 30.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-performance-belt",
     "previous_price": 30.0
   },
@@ -106235,7 +106235,7 @@
     "product": "Kingz Gold Label V2 Youth BJJ Belt - Solid Color",
     "size": "M2 / White",
     "price": 15.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-kids-belt-solid-color",
     "previous_price": 15.0
   },
@@ -106295,7 +106295,7 @@
     "product": "Kingz Gold Label V2 Youth BJJ Belt - Solid Color",
     "size": "M3 / Grey",
     "price": 15.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-kids-belt-solid-color",
     "previous_price": 15.0
   },
@@ -106465,7 +106465,7 @@
     "product": "Kingz Casual Men's Gi Shorts",
     "size": "A1 / Black",
     "price": 45.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-casual-gi-shorts",
     "previous_price": 45.0
   },
@@ -106475,7 +106475,7 @@
     "product": "Kingz Casual Men's Gi Shorts",
     "size": "A1 / Military Green",
     "price": 45.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-casual-gi-shorts",
     "previous_price": 45.0
   },
@@ -106485,7 +106485,7 @@
     "product": "Kingz Casual Men's Gi Shorts",
     "size": "A2 / Black",
     "price": 45.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-casual-gi-shorts",
     "previous_price": 45.0
   },
@@ -106495,7 +106495,7 @@
     "product": "Kingz Casual Men's Gi Shorts",
     "size": "A2 / Military Green",
     "price": 45.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-casual-gi-shorts",
     "previous_price": 45.0
   },
@@ -106505,7 +106505,7 @@
     "product": "Kingz Casual Men's Gi Shorts",
     "size": "A3 / Black",
     "price": 45.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-casual-gi-shorts",
     "previous_price": 45.0
   },
@@ -107715,7 +107715,7 @@
     "product": "Kingz Casual Rip Stop Men's Gi Pants - Military Green",
     "size": "A2 / Military Green",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-casual-rip-stop-gi-pant",
     "previous_price": 60.0
   },
@@ -122935,7 +122935,7 @@
     "product": "Elevate Your Journey Shirt Navy",
     "size": "XL",
     "price": 19.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/elevate-your-journey-shirt-navy",
     "previous_price": 19.95
   },
@@ -123305,7 +123305,7 @@
     "product": "Baseline 2.0 Long Sleeve Rashguard White",
     "size": "M",
     "price": 39.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/baseline-2-0-long-sleeve-rashguard-white",
     "previous_price": 39.95
   },
@@ -125215,7 +125215,7 @@
     "product": "We Defy Ripstop BJJ Gi Military Green",
     "size": "A3",
     "price": 136.47,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/we-defy-ripstop-bjj-gi-military-green",
     "previous_price": 136.47
   },
@@ -128135,7 +128135,7 @@
     "product": "SEKAI 3.0 BJJ Gi Black Grey",
     "size": "A2L",
     "price": 129.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/sekai-3-0-bjj-gi-black-grey",
     "previous_price": 129.95
   },
@@ -128425,7 +128425,7 @@
     "product": "Iconic Jiu Jitsu Shirt Black",
     "size": "L",
     "price": 19.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/iconic-jiu-jitsu-shirt-black",
     "previous_price": 19.95
   },
@@ -130905,7 +130905,7 @@
     "product": "Yakedo Standard Long Sleeve Rashguard Black",
     "size": "XS",
     "price": 49.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/yakedo-standard-long-sleeve-rashguard-black",
     "previous_price": 49.95
   },
@@ -131735,7 +131735,7 @@
     "product": "Elevate Your Journey Shirt Blue",
     "size": "XL",
     "price": 19.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/elevate-your-journey-shirt-blue",
     "previous_price": 19.95
   },
@@ -140835,7 +140835,7 @@
     "product": "Mizuno Olympic Judo Gi White",
     "size": "2.5",
     "price": 249.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/mizuno-olympic-judo-gi-white",
     "previous_price": 249.95
   },
@@ -143805,7 +143805,7 @@
     "product": "We Defy Core T-Shirt Black",
     "size": "L",
     "price": 30.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/wedefy-core-t-shirt-black",
     "previous_price": 30.0
   },
@@ -153365,7 +153365,7 @@
     "product": "Furry Beast Keychains",
     "size": "Crocodile",
     "price": 7.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/fuji-furry-beast-keychains",
     "previous_price": 7.95
   },
@@ -160685,7 +160685,7 @@
     "product": "Ippon Gear IJF Legends 2 Judo Pants Blue",
     "size": "1",
     "price": 69.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/ippon-gear-ijf-legends-2-judo-pants-blue",
     "previous_price": 69.95
   },
@@ -160855,7 +160855,7 @@
     "product": "Ippon Gear IJF Legends 2 Judo Pants White",
     "size": "3.5",
     "price": 69.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/ippon-gear-ijf-legends-judo-pants-white",
     "previous_price": 69.95
   },
@@ -171705,7 +171705,7 @@
     "product": "USA Judo Single Weave Gi 2.0 White",
     "size": "3",
     "price": 69.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/usa-judo-single-weave-gi-2-0-white",
     "previous_price": 69.95
   },
@@ -187507,7 +187507,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187517,7 +187517,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187527,7 +187527,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187537,7 +187537,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187547,7 +187547,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187557,7 +187557,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187567,7 +187567,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187577,7 +187577,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187587,7 +187587,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187597,7 +187597,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-groen-bruin",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187607,7 +187607,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187617,7 +187617,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187627,7 +187627,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187637,7 +187637,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187647,7 +187647,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187657,7 +187657,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187667,7 +187667,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187677,7 +187677,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187687,7 +187687,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -187697,7 +187697,7 @@
     "price": 129.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-talon-boksschoenen-unisex-zwart",
-    "previous_price": 169.0
+    "previous_price": 129.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -191125,7 +191125,7 @@
     "product": "Flow - Challenge Bokshandschoenen - Echt Leer - Blauw",
     "size": "16 oz",
     "price": 119.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/flow-challenge-bokshandschoenen-echt-leer-blauw",
     "previous_price": 119.95
   },
@@ -192255,7 +192255,7 @@
     "product": "Hayabusa S4 Bokshandschoenen - Echt Leer - Bruin",
     "size": "16 oz",
     "price": 99.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/hayabusa-s4-bokshandschoenen-echt-leer-bruin",
     "previous_price": 99.99
   },
@@ -200085,7 +200085,7 @@
     "product": "Twins Special BGVL 3 Bokshandschoenen - Echt Leer - Zwart",
     "size": "14 oz",
     "price": 189.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/twins-bokshandschoenen-bgvl-3-echt-leer-zwart",
     "previous_price": 189.95
   },
@@ -200135,7 +200135,7 @@
     "product": "Twins Special BGVL 3 Bokshandschoenen - Echt Leer - Zwart / wijnrood",
     "size": "10 oz",
     "price": 189.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/twins-bokshandschoenen-bgvl-3-echt-leer-zwart-wijnrood",
     "previous_price": 189.95
   },
@@ -200577,7 +200577,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-wit-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200587,7 +200587,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-wit-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200597,7 +200597,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-wit-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200607,7 +200607,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-wit-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200617,7 +200617,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-wit-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200627,7 +200627,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-wit-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200637,7 +200637,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200647,7 +200647,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200657,7 +200657,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200667,7 +200667,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200677,7 +200677,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200687,7 +200687,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-goud",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200697,7 +200697,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-grijs",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200707,7 +200707,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-grijs",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200717,7 +200717,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-grijs",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200727,7 +200727,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-grijs",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200737,7 +200737,7 @@
     "price": 99.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-grijs",
-    "previous_price": 149.0
+    "previous_price": 99.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200747,7 +200747,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-blauw",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200757,7 +200757,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-blauw",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200767,7 +200767,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-blauw",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200777,7 +200777,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-blauw",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200787,7 +200787,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-blauw",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200797,7 +200797,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-blauw",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200807,7 +200807,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-donkerrood-grijs",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200837,7 +200837,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-rood",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200847,7 +200847,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-rood",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200857,7 +200857,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-rood",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200867,7 +200867,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-rood",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200877,7 +200877,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-rood",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200887,7 +200887,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-wit",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200897,7 +200897,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-wit",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200907,7 +200907,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-wit",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200917,7 +200917,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-wit",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200927,7 +200927,7 @@
     "price": 89.0,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-wit",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200937,7 +200937,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-wit",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200947,7 +200947,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-wit",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -200957,7 +200957,7 @@
     "price": 89.0,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-pro-boksschoenen-wit",
-    "previous_price": 139.0
+    "previous_price": 89.0
   },
   {
     "shop": "Kickboxing-shop.nl",
@@ -201645,7 +201645,7 @@
     "product": "Fairtex HW2 Handwraps - Blauw",
     "size": "Default Title",
     "price": 17.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/fairtex-hw2-handwraps-blauw",
     "previous_price": 17.0
   },
@@ -205275,16 +205275,6 @@
     "product": "Booster Scheenbeschermers - Bangkok Series 1 - Zwart / Goud",
     "size": "M",
     "price": 74.95,
-    "in_stock": false,
-    "url": "https://kickboxing-shop.nl/products/booster-scheenbeschermers-bangkok-series-1-zwart-wit",
-    "previous_price": 74.95
-  },
-  {
-    "shop": "Kickboxing-shop.nl",
-    "brand": "Booster",
-    "product": "Booster Scheenbeschermers - Bangkok Series 1 - Zwart / Goud",
-    "size": "L",
-    "price": 74.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-scheenbeschermers-bangkok-series-1-zwart-wit",
     "previous_price": 74.95
@@ -205293,6 +205283,16 @@
     "shop": "Kickboxing-shop.nl",
     "brand": "Booster",
     "product": "Booster Scheenbeschermers - Bangkok Series 1 - Zwart / Goud",
+    "size": "L",
+    "price": 74.95,
+    "in_stock": true,
+    "url": "https://kickboxing-shop.nl/products/booster-scheenbeschermers-bangkok-series-1-zwart-wit",
+    "previous_price": 74.95
+  },
+  {
+    "shop": "Kickboxing-shop.nl",
+    "brand": "Booster",
+    "product": "Booster Scheenbeschermers - Bangkok Series 1 - Zwart / Goud",
     "size": "XL",
     "price": 74.95,
     "in_stock": true,
@@ -205424,7 +205424,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 1 - Zwart",
     "size": "38",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-1-zwart",
     "previous_price": 89.95
@@ -205434,7 +205434,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 1 - Zwart",
     "size": "39",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-1-zwart",
     "previous_price": 89.95
@@ -205444,7 +205444,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 1 - Zwart",
     "size": "40",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-1-zwart",
     "previous_price": 89.95
@@ -205454,7 +205454,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 1 - Zwart",
     "size": "41",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-1-zwart",
     "previous_price": 89.95
@@ -205464,7 +205464,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 1 - Zwart",
     "size": "42",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-1-zwart",
     "previous_price": 89.95
@@ -205474,7 +205474,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 1 - Zwart",
     "size": "43",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-1-zwart",
     "previous_price": 89.95
@@ -205484,7 +205484,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 1 - Zwart",
     "size": "44",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-1-zwart",
     "previous_price": 89.95
@@ -205494,7 +205494,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 1 - Zwart",
     "size": "45",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-1-zwart",
     "previous_price": 89.95
@@ -205504,7 +205504,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 1 - Zwart",
     "size": "46",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-1-zwart",
     "previous_price": 89.95
@@ -205514,7 +205514,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 2 - Grijs",
     "size": "38",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-2-grijs",
     "previous_price": 89.95
@@ -205524,7 +205524,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 2 - Grijs",
     "size": "39",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-2-grijs",
     "previous_price": 89.95
@@ -205534,7 +205534,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 2 - Grijs",
     "size": "40",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-2-grijs",
     "previous_price": 89.95
@@ -205544,7 +205544,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 2 - Grijs",
     "size": "41",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-2-grijs",
     "previous_price": 89.95
@@ -205554,7 +205554,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 2 - Grijs",
     "size": "42",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-2-grijs",
     "previous_price": 89.95
@@ -205564,7 +205564,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 2 - Grijs",
     "size": "43",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-2-grijs",
     "previous_price": 89.95
@@ -205574,7 +205574,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 2 - Grijs",
     "size": "44",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-2-grijs",
     "previous_price": 89.95
@@ -205584,7 +205584,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 2 - Grijs",
     "size": "45",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-2-grijs",
     "previous_price": 89.95
@@ -205594,7 +205594,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 2 - Grijs",
     "size": "46",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-2-grijs",
     "previous_price": 89.95
@@ -205604,7 +205604,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 3 - Wit",
     "size": "38",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-3-wit",
     "previous_price": 89.95
@@ -205614,7 +205614,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 3 - Wit",
     "size": "39",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-3-wit",
     "previous_price": 89.95
@@ -205624,7 +205624,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 3 - Wit",
     "size": "40",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-3-wit",
     "previous_price": 89.95
@@ -205634,7 +205634,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 3 - Wit",
     "size": "41",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-3-wit",
     "previous_price": 89.95
@@ -205644,7 +205644,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 3 - Wit",
     "size": "42",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-3-wit",
     "previous_price": 89.95
@@ -205654,7 +205654,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 3 - Wit",
     "size": "43",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-3-wit",
     "previous_price": 89.95
@@ -205664,7 +205664,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 3 - Wit",
     "size": "44",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-3-wit",
     "previous_price": 89.95
@@ -205674,7 +205674,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 3 - Wit",
     "size": "45",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-3-wit",
     "previous_price": 89.95
@@ -205684,7 +205684,7 @@
     "brand": "Booster",
     "product": "Booster Bokschoenen - Rapid Strike Pro series 3 - Wit",
     "size": "46",
-    "price": 89.95,
+    "price": 139.95,
     "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokschoenen-rapid-strike-pro-series-3-wit",
     "previous_price": 89.95
@@ -205695,7 +205695,7 @@
     "product": "Fairtex X Booster Scheenbeschermers - FXB SG - Zwart/Grijs",
     "size": "S",
     "price": 124.94,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-x-fairtex-scheenbeschermers-fxb-sg-zwart-grijs",
     "previous_price": 124.94
   },
@@ -205705,7 +205705,7 @@
     "product": "Fairtex X Booster Scheenbeschermers - FXB SG - Zwart/Grijs",
     "size": "M",
     "price": 124.94,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-x-fairtex-scheenbeschermers-fxb-sg-zwart-grijs",
     "previous_price": 124.94
   },
@@ -206875,7 +206875,7 @@
     "product": "Booster Bokshandschoenen voor kinderen - Combat series 1 - Zwart/Goud",
     "size": "6 oz",
     "price": 43.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokshandschoenen-voor-kinderen-combat-series-1-zwart-goud",
     "previous_price": 43.95
   },
@@ -206885,7 +206885,7 @@
     "product": "Booster Bokshandschoenen voor kinderen - Combat series 1 - Zwart/Goud",
     "size": "8 oz",
     "price": 43.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-bokshandschoenen-voor-kinderen-combat-series-1-zwart-goud",
     "previous_price": 43.95
   },
@@ -206985,7 +206985,7 @@
     "product": "Booster Scheenbeschermers voor kinderen – Combat Series 1 - Zwart/Goud",
     "size": "S",
     "price": 39.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-scheenbeschermers-voor-kinderen-combat-series-1-zwart-goud",
     "previous_price": 39.95
   },
@@ -208035,7 +208035,7 @@
     "product": "Booster Scheenbeschermers - Bangkok Series 5 - Zwart / Zwart",
     "size": "L",
     "price": 74.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/booster-scheenbeschermers-bangkok-series-5-zwart-zwart",
     "previous_price": 74.95
   },
@@ -208127,16 +208127,6 @@
     "price": 99.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-boksschoenen-contender-beige/",
-    "previous_price": 99.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Boksschoenen Contender Black/Grey",
-    "size": "42",
-    "price": 99.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-boksschoenen-contender-black-grey/",
     "previous_price": 99.95
   },
   {
@@ -208394,16 +208384,6 @@
     "brand": "Venum",
     "product": "Venum Amazonia Reborn Muay Thai Short Black/Grey",
     "size": "xl",
-    "price": 64.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-amazonia-reborn-muay-thai-short-black-grey/",
-    "previous_price": 64.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Amazonia Reborn Muay Thai Short Black/Grey",
-    "size": "xxl",
     "price": 64.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-amazonia-reborn-muay-thai-short-black-grey/",
@@ -208724,16 +208704,6 @@
     "brand": "Venum",
     "product": "Venum Crimson Viper 2.0 Muay Thai Short Black/Grey",
     "size": "m",
-    "price": 69.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-crimson-viper-2-0-muay-thai-short-black-grey/",
-    "previous_price": 69.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Crimson Viper 2.0 Muay Thai Short Black/Grey",
-    "size": "xxl",
     "price": 69.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-crimson-viper-2-0-muay-thai-short-black-grey/",
@@ -210793,6 +210763,16 @@
     "shop": "OLB Sports",
     "brand": "Fairtex",
     "product": "Fairtex Scheenbeschermer FXB SG Black/Pink",
+    "size": "s",
+    "price": 124.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/fairtex-scheenbeschermer-fxb-sg-black-pink/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Fairtex",
+    "product": "Fairtex Scheenbeschermer FXB SG Black/Pink",
     "size": "m",
     "price": 124.95,
     "in_stock": true,
@@ -211408,6 +211388,16 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-scheenbeschermers-performance-black-red/",
     "previous_price": 159.99
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Gear Bokshandschoenen Performance Velcro White V2",
+    "size": "14oz",
+    "price": 184.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-gear-bokshandschoenen-performance-velcro-white-v2/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -213662,16 +213652,6 @@
   {
     "shop": "OLB Sports",
     "brand": "Venum",
-    "product": "Venum Pads Light Focus Black/Gold",
-    "size": "One Size",
-    "price": 49.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-pads-light-focus-black-gold/",
-    "previous_price": 49.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
     "product": "Venum UFC Authentic T-Shirt Black",
     "size": "m",
     "price": 34.95,
@@ -215637,7 +215617,7 @@
     "price": 17.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/hayabusa-perfect-stretch-hand-wraps-red/",
-    "previous_price": null
+    "previous_price": 17.99
   },
   {
     "shop": "OLB Sports",
@@ -215717,7 +215697,7 @@
     "price": 27.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/hayabusa-elite-quick-wraps-black/",
-    "previous_price": null
+    "previous_price": 27.99
   },
   {
     "shop": "OLB Sports",
@@ -216947,7 +216927,7 @@
     "price": 119.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-bokshandschoenen-pro-bgl-vx-3-grey/",
-    "previous_price": null
+    "previous_price": 119.95
   },
   {
     "shop": "OLB Sports",
@@ -218052,6 +218032,16 @@
   {
     "shop": "OLB Sports",
     "brand": "Joya",
+    "product": "Joya Gear Kickboks Set Strike Grey",
+    "size": "One Size",
+    "price": 0.0,
+    "in_stock": false,
+    "url": "https://olbsports.nl/product/joya-gear-kickboks-set-strike-grey/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
     "product": "Joya Gear Kickboks Set Strike Black/White",
     "size": "One Size",
     "price": 0.0,
@@ -218494,16 +218484,6 @@
     "brand": "Adidas",
     "product": "Adidas Boksschoenen Box Hog Classic Black/White",
     "size": "44",
-    "price": 74.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/adidas-boksschoenen-box-hog-classic-black-white/",
-    "previous_price": 74.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Adidas",
-    "product": "Adidas Boksschoenen Box Hog Classic Black/White",
-    "size": "46",
     "price": 74.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/adidas-boksschoenen-box-hog-classic-black-white/",
@@ -219057,7 +219037,7 @@
     "price": 49.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-elite-mma-short-black/",
-    "previous_price": null
+    "previous_price": 49.95
   },
   {
     "shop": "OLB Sports",
@@ -221012,16 +220992,6 @@
   {
     "shop": "OLB Sports",
     "brand": "Adidas",
-    "product": "Adidas Binnenhandschoenen Speed Padded  black/black",
-    "size": "xl",
-    "price": 14.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/adidas-binnenhandschoenen-speed-padded-black-black/",
-    "previous_price": 14.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Adidas",
     "product": "Adidas Binnenhandschoenen Speed Gel  black/black",
     "size": "s-m",
     "price": 24.95,
@@ -221048,16 +221018,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/adidas-pro-mexican-double-end-ball-18cm/",
     "previous_price": 79.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "SmellWell",
-    "product": "SmellWell Bokshandschoenen Verfrisser Active XL &#8211; Strap Black",
-    "size": "One Size",
-    "price": 21.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/smellwell-bokshandschoenen-verfrisser-active-xl-strap-black/",
-    "previous_price": 21.95
   },
   {
     "shop": "OLB Sports",
@@ -223132,16 +223092,6 @@
   {
     "shop": "OLB Sports",
     "brand": "Joya",
-    "product": "Joya Kickboks Set Camo V2 Goud",
-    "size": "One Size",
-    "price": 0.0,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-kickboks-set-camo-v2-goud/",
-    "previous_price": 0.0
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
     "product": "Joya Kickboks Set Camo V2 Rood",
     "size": "One Size",
     "price": 0.0,
@@ -223871,6 +223821,16 @@
   },
   {
     "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster Boksschoenen BFG Rapid Strike Pro Series 1 Black",
+    "size": "39",
+    "price": 139.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-boksschoenen-bfg-rapid-strike-pro-series-1-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
     "brand": "King",
     "product": "King Pro Boxing Boksbroek KPB Apex Pro 2 White",
     "size": "s",
@@ -223988,16 +223948,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-bokshandschoenen-contender-1-5-ivory-gold/",
     "previous_price": 49.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Bokshandschoenen Mike Tyson Replica Black/White",
-    "size": "12oz",
-    "price": 69.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-bokshandschoenen-mike-tyson-replica-black-white/",
-    "previous_price": 69.95
   },
   {
     "shop": "OLB Sports",
@@ -226631,16 +226581,6 @@
   },
   {
     "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Kickboksbroek Camo V2 Goud",
-    "size": "m",
-    "price": 39.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-kickboksbroek-camo-v2-goud/",
-    "previous_price": 39.95
-  },
-  {
-    "shop": "OLB Sports",
     "brand": "XXL",
     "product": "XXL Nutrition Pulse Short Pro Marl Grey",
     "size": "xs",
@@ -227917,16 +227857,6 @@
     "price": 44.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-mma-handschoenen-essential-black-gold/",
-    "previous_price": 44.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Gear MMA Handschoenen Essential Black",
-    "size": "s",
-    "price": 44.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-gear-mma-handschoenen-essential-black/",
     "previous_price": 44.95
   },
   {
@@ -229294,16 +229224,6 @@
     "brand": "Joya",
     "product": "Joya Bokshandschoen Falcon White/Gold",
     "size": "14oz",
-    "price": 99.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-bokshandschoen-falcon-white-gold/",
-    "previous_price": null
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Bokshandschoen Falcon White/Gold",
-    "size": "16oz",
     "price": 99.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-bokshandschoen-falcon-white-gold/",
@@ -232427,7 +232347,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-kickboksbroek-essential-zwart-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -232437,7 +232357,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-kickboksbroek-essential-zwart-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -233938,16 +233858,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-bandage-float-like-a-butterfly/",
     "previous_price": 12.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "1916",
-    "product": "1916 Sporttas Youth Fighter Blue",
-    "size": "One Size",
-    "price": 34.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/1916-sporttas-youth-fighter-blue/",
-    "previous_price": 34.95
   },
   {
     "shop": "OLB Sports",
@@ -236173,6 +236083,46 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Shirt Camo V2 Zwart",
+    "size": "xl",
+    "price": 24.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-shirt-camo-v2-zwart/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Shirt Camo V2 Zwart",
+    "size": "128",
+    "price": 24.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-shirt-camo-v2-zwart/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Shirt Camo V2 Zwart",
+    "size": "140",
+    "price": 24.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-shirt-camo-v2-zwart/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Shirt Camo V2 Zwart",
+    "size": "164",
+    "price": 24.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-shirt-camo-v2-zwart/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Shirt Camo V2 Zwart",
     "size": "152",
     "price": 24.95,
     "in_stock": true,
@@ -236198,6 +236148,16 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-shirt-camo-v2-zwart/",
     "previous_price": 24.95
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Shirt Camo V2 Zwart",
+    "size": "s",
+    "price": 24.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-shirt-camo-v2-zwart/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -237807,7 +237767,7 @@
     "price": 34.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-bokshandschoen-butterfly-roze/",
-    "previous_price": null
+    "previous_price": 34.95
   },
   {
     "shop": "OLB Sports",
@@ -237837,7 +237797,7 @@
     "price": 34.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-bokshandschoen-butterfly-roze/",
-    "previous_price": null
+    "previous_price": 34.95
   },
   {
     "shop": "OLB Sports",
@@ -238004,16 +237964,6 @@
     "brand": "1916",
     "product": "1916 Fight Gear Legend Bandage Zwart/Wit",
     "size": "350cm",
-    "price": 10.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/1916-fight-gear-legend-bandage-zwart-wit/",
-    "previous_price": 10.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "1916",
-    "product": "1916 Fight Gear Legend Bandage Zwart/Wit",
-    "size": "450cm",
     "price": 10.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/1916-fight-gear-legend-bandage-zwart-wit/",
@@ -238948,16 +238898,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/makura-toka-pro-gebitsbeschermer-zwart/",
     "previous_price": 12.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "1916",
-    "product": "1916 Heren Tok Standaard Zwart",
-    "size": "s",
-    "price": 14.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/1916-heren-tok-standaard-zwart/",
-    "previous_price": 14.99
   },
   {
     "shop": "OLB Sports",
@@ -240487,7 +240427,7 @@
     "price": 129.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/zware-ophangbeugel-bokszak/",
-    "previous_price": null
+    "previous_price": 129.95
   },
   {
     "shop": "OLB Sports",
@@ -241473,28 +241413,8 @@
     "shop": "OLB Sports",
     "brand": "Essimo",
     "product": "Essimo Judopak Koka",
-    "size": "100cm",
-    "price": 36.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/essimo-judopak-koka/",
-    "previous_price": 36.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Essimo",
-    "product": "Essimo Judopak Koka",
     "size": "120cm",
-    "price": 36.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/essimo-judopak-koka/",
-    "previous_price": 36.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Essimo",
-    "product": "Essimo Judopak Koka",
-    "size": "130cm",
-    "price": 36.95,
+    "price": 41.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/essimo-judopak-koka/",
     "previous_price": 36.95
@@ -241504,7 +241424,7 @@
     "brand": "Essimo",
     "product": "Essimo Judopak Koka",
     "size": "140cm",
-    "price": 36.95,
+    "price": 41.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/essimo-judopak-koka/",
     "previous_price": 36.95
@@ -241514,7 +241434,7 @@
     "brand": "Essimo",
     "product": "Essimo Judopak Koka",
     "size": "160cm",
-    "price": 36.95,
+    "price": 41.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/essimo-judopak-koka/",
     "previous_price": 36.95
@@ -241524,7 +241444,7 @@
     "brand": "Essimo",
     "product": "Essimo Judopak Koka",
     "size": "170cm",
-    "price": 36.95,
+    "price": 41.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/essimo-judopak-koka/",
     "previous_price": 36.95
@@ -241658,16 +241578,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/boost-hoofdbeschermer-bhg-2-zwart/",
     "previous_price": 114.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Booster",
-    "product": "Booster Recon Sporttas Zwart/Wit",
-    "size": "One Size",
-    "price": 59.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/booster-recon-sporttas-zwart-wit/",
-    "previous_price": 59.95
   },
   {
     "shop": "OLB Sports",
@@ -243254,16 +243164,6 @@
     "brand": "Joya",
     "product": "Joya Cool Guard Borstbeschermer Zwart",
     "size": "l",
-    "price": 44.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-cool-guard-borstbeschermer-zwart/",
-    "previous_price": 44.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Cool Guard Borstbeschermer Zwart",
-    "size": "xl",
     "price": 44.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-cool-guard-borstbeschermer-zwart/",
