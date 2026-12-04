@@ -35,7 +35,7 @@
     "product": "Ground Force Bamboo Rashguard – Long Sleeve – Ocean Blue",
     "size": "L",
     "price": 55.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/bamboo-rashguard-long-sleeve-ocean-blue",
     "previous_price": 55.0
   },
@@ -565,7 +565,7 @@
     "product": "Ground Force ANV Gi V2 - Black",
     "size": "A1",
     "price": 125.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/anv-gi-v2",
     "previous_price": 125.0
   },
@@ -1965,7 +1965,7 @@
     "product": "Ground Force Basic Gi V3 - Blue",
     "size": "A3H",
     "price": 80.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/ground-force-basic-gi-v3-blue",
     "previous_price": 80.0
   },
@@ -3765,7 +3765,7 @@
     "product": "Ground Force Wolf Rashguard Grey - Short Sleeve",
     "size": "S",
     "price": 0.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/wolf-rashguard-grey-short-sleeve",
     "previous_price": 0.0
   },
@@ -3835,7 +3835,7 @@
     "product": "Ground Force Wolf Rashguard Black - Short Sleeve",
     "size": "L",
     "price": 0.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/wolf-rashguard-black-short-sleeve",
     "previous_price": 0.0
   },
@@ -3845,7 +3845,7 @@
     "product": "Ground Force Wolf Rashguard Black - Short Sleeve",
     "size": "XL",
     "price": 0.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/wolf-rashguard-black-short-sleeve",
     "previous_price": 0.0
   },
@@ -5105,7 +5105,7 @@
     "product": "Hayabusa Men’s Core Short Sleeve Rash Guard",
     "size": "L / Red",
     "price": 54.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/hayabusa-men-s-core-short-sleeve-rash-guard",
     "previous_price": 54.0
   },
@@ -6945,7 +6945,7 @@
     "product": "Fuji Baseline Grappling Spats V2",
     "size": "XS",
     "price": 59.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/fuji-baseline-grappling-spats-v2",
     "previous_price": 59.95
   },
@@ -17875,7 +17875,7 @@
     "product": "Ground Force Kids BJJ Belt",
     "size": "M8 / Orange & White",
     "price": 12.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://bjjfightgear.com/products/ground-force-bjj-belt-kids",
     "previous_price": 12.0
   },
@@ -19775,7 +19775,7 @@
     "product": "Fuji Tape",
     "size": "Finger Tape",
     "price": 14.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://bjjfightgear.com/products/fuji-tape",
     "previous_price": 14.95
   },
@@ -23727,7 +23727,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-white",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23737,7 +23737,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-white",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23747,7 +23747,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-white",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23757,7 +23757,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-white",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23767,7 +23767,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-white",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23777,7 +23777,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-white",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23787,7 +23787,7 @@
     "price": 185.0,
     "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-white",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23797,7 +23797,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-blue",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23807,7 +23807,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-blue",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23817,7 +23817,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-blue",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23827,7 +23827,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-blue",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23837,7 +23837,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-blue",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23847,7 +23847,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-blue",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23857,7 +23857,7 @@
     "price": 185.0,
     "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-blue",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23867,7 +23867,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-black",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23877,7 +23877,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-black",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23887,7 +23887,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-black",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23897,7 +23897,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-black",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23907,7 +23907,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-black",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23917,7 +23917,7 @@
     "price": 185.0,
     "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-black",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -23927,7 +23927,7 @@
     "price": 185.0,
     "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-moskova-2027-limited-edition-gi-camo-grey-black",
-    "previous_price": null
+    "previous_price": 185.0
   },
   {
     "shop": "StockBJJ",
@@ -39425,7 +39425,7 @@
     "product": "Meerkatsu Heavenly Obi V2.0- Morado",
     "size": "A1 / Morado",
     "price": 25.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.stockbjj.com/products/meerkatsu-heavenly-obi-v2-0-morado",
     "previous_price": 25.0
   },
@@ -42955,7 +42955,7 @@
     "product": "Rashguard Kingz Kore V2 Short Sleeve- Negro",
     "size": "L",
     "price": 40.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/rashguard-kingz-kore-v2-short-sleeve-negro",
     "previous_price": 40.0
   },
@@ -47875,7 +47875,7 @@
     "product": "Kimono BJJ (Gi) Kingz Ultralight 2.0. - Azul",
     "size": "A0",
     "price": 140.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-ultralight-2-0-azul",
     "previous_price": 140.0
   },
@@ -49977,16 +49977,6 @@
     "price": 44.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/yokkao-kickboks-broekje-angry-tiger-paars",
-    "previous_price": 44.95
-  },
-  {
-    "shop": "Fightstyle.nl",
-    "brand": "Yokkao",
-    "product": "Yokkao Kickboks Broekje The Flame Tiffany",
-    "size": "L",
-    "price": 44.95,
-    "in_stock": true,
-    "url": "https://fightstyle.nl/products/yokkao-kickboks-broekje-the-flame-tiffany",
     "previous_price": 44.95
   },
   {
@@ -54105,7 +54095,7 @@
     "product": "Instinct Shorts",
     "size": "Rose / M",
     "price": 54.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/instinct-shorts",
     "previous_price": 54.99
   },
@@ -57475,7 +57465,7 @@
     "product": "Topo No-Gi Kit",
     "size": "XS / L / Green",
     "price": 89.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-no-gi-kit",
     "previous_price": 89.99
   },
@@ -57615,7 +57605,7 @@
     "product": "Topo No-Gi Kit",
     "size": "S / L / Green",
     "price": 89.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-no-gi-kit",
     "previous_price": 89.99
   },
@@ -57645,7 +57635,7 @@
     "product": "Topo No-Gi Kit",
     "size": "S / XL / Arctic",
     "price": 89.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-no-gi-kit",
     "previous_price": 89.99
   },
@@ -57665,7 +57655,7 @@
     "product": "Topo No-Gi Kit",
     "size": "S / 2XL / Arctic",
     "price": 89.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-no-gi-kit",
     "previous_price": 89.99
   },
@@ -57685,7 +57675,7 @@
     "product": "Topo No-Gi Kit",
     "size": "S / 3XL / Arctic",
     "price": 89.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-no-gi-kit",
     "previous_price": 89.99
   },
@@ -57755,7 +57745,7 @@
     "product": "Topo No-Gi Kit",
     "size": "M / L / Green",
     "price": 89.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-no-gi-kit",
     "previous_price": 89.99
   },
@@ -57895,7 +57885,7 @@
     "product": "Topo No-Gi Kit",
     "size": "L / L / Green",
     "price": 89.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-no-gi-kit",
     "previous_price": 89.99
   },
@@ -58315,7 +58305,7 @@
     "product": "Topo No-Gi Kit",
     "size": "3XL / L / Green",
     "price": 89.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-no-gi-kit",
     "previous_price": 89.99
   },
@@ -61395,7 +61385,7 @@
     "product": "Topo Rash Guard",
     "size": "S / Arctic",
     "price": 49.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-rash-guard",
     "previous_price": 49.99
   },
@@ -61585,7 +61575,7 @@
     "product": "Topo Shorts",
     "size": "L / Green",
     "price": 49.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/topo-shorts",
     "previous_price": 49.99
   },
@@ -63465,7 +63455,7 @@
     "product": "Gatame Training Backpack",
     "size": "Black",
     "price": 69.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/gatame-training-backpack",
     "previous_price": 69.99
   },
@@ -63475,7 +63465,7 @@
     "product": "Gatame Training Backpack",
     "size": "Olive",
     "price": 69.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://goldbjj.com/products/gatame-training-backpack",
     "previous_price": 69.99
   },
@@ -69565,7 +69555,7 @@
     "product": "Ninja Bundle",
     "size": "A0 / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69575,7 +69565,7 @@
     "product": "Ninja Bundle",
     "size": "A0 / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69585,7 +69575,7 @@
     "product": "Ninja Bundle",
     "size": "A0 / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69595,7 +69585,7 @@
     "product": "Ninja Bundle",
     "size": "A0 / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69605,7 +69595,7 @@
     "product": "Ninja Bundle",
     "size": "A0 / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69615,7 +69605,7 @@
     "product": "Ninja Bundle",
     "size": "A0 / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69625,7 +69615,7 @@
     "product": "Ninja Bundle",
     "size": "A0 / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69635,7 +69625,7 @@
     "product": "Ninja Bundle",
     "size": "A0H / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69645,7 +69635,7 @@
     "product": "Ninja Bundle",
     "size": "A0H / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69655,7 +69645,7 @@
     "product": "Ninja Bundle",
     "size": "A0H / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69665,7 +69655,7 @@
     "product": "Ninja Bundle",
     "size": "A0H / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69675,7 +69665,7 @@
     "product": "Ninja Bundle",
     "size": "A0H / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69685,7 +69675,7 @@
     "product": "Ninja Bundle",
     "size": "A0H / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69695,7 +69685,7 @@
     "product": "Ninja Bundle",
     "size": "A0H / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69705,7 +69695,7 @@
     "product": "Ninja Bundle",
     "size": "A1 / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69715,7 +69705,7 @@
     "product": "Ninja Bundle",
     "size": "A1 / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69725,7 +69715,7 @@
     "product": "Ninja Bundle",
     "size": "A1 / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69735,7 +69725,7 @@
     "product": "Ninja Bundle",
     "size": "A1 / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69745,7 +69735,7 @@
     "product": "Ninja Bundle",
     "size": "A1 / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69755,7 +69745,7 @@
     "product": "Ninja Bundle",
     "size": "A1 / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69765,7 +69755,7 @@
     "product": "Ninja Bundle",
     "size": "A1 / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69775,7 +69765,7 @@
     "product": "Ninja Bundle",
     "size": "A1H / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69785,7 +69775,7 @@
     "product": "Ninja Bundle",
     "size": "A1H / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69795,7 +69785,7 @@
     "product": "Ninja Bundle",
     "size": "A1H / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69805,7 +69795,7 @@
     "product": "Ninja Bundle",
     "size": "A1H / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69815,7 +69805,7 @@
     "product": "Ninja Bundle",
     "size": "A1H / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69825,7 +69815,7 @@
     "product": "Ninja Bundle",
     "size": "A1H / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69835,7 +69825,7 @@
     "product": "Ninja Bundle",
     "size": "A1H / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69845,7 +69835,7 @@
     "product": "Ninja Bundle",
     "size": "A1L / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69855,7 +69845,7 @@
     "product": "Ninja Bundle",
     "size": "A1L / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69865,7 +69855,7 @@
     "product": "Ninja Bundle",
     "size": "A1L / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69875,7 +69865,7 @@
     "product": "Ninja Bundle",
     "size": "A1L / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69885,7 +69875,7 @@
     "product": "Ninja Bundle",
     "size": "A1L / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69895,7 +69885,7 @@
     "product": "Ninja Bundle",
     "size": "A1L / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69905,7 +69895,7 @@
     "product": "Ninja Bundle",
     "size": "A1L / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69915,7 +69905,7 @@
     "product": "Ninja Bundle",
     "size": "A2 / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69925,7 +69915,7 @@
     "product": "Ninja Bundle",
     "size": "A2 / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69935,7 +69925,7 @@
     "product": "Ninja Bundle",
     "size": "A2 / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69945,7 +69935,7 @@
     "product": "Ninja Bundle",
     "size": "A2 / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69955,7 +69945,7 @@
     "product": "Ninja Bundle",
     "size": "A2 / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69965,7 +69955,7 @@
     "product": "Ninja Bundle",
     "size": "A2 / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69975,7 +69965,7 @@
     "product": "Ninja Bundle",
     "size": "A2 / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69985,7 +69975,7 @@
     "product": "Ninja Bundle",
     "size": "A2H / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -69995,7 +69985,7 @@
     "product": "Ninja Bundle",
     "size": "A2H / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70005,7 +69995,7 @@
     "product": "Ninja Bundle",
     "size": "A2H / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70015,7 +70005,7 @@
     "product": "Ninja Bundle",
     "size": "A2H / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70025,7 +70015,7 @@
     "product": "Ninja Bundle",
     "size": "A2H / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70035,7 +70025,7 @@
     "product": "Ninja Bundle",
     "size": "A2H / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70045,7 +70035,7 @@
     "product": "Ninja Bundle",
     "size": "A2H / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70055,7 +70045,7 @@
     "product": "Ninja Bundle",
     "size": "A2L / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70065,7 +70055,7 @@
     "product": "Ninja Bundle",
     "size": "A2L / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70075,7 +70065,7 @@
     "product": "Ninja Bundle",
     "size": "A2L / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70085,7 +70075,7 @@
     "product": "Ninja Bundle",
     "size": "A2L / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70095,7 +70085,7 @@
     "product": "Ninja Bundle",
     "size": "A2L / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70105,7 +70095,7 @@
     "product": "Ninja Bundle",
     "size": "A2L / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70115,7 +70105,7 @@
     "product": "Ninja Bundle",
     "size": "A2L / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70125,7 +70115,7 @@
     "product": "Ninja Bundle",
     "size": "A3 / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70135,7 +70125,7 @@
     "product": "Ninja Bundle",
     "size": "A3 / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70145,7 +70135,7 @@
     "product": "Ninja Bundle",
     "size": "A3 / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70155,7 +70145,7 @@
     "product": "Ninja Bundle",
     "size": "A3 / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70165,7 +70155,7 @@
     "product": "Ninja Bundle",
     "size": "A3 / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70175,7 +70165,7 @@
     "product": "Ninja Bundle",
     "size": "A3 / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70185,7 +70175,7 @@
     "product": "Ninja Bundle",
     "size": "A3 / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70195,7 +70185,7 @@
     "product": "Ninja Bundle",
     "size": "A3H / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70205,7 +70195,7 @@
     "product": "Ninja Bundle",
     "size": "A3H / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70215,7 +70205,7 @@
     "product": "Ninja Bundle",
     "size": "A3H / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70225,7 +70215,7 @@
     "product": "Ninja Bundle",
     "size": "A3H / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70235,7 +70225,7 @@
     "product": "Ninja Bundle",
     "size": "A3H / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70245,7 +70235,7 @@
     "product": "Ninja Bundle",
     "size": "A3H / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70255,7 +70245,7 @@
     "product": "Ninja Bundle",
     "size": "A3H / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70265,7 +70255,7 @@
     "product": "Ninja Bundle",
     "size": "A3L / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70275,7 +70265,7 @@
     "product": "Ninja Bundle",
     "size": "A3L / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70285,7 +70275,7 @@
     "product": "Ninja Bundle",
     "size": "A3L / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70295,7 +70285,7 @@
     "product": "Ninja Bundle",
     "size": "A3L / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70305,7 +70295,7 @@
     "product": "Ninja Bundle",
     "size": "A3L / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70315,7 +70305,7 @@
     "product": "Ninja Bundle",
     "size": "A3L / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70325,7 +70315,7 @@
     "product": "Ninja Bundle",
     "size": "A3L / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70335,7 +70325,7 @@
     "product": "Ninja Bundle",
     "size": "A4 / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70345,7 +70335,7 @@
     "product": "Ninja Bundle",
     "size": "A4 / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70355,7 +70345,7 @@
     "product": "Ninja Bundle",
     "size": "A4 / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70365,7 +70355,7 @@
     "product": "Ninja Bundle",
     "size": "A4 / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70375,7 +70365,7 @@
     "product": "Ninja Bundle",
     "size": "A4 / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70385,7 +70375,7 @@
     "product": "Ninja Bundle",
     "size": "A4 / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70395,7 +70385,7 @@
     "product": "Ninja Bundle",
     "size": "A4 / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70405,7 +70395,7 @@
     "product": "Ninja Bundle",
     "size": "A5 / XS",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70415,7 +70405,7 @@
     "product": "Ninja Bundle",
     "size": "A5 / S",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70425,7 +70415,7 @@
     "product": "Ninja Bundle",
     "size": "A5 / M",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70435,7 +70425,7 @@
     "product": "Ninja Bundle",
     "size": "A5 / L",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70445,7 +70435,7 @@
     "product": "Ninja Bundle",
     "size": "A5 / XL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70455,7 +70445,7 @@
     "product": "Ninja Bundle",
     "size": "A5 / XXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70465,7 +70455,7 @@
     "product": "Ninja Bundle",
     "size": "A5 / XXXL",
     "price": 206.38,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/ninja-bundle",
     "previous_price": 206.38
   },
@@ -70605,7 +70595,7 @@
     "product": "Foundation Bundle",
     "size": "A0 / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70615,7 +70605,7 @@
     "product": "Foundation Bundle",
     "size": "A0 / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70625,7 +70615,7 @@
     "product": "Foundation Bundle",
     "size": "A0 / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70635,7 +70625,7 @@
     "product": "Foundation Bundle",
     "size": "A0 / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70645,7 +70635,7 @@
     "product": "Foundation Bundle",
     "size": "A0 / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70655,7 +70645,7 @@
     "product": "Foundation Bundle",
     "size": "A0 / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70665,7 +70655,7 @@
     "product": "Foundation Bundle",
     "size": "A0 / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70675,7 +70665,7 @@
     "product": "Foundation Bundle",
     "size": "A0H / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70685,7 +70675,7 @@
     "product": "Foundation Bundle",
     "size": "A0H / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70695,7 +70685,7 @@
     "product": "Foundation Bundle",
     "size": "A0H / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70705,7 +70695,7 @@
     "product": "Foundation Bundle",
     "size": "A0H / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70715,7 +70705,7 @@
     "product": "Foundation Bundle",
     "size": "A0H / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70725,7 +70715,7 @@
     "product": "Foundation Bundle",
     "size": "A0H / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70735,7 +70725,7 @@
     "product": "Foundation Bundle",
     "size": "A0H / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70745,7 +70735,7 @@
     "product": "Foundation Bundle",
     "size": "A1 / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70755,7 +70745,7 @@
     "product": "Foundation Bundle",
     "size": "A1 / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70765,7 +70755,7 @@
     "product": "Foundation Bundle",
     "size": "A1 / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70775,7 +70765,7 @@
     "product": "Foundation Bundle",
     "size": "A1 / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70785,7 +70775,7 @@
     "product": "Foundation Bundle",
     "size": "A1 / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70795,7 +70785,7 @@
     "product": "Foundation Bundle",
     "size": "A1 / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70805,7 +70795,7 @@
     "product": "Foundation Bundle",
     "size": "A1 / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70815,7 +70805,7 @@
     "product": "Foundation Bundle",
     "size": "A1H / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70825,7 +70815,7 @@
     "product": "Foundation Bundle",
     "size": "A1H / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70835,7 +70825,7 @@
     "product": "Foundation Bundle",
     "size": "A1H / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70845,7 +70835,7 @@
     "product": "Foundation Bundle",
     "size": "A1H / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70855,7 +70845,7 @@
     "product": "Foundation Bundle",
     "size": "A1H / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70865,7 +70855,7 @@
     "product": "Foundation Bundle",
     "size": "A1H / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70875,7 +70865,7 @@
     "product": "Foundation Bundle",
     "size": "A1H / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70885,7 +70875,7 @@
     "product": "Foundation Bundle",
     "size": "A1L / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70895,7 +70885,7 @@
     "product": "Foundation Bundle",
     "size": "A1L / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70905,7 +70895,7 @@
     "product": "Foundation Bundle",
     "size": "A1L / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70915,7 +70905,7 @@
     "product": "Foundation Bundle",
     "size": "A1L / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70925,7 +70915,7 @@
     "product": "Foundation Bundle",
     "size": "A1L / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70935,7 +70925,7 @@
     "product": "Foundation Bundle",
     "size": "A1L / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70945,7 +70935,7 @@
     "product": "Foundation Bundle",
     "size": "A1L / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70955,7 +70945,7 @@
     "product": "Foundation Bundle",
     "size": "A2 / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70965,7 +70955,7 @@
     "product": "Foundation Bundle",
     "size": "A2 / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70975,7 +70965,7 @@
     "product": "Foundation Bundle",
     "size": "A2 / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70985,7 +70975,7 @@
     "product": "Foundation Bundle",
     "size": "A2 / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -70995,7 +70985,7 @@
     "product": "Foundation Bundle",
     "size": "A2 / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71005,7 +70995,7 @@
     "product": "Foundation Bundle",
     "size": "A2 / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71015,7 +71005,7 @@
     "product": "Foundation Bundle",
     "size": "A2 / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71025,7 +71015,7 @@
     "product": "Foundation Bundle",
     "size": "A2H / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71035,7 +71025,7 @@
     "product": "Foundation Bundle",
     "size": "A2H / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71045,7 +71035,7 @@
     "product": "Foundation Bundle",
     "size": "A2H / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71055,7 +71045,7 @@
     "product": "Foundation Bundle",
     "size": "A2H / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71065,7 +71055,7 @@
     "product": "Foundation Bundle",
     "size": "A2H / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71075,7 +71065,7 @@
     "product": "Foundation Bundle",
     "size": "A2H / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71085,7 +71075,7 @@
     "product": "Foundation Bundle",
     "size": "A2H / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71095,7 +71085,7 @@
     "product": "Foundation Bundle",
     "size": "A2L / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71105,7 +71095,7 @@
     "product": "Foundation Bundle",
     "size": "A2L / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71115,7 +71105,7 @@
     "product": "Foundation Bundle",
     "size": "A2L / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71125,7 +71115,7 @@
     "product": "Foundation Bundle",
     "size": "A2L / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71135,7 +71125,7 @@
     "product": "Foundation Bundle",
     "size": "A2L / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71145,7 +71135,7 @@
     "product": "Foundation Bundle",
     "size": "A2L / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71155,7 +71145,7 @@
     "product": "Foundation Bundle",
     "size": "A2L / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71165,7 +71155,7 @@
     "product": "Foundation Bundle",
     "size": "A3 / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71175,7 +71165,7 @@
     "product": "Foundation Bundle",
     "size": "A3 / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71185,7 +71175,7 @@
     "product": "Foundation Bundle",
     "size": "A3 / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71195,7 +71185,7 @@
     "product": "Foundation Bundle",
     "size": "A3 / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71205,7 +71195,7 @@
     "product": "Foundation Bundle",
     "size": "A3 / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71215,7 +71205,7 @@
     "product": "Foundation Bundle",
     "size": "A3 / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71225,7 +71215,7 @@
     "product": "Foundation Bundle",
     "size": "A3 / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71235,7 +71225,7 @@
     "product": "Foundation Bundle",
     "size": "A3H / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71245,7 +71235,7 @@
     "product": "Foundation Bundle",
     "size": "A3H / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71255,7 +71245,7 @@
     "product": "Foundation Bundle",
     "size": "A3H / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71265,7 +71255,7 @@
     "product": "Foundation Bundle",
     "size": "A3H / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71275,7 +71265,7 @@
     "product": "Foundation Bundle",
     "size": "A3H / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71285,7 +71275,7 @@
     "product": "Foundation Bundle",
     "size": "A3H / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71295,7 +71285,7 @@
     "product": "Foundation Bundle",
     "size": "A3H / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71305,7 +71295,7 @@
     "product": "Foundation Bundle",
     "size": "A3L / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71315,7 +71305,7 @@
     "product": "Foundation Bundle",
     "size": "A3L / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71325,7 +71315,7 @@
     "product": "Foundation Bundle",
     "size": "A3L / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71335,7 +71325,7 @@
     "product": "Foundation Bundle",
     "size": "A3L / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71345,7 +71335,7 @@
     "product": "Foundation Bundle",
     "size": "A3L / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71355,7 +71345,7 @@
     "product": "Foundation Bundle",
     "size": "A3L / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71365,7 +71355,7 @@
     "product": "Foundation Bundle",
     "size": "A3L / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71375,7 +71365,7 @@
     "product": "Foundation Bundle",
     "size": "A4 / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71385,7 +71375,7 @@
     "product": "Foundation Bundle",
     "size": "A4 / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71395,7 +71385,7 @@
     "product": "Foundation Bundle",
     "size": "A4 / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71405,7 +71395,7 @@
     "product": "Foundation Bundle",
     "size": "A4 / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71415,7 +71405,7 @@
     "product": "Foundation Bundle",
     "size": "A4 / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71425,7 +71415,7 @@
     "product": "Foundation Bundle",
     "size": "A4 / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71435,7 +71425,7 @@
     "product": "Foundation Bundle",
     "size": "A4 / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71445,7 +71435,7 @@
     "product": "Foundation Bundle",
     "size": "A5 / XS",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71455,7 +71445,7 @@
     "product": "Foundation Bundle",
     "size": "A5 / S",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71465,7 +71455,7 @@
     "product": "Foundation Bundle",
     "size": "A5 / M",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71475,7 +71465,7 @@
     "product": "Foundation Bundle",
     "size": "A5 / L",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71485,7 +71475,7 @@
     "product": "Foundation Bundle",
     "size": "A5 / XL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71495,7 +71485,7 @@
     "product": "Foundation Bundle",
     "size": "A5 / XXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -71505,7 +71495,7 @@
     "product": "Foundation Bundle",
     "size": "A5 / XXXL",
     "price": 219.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/foundation-bundle",
     "previous_price": 219.99
   },
@@ -72685,7 +72675,7 @@
     "product": "Subtle Gold Heavyweight Hoodie",
     "size": "Pink / 2XL",
     "price": 79.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/subtle-hoodie",
     "previous_price": 79.99
   },
@@ -80237,7 +80227,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-kids-gi",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -80247,7 +80237,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-kids-gi",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -80257,7 +80247,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-kids-gi",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -80267,7 +80257,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-kids-gi",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -80277,7 +80267,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-kids-gi",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -80287,7 +80277,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-kids-gi",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -80297,7 +80287,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-kids-gi",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -80307,7 +80297,7 @@
     "price": 130.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-kids-gi",
-    "previous_price": null
+    "previous_price": 130.0
   },
   {
     "shop": "Kingz Europe",
@@ -80317,7 +80307,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-womens-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80327,7 +80317,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-womens-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80337,7 +80327,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-womens-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80347,7 +80337,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-womens-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80357,7 +80347,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-womens-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80367,7 +80357,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-womens-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80377,7 +80367,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80387,7 +80377,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80397,7 +80387,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80407,7 +80397,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80417,7 +80407,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80427,7 +80417,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80437,7 +80427,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80447,7 +80437,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80457,7 +80447,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80467,7 +80457,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80477,7 +80467,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80487,7 +80477,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80497,7 +80487,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -80507,7 +80497,7 @@
     "price": 160.0,
     "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
-    "previous_price": null
+    "previous_price": 160.0
   },
   {
     "shop": "Kingz Europe",
@@ -82265,7 +82255,7 @@
     "product": "Kingz The One V2 Women's Gi Guava - Black",
     "size": "Black / F3",
     "price": 130.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-womens-gi-guava-black",
     "previous_price": 130.0
   },
@@ -87265,7 +87255,7 @@
     "product": "Flame Shorts",
     "size": "S",
     "price": 40.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/flame-shorts",
     "previous_price": 40.0
   },
@@ -88965,7 +88955,7 @@
     "product": "Kingz Vintage Futebol Men's Grappling Shorts",
     "size": "L / Green /Vintage",
     "price": 55.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/vintage-futebol-shorts",
     "previous_price": 55.0
   },
@@ -90425,7 +90415,7 @@
     "product": "Kingz Gentle Art Men's Tee",
     "size": "XXL / Grey",
     "price": 30.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/gentle-art-tee",
     "previous_price": 30.0
   },
@@ -96555,7 +96545,7 @@
     "product": "Kingz Casual Men's Gi Shorts - Khaki",
     "size": "A5 / Khaki",
     "price": 45.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/casual-gi-shorts-tan",
     "previous_price": 45.0
   },
@@ -98065,7 +98055,7 @@
     "product": "Kingz Kore Women's Baby Tee",
     "size": "White / S",
     "price": 28.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/gentle-art-club-womens-baby-tee-copy",
     "previous_price": 28.0
   },
@@ -98115,7 +98105,7 @@
     "product": "Kingz Kore Women's Baby Tee",
     "size": "Baby Blue / S",
     "price": 28.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/gentle-art-club-womens-baby-tee-copy",
     "previous_price": 28.0
   },
@@ -98825,7 +98815,7 @@
     "product": "Kingz HQ V2 Men's Hoodie",
     "size": "M / Taupe",
     "price": 55.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/hq-v2-hoodie",
     "previous_price": 55.0
   },
@@ -99545,7 +99535,7 @@
     "product": "Kingz Kore V2 Men's BJJ Gi - Black",
     "size": "A3 / Black",
     "price": 85.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-v2-jiu-jitsu-gi-black-2024-edition",
     "previous_price": 85.0
   },
@@ -102075,7 +102065,7 @@
     "product": "Kingz The ONE V2 Men's BJJ Gi - White",
     "size": "A3L / White",
     "price": 105.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-jiu-jitsu-gi",
     "previous_price": 105.0
   },
@@ -102505,7 +102495,7 @@
     "product": "Kingz Kore 2.0 Women's Grappling Shorts - Black",
     "size": "XL / Black",
     "price": 50.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kore-2-0-womens-shorts-black",
     "previous_price": 50.0
   },
@@ -102705,7 +102695,7 @@
     "product": "Kingz Ultralight 2.0 Men's BJJ Gi - Black",
     "size": "A1L / Black",
     "price": 140.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/ultralight-2-0-jiu-jitsu-gi-black",
     "previous_price": 140.0
   },
@@ -103545,7 +103535,7 @@
     "product": "Kingz Balistico 4.0 Men's BJJ Gi - White",
     "size": "A1L / White",
     "price": 150.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/balistico-4-0-brazilian-jiu-jitsu-gi-white-2024-edition",
     "previous_price": 150.0
   },
@@ -105075,7 +105065,7 @@
     "product": "Kingz Canvas Men's Jacket",
     "size": "Desert / M",
     "price": 90.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/canvas-jacket",
     "previous_price": 90.0
   },
@@ -108375,7 +108365,7 @@
     "product": "Kingz Kore V2 Men's Short Sleeve Rashguard",
     "size": "S / Black",
     "price": 42.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kore-v2-short-sleeve-rashguard",
     "previous_price": 42.0
   },
@@ -109225,7 +109215,7 @@
     "product": "Kingz Classic 3.0 Women's BJJ Gi - Black",
     "size": "F3 / Black",
     "price": 110.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/classic-2-0-womens-jiu-jitsu-gi-black",
     "previous_price": 110.0
   },
@@ -109685,7 +109675,7 @@
     "product": "Born To Rule Shorts",
     "size": "XS / Blue",
     "price": 35.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-born-to-rule-shorts",
     "previous_price": 35.0
   },
@@ -114045,7 +114035,7 @@
     "product": "Pro Light BJJ Gi",
     "size": "Blue / A5",
     "price": 155.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://eu.brausfight.com/products/pro-light-jiu-jitsu-gi",
     "previous_price": 155.0
   },
@@ -115047,7 +115037,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://fujisports.com/products/fuji-performance-polo-military-green",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "Fuji Sports",
@@ -115057,7 +115047,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://fujisports.com/products/fuji-performance-polo-military-green",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "Fuji Sports",
@@ -115067,7 +115057,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://fujisports.com/products/fuji-performance-polo-military-green",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "Fuji Sports",
@@ -115077,7 +115067,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://fujisports.com/products/fuji-performance-polo-military-green",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "Fuji Sports",
@@ -115087,7 +115077,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://fujisports.com/products/fuji-performance-polo-military-green",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "Fuji Sports",
@@ -116665,7 +116655,7 @@
     "product": "Tokyo Heavyweight Tee Black",
     "size": "2XL",
     "price": 19.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/tokyo-heavyweight-tee-black",
     "previous_price": 19.95
   },
@@ -121275,7 +121265,7 @@
     "product": "Randori Never Lies Vintage Shirt Blue",
     "size": "L",
     "price": 19.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/randori-never-lies-vintage-shirt-blue",
     "previous_price": 19.95
   },
@@ -124665,7 +124655,7 @@
     "product": "Submit Your Ego Hoodie Heather Grey",
     "size": "M",
     "price": 45.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/submit-your-ego-hoodie-heather-grey",
     "previous_price": 45.95
   },
@@ -124745,7 +124735,7 @@
     "product": "Kids Baseline 2.0 Long Sleeve Rashguard Black",
     "size": "YL",
     "price": 34.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/kids-baseline-2-0-long-sleeve-rashguard-black",
     "previous_price": 34.95
   },
@@ -124795,7 +124785,7 @@
     "product": "Baseline 2.0 Short Sleeve Rashguard Black",
     "size": "L",
     "price": 34.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/baseline-2-0-short-sleeve-rashguard-black",
     "previous_price": 34.95
   },
@@ -126215,7 +126205,7 @@
     "product": "FUJI Authentic Tatami Sandals Green",
     "size": "10",
     "price": 29.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/fuji-authentic-tatami-sandals-green",
     "previous_price": 29.95
   },
@@ -130475,7 +130465,7 @@
     "product": "Baseline 2.0 Slim Fit BJJ Gi Black Grey",
     "size": "A1L",
     "price": 79.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/baseline-2-0-slim-fit-bjj-gi-black-grey",
     "previous_price": 79.95
   },
@@ -134365,7 +134355,7 @@
     "product": "Karate Color Belt",
     "size": "1 / Yellow/Orange",
     "price": 14.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/karate-color-belt",
     "previous_price": 14.95
   },
@@ -134535,7 +134525,7 @@
     "product": "Karate Color Belt",
     "size": "2 / Purple",
     "price": 14.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/karate-color-belt",
     "previous_price": 14.95
   },
@@ -136335,7 +136325,7 @@
     "product": "Renzo Gracie BJJ Belt Brown",
     "size": "A3",
     "price": 16.5,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/renzo-gracie-bjj-belt-brown",
     "previous_price": 16.5
   },
@@ -139475,7 +139465,7 @@
     "product": "Jiu Jitsu Adult Belt Royal Blue",
     "size": "A3",
     "price": 12.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/jiu-jitsu-adult-belt-royal-blue",
     "previous_price": 12.95
   },
@@ -147025,7 +147015,7 @@
     "product": "Kids Six Blades Association BJJ Gi White",
     "size": "C1",
     "price": 109.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/kids-six-blades-association-bjj-gi-white",
     "previous_price": 109.0
   },
@@ -148815,7 +148805,7 @@
     "product": "FUJI Performance Jogger Black",
     "size": "L",
     "price": 49.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/fuji-performance-jogger-black",
     "previous_price": 49.95
   },
@@ -155045,7 +155035,7 @@
     "product": "Furry Beast Keychains",
     "size": "Crocodile",
     "price": 7.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/fuji-furry-beast-keychains",
     "previous_price": 7.95
   },
@@ -155115,7 +155105,7 @@
     "product": "Furry Beast Keychains",
     "size": "Tiger",
     "price": 7.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/fuji-furry-beast-keychains",
     "previous_price": 7.95
   },
@@ -156415,7 +156405,7 @@
     "product": "FUJI x Alliance Sekai BJJ Gi White",
     "size": "A3L",
     "price": 169.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/fuji-x-alliance-competition-bjj-gi-white",
     "previous_price": 169.0
   },
@@ -162545,7 +162535,7 @@
     "product": "Ippon Gear IJF Legends 2 Judo Pants White",
     "size": "4",
     "price": 69.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/ippon-gear-ijf-legends-judo-pants-white",
     "previous_price": 69.95
   },
@@ -163085,7 +163075,7 @@
     "product": "Womens Blossom Rashguard Black/Pink",
     "size": "WS",
     "price": 49.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/womens-blossom-rashguard-black-pink",
     "previous_price": 49.95
   },
@@ -171695,7 +171685,7 @@
     "product": "Royce Gracie Color BJJ Belt",
     "size": "A2 / Blue",
     "price": 16.5,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/official-royce-gracie-bjj",
     "previous_price": 16.5
   },
@@ -172015,7 +172005,7 @@
     "product": "Official Royce Gracie BJJ Gi White",
     "size": "A4",
     "price": 146.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/official-royce-gracie-adult-bjj-gi-white-8770r",
     "previous_price": 146.95
   },
@@ -172275,7 +172265,7 @@
     "product": "Renzo Gracie Color Kids BJJ Belt",
     "size": "C00 / Grey/White",
     "price": 16.5,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/renzo-kids-bjj-belt",
     "previous_price": 16.5
   },
@@ -172785,7 +172775,7 @@
     "product": "Renzo Gracie Color Kids BJJ Belt",
     "size": "C3 / Yellow/White",
     "price": 16.5,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/renzo-kids-bjj-belt",
     "previous_price": 16.5
   },
@@ -173385,7 +173375,7 @@
     "product": "USA Judo Single Weave Gi 2.0 White",
     "size": "3",
     "price": 69.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/usa-judo-single-weave-gi-2-0-white",
     "previous_price": 69.95
   },
@@ -173965,7 +173955,7 @@
     "product": "Starter Kids Judo Gi",
     "size": "1",
     "price": 79.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/starter-kids-judo-gi",
     "previous_price": 79.95
   },
@@ -175915,7 +175905,7 @@
     "product": "CKO Premium Leather Boxing Gloves Black",
     "size": "16oz",
     "price": 69.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/cko-premium-leather-boxing-gloves-black",
     "previous_price": 69.95
   },
@@ -178675,7 +178665,7 @@
     "product": "Kids Jiu Jitsu Belt Grey/White",
     "size": "C1",
     "price": 17.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/kids-jiu-jitsu-belt-grey-white",
     "previous_price": 17.95
   },
@@ -178685,7 +178675,7 @@
     "product": "Kids Jiu Jitsu Belt Grey/White",
     "size": "C2",
     "price": 17.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/kids-jiu-jitsu-belt-grey-white",
     "previous_price": 17.95
   },
@@ -181365,7 +181355,7 @@
     "product": "Purple Judo Belt",
     "size": "2",
     "price": 14.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/purple-judo-belt",
     "previous_price": 14.95
   },
@@ -181825,7 +181815,7 @@
     "product": "Yellow/Orange Judo Belt",
     "size": "1",
     "price": 14.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/yellow-orange-judo-belt",
     "previous_price": 14.95
   },
@@ -183585,7 +183575,7 @@
     "product": "Baseline Grappling Women Spats V2",
     "size": "WM",
     "price": 39.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/baseline-grappling-women-spats-v2",
     "previous_price": 39.95
   },
@@ -187505,7 +187495,7 @@
     "product": "Hayabusa Quick Gel Handwraps - Zwart",
     "size": "XL",
     "price": 23.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-quick-gel-handwraps-zwart",
     "previous_price": 23.99
   },
@@ -193785,7 +193775,7 @@
     "product": "Hayabusa S4 Bokshandschoenen - Zwart",
     "size": "16 oz",
     "price": 79.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-s4-bokshandschoenen-zwart",
     "previous_price": 79.99
   },
@@ -193925,7 +193915,7 @@
     "product": "Hayabusa S4 Bokshandschoenen - Echt Leer - Bruin",
     "size": "14 oz",
     "price": 99.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-s4-bokshandschoenen-echt-leer-bruin",
     "previous_price": 99.99
   },
@@ -193995,7 +193985,7 @@
     "product": "Hayabusa S4 Bokshandschoenen - Echt Leer - Wit",
     "size": "16 oz",
     "price": 99.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-s4-bokshandschoenen-echt-leer-wit",
     "previous_price": 99.99
   },
@@ -194025,7 +194015,7 @@
     "product": "Hayabusa S4 Bokshandschoenen - Echt Leer - Zwart",
     "size": "16 oz",
     "price": 99.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-s4-bokshandschoenen-echt-leer-zwart",
     "previous_price": 99.99
   },
@@ -194245,7 +194235,7 @@
     "product": "Hayabusa T3 Bokshandschoenen - Grijs / Zwart",
     "size": "14 oz",
     "price": 179.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-bokshandschoenen-grijs-zwart",
     "previous_price": 179.0
   },
@@ -194385,7 +194375,7 @@
     "product": "Hayabusa T3 Bokshandschoenen - Special Edition - Groen / Oranje",
     "size": "14 oz",
     "price": 179.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-bokshandschoenen-special-edition-groen-oranje",
     "previous_price": 179.0
   },
@@ -194535,7 +194525,7 @@
     "product": "Hayabusa T3 Bokshandschoenen - Zwart / Goud",
     "size": "14 oz",
     "price": 179.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-bokshandschoenen-zwart-goud",
     "previous_price": 179.0
   },
@@ -194575,7 +194565,7 @@
     "product": "Hayabusa T3 Bokshandschoenen - Zwart / Rood",
     "size": "16 oz",
     "price": 179.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-bokshandschoenen-zwart-rood",
     "previous_price": 179.0
   },
@@ -195075,7 +195065,7 @@
     "product": "Hayabusa T3 LX Bokshandschoenen - Vintage",
     "size": "16 oz",
     "price": 229.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-lx-bokshandschoenen-vintage",
     "previous_price": 229.0
   },
@@ -195515,7 +195505,7 @@
     "product": "Twins Special HGS 3 Hoofdbeschermer - Zwart",
     "size": "M",
     "price": 126.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-hoofdbeschermer-hgl-3-zwart",
     "previous_price": 126.0
   },
@@ -195565,7 +195555,7 @@
     "product": "Twins Special HGS 3 Hoofdbeschermer - Wit",
     "size": "L",
     "price": 126.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-special-hgs-3-hoofdbeschermer-wit",
     "previous_price": 126.0
   },
@@ -195585,7 +195575,7 @@
     "product": "Danger Muay Thai Shorts EX01 - Satijn - Army",
     "size": "S",
     "price": 32.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/danger-muay-thai-shorts-ex01-satijn-army",
     "previous_price": 32.0
   },
@@ -200425,7 +200415,7 @@
     "product": "Booster Pro Range BSG V3 Scheenbeschermers - Zwart / Rood",
     "size": "M",
     "price": 129.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-pro-range-bsg-v3-scheenbeschermers-zwart-rood",
     "previous_price": 129.95
   },
@@ -200475,7 +200465,7 @@
     "product": "Booster Pro Range BSG V3 Scheenbeschermers - Zwart / Wit",
     "size": "L",
     "price": 129.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-scheenbeschermers-bsg-v3-zwart-wit",
     "previous_price": 129.95
   },
@@ -200755,7 +200745,7 @@
     "product": "Danger Kinder Scheenbeschermers - PU - Blauw",
     "size": "XXS",
     "price": 39.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/danger-kinder-scheenbeschermers-pu-blauw",
     "previous_price": 39.95
   },
@@ -201435,7 +201425,7 @@
     "product": "Twins Special BGVL 3 Bokshandschoenen - Echt Leer - Grijs",
     "size": "10 oz",
     "price": 189.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-bokshandschoenen-bgvl-3-echt-leer-grijs",
     "previous_price": 189.95
   },
@@ -201535,7 +201525,7 @@
     "product": "Twins Special BGVL 3 Bokshandschoenen - Echt Leer - Maroon - Wijnrood",
     "size": "10 oz",
     "price": 189.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-bokshandschoenen-bgvl-3-echt-leer-maroon-wijnrood",
     "previous_price": 189.95
   },
@@ -201555,7 +201545,7 @@
     "product": "Twins Special BGVL 3 Bokshandschoenen - Echt Leer - Maroon - Wijnrood",
     "size": "14 oz",
     "price": 189.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-bokshandschoenen-bgvl-3-echt-leer-maroon-wijnrood",
     "previous_price": 189.95
   },
@@ -201655,7 +201645,7 @@
     "product": "Twins Special BGVL 3 Bokshandschoenen - Echt Leer - Vanilla",
     "size": "14 oz",
     "price": 189.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-bokshandschoenen-bgvl-3-echt-leer-vanilla",
     "previous_price": 189.95
   },
@@ -201845,7 +201835,7 @@
     "product": "Twins Special BGVL 3 Bokshandschoenen - Echt Leer - Zwart / wijnrood",
     "size": "16 oz",
     "price": 189.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-bokshandschoenen-bgvl-3-echt-leer-zwart-wijnrood",
     "previous_price": 189.95
   },
@@ -201935,7 +201925,7 @@
     "product": "Twins Special BGVL 8 Bokshandschoenen - Echt Leer - Wit / Grijs",
     "size": "14 oz",
     "price": 194.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-special-bgvl-8-bokshandschoenen-echt-leer-wit-grijs",
     "previous_price": 194.95
   },
@@ -202405,7 +202395,7 @@
     "product": "Hayabusa Mayweather Champ Boksschoenen - Zwart/Grijs",
     "size": "46",
     "price": 99.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/hayabusa-mayweather-champ-boksschoenen-zwart-grijs",
     "previous_price": 99.0
   },
@@ -208575,7 +208565,7 @@
     "product": "Booster Bokshandschoenen voor kinderen - Combat series 4 - Zwart/Zwart",
     "size": "6 oz",
     "price": 43.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/booster-bokshandschoenen-voor-kinderen-combat-series-4-zwart-zwart",
     "previous_price": 43.95
   },
@@ -209315,7 +209305,7 @@
     "product": "King Pro Boxing Bokshandschoenen - Revo 9 - Wit/Goud",
     "size": "12 oz",
     "price": 69.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/king-pro-boxing-bokshandschoenen-revo-9-wit-goud",
     "previous_price": 69.95
   },
@@ -209435,7 +209425,7 @@
     "product": "Twins Special BGVL 8 Bokshandschoenen - Echt Leer - Wit / Goud",
     "size": "14 oz",
     "price": 194.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-special-bgvl-8-bokshandschoenen-echt-leer-wit-goud",
     "previous_price": 194.95
   },
@@ -209605,7 +209595,7 @@
     "product": "Twins Special BGVL 3 AIR Bokshandschoenen - Echt Leer - Zwart/Wit",
     "size": "16 oz",
     "price": 189.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-special-bgvl-3-air-bokshandschoenen-echt-leer-zwart-wit",
     "previous_price": 189.95
   },
@@ -209731,13 +209721,33 @@
   },
   {
     "shop": "OLB Sports",
+    "brand": "King",
+    "product": "King Kickboks Set Revo 5 Green",
+    "size": "One Size",
+    "price": 0.0,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/king-kickboks-set-revo-5-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Twins",
+    "product": "Twins Kickboks Set BG-N V2 White",
+    "size": "One Size",
+    "price": 0.0,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/twins-kickboks-set-bg-n-v2-white/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
     "brand": "Booster",
     "product": "Booster Kickboks Set Bangkok Blue",
     "size": "One Size",
     "price": 0.0,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboks-set-bangkok-blue/",
-    "previous_price": null
+    "previous_price": 0.0
   },
   {
     "shop": "OLB Sports",
@@ -209747,7 +209757,7 @@
     "price": 74.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-scheenbeschermers-bangkok-serie-blue/",
-    "previous_price": null
+    "previous_price": 74.95
   },
   {
     "shop": "OLB Sports",
@@ -209757,7 +209767,7 @@
     "price": 74.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-scheenbeschermers-bangkok-serie-blue/",
-    "previous_price": null
+    "previous_price": 74.95
   },
   {
     "shop": "OLB Sports",
@@ -209767,7 +209777,7 @@
     "price": 74.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-scheenbeschermers-bangkok-serie-blue/",
-    "previous_price": null
+    "previous_price": 74.95
   },
   {
     "shop": "OLB Sports",
@@ -209777,7 +209787,7 @@
     "price": 74.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-scheenbeschermers-bangkok-serie-blue/",
-    "previous_price": null
+    "previous_price": 74.95
   },
   {
     "shop": "OLB Sports",
@@ -209787,7 +209797,7 @@
     "price": 64.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-bokshandschoenen-bangkok-serie-4-blue/",
-    "previous_price": null
+    "previous_price": 64.95
   },
   {
     "shop": "OLB Sports",
@@ -209797,7 +209807,7 @@
     "price": 64.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-bokshandschoenen-bangkok-serie-4-blue/",
-    "previous_price": null
+    "previous_price": 64.95
   },
   {
     "shop": "OLB Sports",
@@ -209807,7 +209817,7 @@
     "price": 64.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-bokshandschoenen-bangkok-serie-4-blue/",
-    "previous_price": null
+    "previous_price": 64.95
   },
   {
     "shop": "OLB Sports",
@@ -209817,7 +209827,7 @@
     "price": 64.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-bokshandschoenen-bangkok-serie-4-blue/",
-    "previous_price": null
+    "previous_price": 64.95
   },
   {
     "shop": "OLB Sports",
@@ -210398,16 +210408,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-g-fit-revolution-dry-tech-t-shirt-black-copper/",
     "previous_price": 54.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Crimson Viper 2.0 Muay Thai Short Black/Red",
-    "size": "xxl",
-    "price": 69.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-crimson-viper-2-0-muay-thai-short-black-red/",
-    "previous_price": 69.95
   },
   {
     "shop": "OLB Sports",
@@ -212147,7 +212147,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-bfg-prime-2-white-red-green/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -212157,7 +212157,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-bfg-prime-2-white-red-green/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -212167,7 +212167,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-bfg-prime-2-white-red-green/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -212177,7 +212177,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-bfg-prime-2-white-red-green/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -212187,7 +212187,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-bfg-prime-1-black-red-green/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -212197,7 +212197,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-bfg-prime-1-black-red-green/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -212207,7 +212207,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-bfg-prime-1-black-red-green/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -212217,7 +212217,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-bfg-prime-1-black-red-green/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -212227,7 +212227,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-bfg-prime-1-black-red-green/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -212613,16 +212613,6 @@
     "shop": "OLB Sports",
     "brand": "Fairtex",
     "product": "Fairtex Scheenbeschermer FXB SG Black/Pink",
-    "size": "s",
-    "price": 124.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/fairtex-scheenbeschermer-fxb-sg-black-pink/",
-    "previous_price": 124.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Fairtex",
-    "product": "Fairtex Scheenbeschermer FXB SG Black/Pink",
     "size": "m",
     "price": 124.95,
     "in_stock": true,
@@ -212632,12 +212622,12 @@
   {
     "shop": "OLB Sports",
     "brand": "Fairtex",
-    "product": "Fairtex Scheenbeschermer FXB SG Black/Pink",
-    "size": "l",
-    "price": 124.95,
+    "product": "Fairtex Bokshandschoenen FXB BG V2 Black/Pink",
+    "size": "10oz",
+    "price": 169.95,
     "in_stock": true,
-    "url": "https://olbsports.nl/product/fairtex-scheenbeschermer-fxb-sg-black-pink/",
-    "previous_price": 124.95
+    "url": "https://olbsports.nl/product/fairtex-bokshandschoenen-fxb-bg-v2-black-pink/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -214003,6 +213993,16 @@
     "shop": "OLB Sports",
     "brand": "Booster",
     "product": "Booster Enkelkous AG Thai Blauw",
+    "size": "s",
+    "price": 14.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-enkelkous-ag-thai-blauw/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster Enkelkous AG Thai Blauw",
     "size": "m",
     "price": 14.99,
     "in_stock": true,
@@ -215288,16 +215288,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-g-core-boksshort-black-gold/",
     "previous_price": 64.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum G-Core Dry Tech T-Shirt Black/Gold",
-    "size": "s",
-    "price": 49.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-g-core-dry-tech-t-shirt-black-gold/",
-    "previous_price": 49.95
   },
   {
     "shop": "OLB Sports",
@@ -216628,16 +216618,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/1916-fight-gear-bokshandschoenen-lest-we-forget-airborne-mkii/",
     "previous_price": 119.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Stanno",
-    "product": "Stanno Ace MMA Elleboog Beschermer",
-    "size": "l",
-    "price": 16.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/stanno-ace-mma-elleboog-beschermer/",
-    "previous_price": 16.99
   },
   {
     "shop": "OLB Sports",
@@ -219781,16 +219761,6 @@
   },
   {
     "shop": "OLB Sports",
-    "brand": "Rich",
-    "product": "Rich Piana Pre Workout 5150 Kill It Raspberry Mojito",
-    "size": "One Size",
-    "price": 39.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/rich-piana-pre-workout-5150-kill-it-raspberry-mojito/",
-    "previous_price": 39.99
-  },
-  {
-    "shop": "OLB Sports",
     "brand": "Energia",
     "product": "Energia Finger Tape For BJJ 10mm 3X Roll Wit",
     "size": "One Size",
@@ -220057,7 +220027,7 @@
     "price": 109.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/adidas-boksschoenen-box-hog-4-white-silver/",
-    "previous_price": null
+    "previous_price": 109.95
   },
   {
     "shop": "OLB Sports",
@@ -220437,7 +220407,7 @@
     "price": 74.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/adidas-boksschoenen-box-hog-classic-black-white/",
-    "previous_price": null
+    "previous_price": 74.95
   },
   {
     "shop": "OLB Sports",
@@ -220887,7 +220857,7 @@
     "price": 114.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-scheenbeschermers-strike-black-gold/",
-    "previous_price": null
+    "previous_price": 114.95
   },
   {
     "shop": "OLB Sports",
@@ -220907,7 +220877,7 @@
     "price": 139.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-bokshandschoenen-strike-black-gold/",
-    "previous_price": null
+    "previous_price": 139.95
   },
   {
     "shop": "OLB Sports",
@@ -221044,16 +221014,6 @@
     "brand": "Joya",
     "product": "Joya Gear Elite MMA Short Blue",
     "size": "l",
-    "price": 49.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-gear-elite-mma-short-blue/",
-    "previous_price": 49.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Gear Elite MMA Short Blue",
-    "size": "xl",
     "price": 49.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-elite-mma-short-blue/",
@@ -221244,16 +221204,6 @@
     "brand": "Joya",
     "product": "Joya Gear Elite MMA Shirt Blue",
     "size": "xl",
-    "price": 39.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-gear-elite-mma-shirt-blue/",
-    "previous_price": 39.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Gear Elite MMA Shirt Blue",
-    "size": "xxl",
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-elite-mma-shirt-blue/",
@@ -222682,16 +222632,6 @@
   {
     "shop": "OLB Sports",
     "brand": "Adidas",
-    "product": "Adidas Bokshandschoenen Speed 50 Grey/Gold",
-    "size": "16oz",
-    "price": 29.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/adidas-bokshandschoenen-speed-50-grey-gold/",
-    "previous_price": null
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Adidas",
     "product": "Adidas Bokshandschoenen Hybrid 80  Black/White",
     "size": "10oz",
     "price": 39.99,
@@ -223247,7 +223187,7 @@
     "price": 29.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/king-pro-boxing-shirt-kpb-serie-8-black-gold/",
-    "previous_price": null
+    "previous_price": 29.95
   },
   {
     "shop": "OLB Sports",
@@ -223257,7 +223197,7 @@
     "price": 29.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/king-pro-boxing-shirt-kpb-serie-8-black-gold/",
-    "previous_price": null
+    "previous_price": 29.95
   },
   {
     "shop": "OLB Sports",
@@ -223267,7 +223207,7 @@
     "price": 29.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/king-pro-boxing-shirt-kpb-serie-8-black-gold/",
-    "previous_price": null
+    "previous_price": 29.95
   },
   {
     "shop": "OLB Sports",
@@ -223287,7 +223227,7 @@
     "price": 29.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/king-pro-boxing-shirt-kpb-serie-8-black-gold/",
-    "previous_price": null
+    "previous_price": 29.95
   },
   {
     "shop": "OLB Sports",
@@ -223327,7 +223267,7 @@
     "price": 54.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/king-pro-boxing-kickboksbroek-kpb-serie-8-black-gold/",
-    "previous_price": null
+    "previous_price": 54.95
   },
   {
     "shop": "OLB Sports",
@@ -226514,7 +226454,7 @@
     "brand": "Everlast",
     "product": "Everlast Boksschoenen Elite 2 Navy",
     "size": "43",
-    "price": 139.99,
+    "price": 99.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/everlast-boksschoenen-elite-2-navy/",
     "previous_price": 139.99
@@ -228567,7 +228507,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-kickboksbroek-camo-v2-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -228577,7 +228517,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-kickboksbroek-camo-v2-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -228587,7 +228527,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-kickboksbroek-camo-v2-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -228597,7 +228537,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-kickboksbroek-camo-v2-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229127,7 +229067,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-2-zwart-rood/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229147,7 +229087,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-2-zwart-rood/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229157,7 +229097,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-3-zwart-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229167,7 +229107,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-3-zwart-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229177,7 +229117,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-3-zwart-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229197,7 +229137,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-3-zwart-goud/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229207,7 +229147,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-4-wit/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229217,7 +229157,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-4-wit/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229237,7 +229177,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-4-wit/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229267,7 +229207,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-5-roze/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -229277,7 +229217,7 @@
     "price": 39.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboksbroek-tbt-core-5-roze/",
-    "previous_price": null
+    "previous_price": 39.95
   },
   {
     "shop": "OLB Sports",
@@ -232262,6 +232202,36 @@
   {
     "shop": "OLB Sports",
     "brand": "Joya",
+    "product": "Joya Scheenbeschermers Dragon PU Roze",
+    "size": "xs",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-scheenbeschermers-dragon-pu-roze/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Scheenbeschermers Dragon PU Roze",
+    "size": "s",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-scheenbeschermers-dragon-pu-roze/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Scheenbeschermers Dragon PU Roze",
+    "size": "m",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-scheenbeschermers-dragon-pu-roze/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
     "product": "Joya Scheenbeschermers Dragon PU Groen",
     "size": "xxs",
     "price": 34.95,
@@ -232288,6 +232258,16 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-scheenbeschermers-dragon-pu-groen/",
     "previous_price": 34.95
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Scheenbeschermers Dragon PU Groen",
+    "size": "m",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-scheenbeschermers-dragon-pu-groen/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -232784,7 +232764,7 @@
     "brand": "Everlast",
     "product": "Everlast Boksschoenen Elite 2 Red",
     "size": "42",
-    "price": 139.99,
+    "price": 99.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/everlast-boksschoenen-elite-2-red/",
     "previous_price": 139.99
@@ -232794,7 +232774,7 @@
     "brand": "Everlast",
     "product": "Everlast Boksschoenen Elite 2 Red",
     "size": "43",
-    "price": 139.99,
+    "price": 99.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/everlast-boksschoenen-elite-2-red/",
     "previous_price": 139.99
@@ -234432,6 +234412,36 @@
   {
     "shop": "OLB Sports",
     "brand": "Energia",
+    "product": "Energia Fight Wear BJJ GI De Luxe Off White",
+    "size": "a4",
+    "price": 159.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/energia-fight-wear-bjj-gi-de-luxe-off-white/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Energia",
+    "product": "Energia Fight Wear BJJ GI De Luxe Off White",
+    "size": "a2",
+    "price": 159.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/energia-fight-wear-bjj-gi-de-luxe-off-white/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Energia",
+    "product": "Energia Fight Wear BJJ GI De Luxe Black",
+    "size": "a4",
+    "price": 159.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/energia-fight-wear-bjj-gi-de-luxe-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Energia",
     "product": "Energia Fight Wear BJJ GI De Luxe Black",
     "size": "a3",
     "price": 159.95,
@@ -235582,16 +235592,6 @@
   {
     "shop": "OLB Sports",
     "brand": "Rival",
-    "product": "Rival Bokshandschoen RS11V Wit",
-    "size": "16oz",
-    "price": 205.0,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/rival-bokshandschoen-rs11v-wit/",
-    "previous_price": 205.0
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Rival",
     "product": "Rival Bokshandschoen RS11V Rood",
     "size": "14oz",
     "price": 205.0,
@@ -236543,11 +236543,11 @@
     "shop": "OLB Sports",
     "brand": "Opro",
     "product": "Opro Gebitsbeschermer Silver Superior Fit Transparant",
-    "size": "senior",
+    "size": "junior",
     "price": 16.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/opro-gebitsbeschermer-silver-superior-fit-transparant/",
-    "previous_price": 16.99
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -237178,6 +237178,16 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-scheenbeschermers-dragon-pu-goud/",
     "previous_price": 34.95
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Scheenbeschermers Dragon PU Goud",
+    "size": "m",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-scheenbeschermers-dragon-pu-goud/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -238413,6 +238423,16 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Scheenbeschermer Camo V2 Roze",
+    "size": "s",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-scheenbeschermer-camo-v2-roze/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Scheenbeschermer Camo V2 Roze",
     "size": "xs",
     "price": 34.95,
     "in_stock": true,
@@ -239637,7 +239657,7 @@
     "price": 15.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/energia-fight-wear-bjj-band-wit/",
-    "previous_price": null
+    "previous_price": 15.95
   },
   {
     "shop": "OLB Sports",
@@ -240387,7 +240407,7 @@
     "price": 106.0,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-trapkussen-cks/",
-    "previous_price": null
+    "previous_price": 106.0
   },
   {
     "shop": "OLB Sports",
@@ -241133,6 +241153,16 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Bandage Zwart",
+    "size": "350cm",
+    "price": 9.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-bandage-zwart/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Bandage Zwart",
     "size": "450cm",
     "price": 9.99,
     "in_stock": true,
@@ -241503,11 +241533,31 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Junior Kickboksbroek Dragon Groen",
+    "size": "xs",
+    "price": 29.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-junior-kickboksbroek-dragon-groen/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Junior Kickboksbroek Dragon Groen",
     "size": "s",
     "price": 29.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-junior-kickboksbroek-dragon-groen/",
     "previous_price": 29.95
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Junior Kickboksbroek Dragon Groen",
+    "size": "m",
+    "price": 29.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-junior-kickboksbroek-dragon-groen/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -241587,16 +241637,6 @@
     "price": 24.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/xxl-nutrition-whey-delicious-banaan-450gr/",
-    "previous_price": 24.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "XXL",
-    "product": "XXL Nutrition Whey Delicious Cookies &amp; Cream 450gr",
-    "size": "One Size",
-    "price": 24.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/xxl-nutrition-whey-delicious-cookies-cream-450gr/",
     "previous_price": 24.99
   },
   {
@@ -242833,6 +242873,16 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Junior Kickboksbroek Dragon Wit",
+    "size": "xxs",
+    "price": 29.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-junior-kickboksbroek-dragon-wit/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Junior Kickboksbroek Dragon Wit",
     "size": "xs",
     "price": 29.95,
     "in_stock": true,
@@ -242848,6 +242898,16 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-junior-kickboksbroek-dragon-wit/",
     "previous_price": 29.95
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Junior Kickboksbroek Dragon Wit",
+    "size": "m",
+    "price": 29.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-junior-kickboksbroek-dragon-wit/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -244151,26 +244211,6 @@
   },
   {
     "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Bokshandschoen Falcon Zwart",
-    "size": "16oz",
-    "price": 99.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-bokshandschoen-falcon-zwart/",
-    "previous_price": 99.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Bokshandschoen Falcon Zwart",
-    "size": "12oz",
-    "price": 99.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-bokshandschoen-falcon-zwart/",
-    "previous_price": 99.95
-  },
-  {
-    "shop": "OLB Sports",
     "brand": "1916",
     "product": "1916 Trapkussen Pro",
     "size": "One Size",
@@ -244932,16 +244972,6 @@
   {
     "shop": "OLB Sports",
     "brand": "Venum",
-    "product": "Venum Bandage Pink",
-    "size": "One Size",
-    "price": 9.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-bandage-roze-4m/",
-    "previous_price": 9.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
     "product": "Venum Bandage White",
     "size": "One Size",
     "price": 9.95,
@@ -245253,16 +245283,6 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Cool Guard Borstbeschermer Zwart",
-    "size": "s",
-    "price": 44.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-cool-guard-borstbeschermer-zwart/",
-    "previous_price": 44.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Cool Guard Borstbeschermer Zwart",
     "size": "m",
     "price": 44.95,
     "in_stock": true,
@@ -245347,7 +245367,7 @@
     "price": 19.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-camo-t-shirt-camo-2/",
-    "previous_price": null
+    "previous_price": 19.99
   },
   {
     "shop": "OLB Sports",
@@ -245377,7 +245397,7 @@
     "price": 19.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-camo-t-shirt-camo-2/",
-    "previous_price": null
+    "previous_price": 19.99
   },
   {
     "shop": "OLB Sports",
@@ -245518,16 +245538,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-bandage-roze/",
     "previous_price": 9.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Hoofdbeschermer Zwart",
-    "size": "xl",
-    "price": 44.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-hoofdbeschermer-zwart/",
-    "previous_price": 44.95
   },
   {
     "shop": "OLB Sports",
