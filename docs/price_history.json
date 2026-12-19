@@ -988,5 +988,11 @@
     "total_products": 24857,
     "price_drops": 3,
     "new_products": 18
+  },
+  {
+    "date": "2026-12-19",
+    "total_products": 24861,
+    "price_drops": 0,
+    "new_products": 20
   }
 ]
