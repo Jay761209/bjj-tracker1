@@ -3685,7 +3685,7 @@
     "product": "Ground Force Para Bellum V2 Shorts",
     "size": "XXXL",
     "price": 49.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/para-bellum-shorts",
     "previous_price": 49.0
   },
@@ -15365,7 +15365,7 @@
     "product": "Ground Game Bushido 3.0 Rashguard Short Sleeve",
     "size": "XXL",
     "price": 48.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/ground-game-bushido-3-0-rashguard-short-sleeve",
     "previous_price": 48.0
   },
@@ -16965,7 +16965,7 @@
     "product": "Ground Force Rank Rashguard Short Sleeve",
     "size": "M / Purple",
     "price": 47.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/ground-force-rank-rashguard-short-sleeve",
     "previous_price": 47.0
   },
@@ -23718,6 +23718,386 @@
     "in_stock": true,
     "url": "https://bjjfightgear.com/products/defense-soap-bar",
     "previous_price": 7.95
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A00",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A0",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A0L",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A1",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A1L",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A2S",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A2",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A2H",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A2L",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A3",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A3H",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A3L",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Negro",
+    "size": "A4",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-negro",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A00",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A0",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A0L",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A1",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A1L",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A2S",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A2",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A2H",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A2L",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A3",
+    "price": 130.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A3H",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A3L",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Kingz The One V2 Guava- Blanco",
+    "size": "A4",
+    "price": 130.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-the-one-v2-guava-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Verde",
+    "size": "A0",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-verde",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Verde",
+    "size": "A1",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-verde",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Verde",
+    "size": "A1L",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-verde",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Verde",
+    "size": "A2",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-verde",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Verde",
+    "size": "A2L",
+    "price": 160.0,
+    "in_stock": false,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-verde",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Verde",
+    "size": "A3",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-verde",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Blanco",
+    "size": "A0",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Blanco",
+    "size": "A1",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Blanco",
+    "size": "A1L",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Blanco",
+    "size": "A2",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Blanco",
+    "size": "A2L",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-blanco",
+    "previous_price": null
+  },
+  {
+    "shop": "StockBJJ",
+    "brand": "Kingz",
+    "product": "Kimono BJJ (Gi) Born To Rule Gi- Blanco",
+    "size": "A3",
+    "price": 160.0,
+    "in_stock": true,
+    "url": "https://www.stockbjj.com/products/kimono-bjj-gi-born-to-rule-gi-blanco",
+    "previous_price": null
   },
   {
     "shop": "StockBJJ",
@@ -38815,7 +39195,7 @@
     "product": "Kingz Canvas Jacket- Tostado",
     "size": "L",
     "price": 90.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kingz-canvas-jacket-tostado",
     "previous_price": 90.0
   },
@@ -39475,7 +39855,7 @@
     "product": "Meerkatsu Heavenly Obi V2.0- Morado",
     "size": "A0 / Morado",
     "price": 25.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/meerkatsu-heavenly-obi-v2-0-morado",
     "previous_price": 25.0
   },
@@ -39575,7 +39955,7 @@
     "product": "Meerkatsu Heavenly Obi V2.0- Negro",
     "size": "A0 / Negro",
     "price": 25.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/meerkatsu-heavenly-obi-v2-0-negro",
     "previous_price": 25.0
   },
@@ -40995,7 +41375,7 @@
     "product": "Kimono BJJ (Gi) Kingz Kore Youth 2.0. Blanco con cinturón blanco",
     "size": "M0",
     "price": 70.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-kore-youth-2-0-blanco-con-cinturon-blanco",
     "previous_price": 70.0
   },
@@ -49781,30 +50161,10 @@
   },
   {
     "shop": "Fightstyle.nl",
-    "brand": "Super Pro Combat Gear",
-    "product": "Super Pro Scheenbeschermer Kids Wolf",
-    "size": "XXS",
-    "price": 24.95,
-    "in_stock": false,
-    "url": "https://fightstyle.nl/products/super-pro-scheenbeschermer-kids-wolf",
-    "previous_price": 24.95
-  },
-  {
-    "shop": "Fightstyle.nl",
-    "brand": "Super Pro Combat Gear",
-    "product": "Super Pro Scheenbeschermer Kids Wolf",
-    "size": "XS",
-    "price": 24.95,
-    "in_stock": false,
-    "url": "https://fightstyle.nl/products/super-pro-scheenbeschermer-kids-wolf",
-    "previous_price": 24.95
-  },
-  {
-    "shop": "Fightstyle.nl",
     "brand": "Fightstyle",
     "product": "King T-shirt Hatamoto",
     "size": "L",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/king-t-shirt-hatamoto",
     "previous_price": 14.95
@@ -49854,7 +50214,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa Rash Guard Short Sleeve Core Rood",
     "size": "XL",
-    "price": 54.95,
+    "price": 49.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/hayabusa-rash-guard-short-sleeve-core-rood",
     "previous_price": 54.95
@@ -49864,7 +50224,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa Binnenhandschoenen Quick Gel Wraps",
     "size": "M",
-    "price": 16.95,
+    "price": 14.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/hayabusa-binnenhandschoenen-quick-gel-wraps",
     "previous_price": 16.95
@@ -49874,7 +50234,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa Binnenhandschoenen Quick Gel Wraps",
     "size": "XL",
-    "price": 16.95,
+    "price": 14.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/hayabusa-binnenhandschoenen-quick-gel-wraps",
     "previous_price": 16.95
@@ -49884,7 +50244,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Bokshandschoenen Champ Zwart",
     "size": "16 oz",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-bokshandschoenen-champ-zwart-wit",
     "previous_price": 29.95
@@ -49894,7 +50254,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa MMA Shorts Mid-Thigh Apex Ash White",
     "size": "S",
-    "price": 59.95,
+    "price": 49.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/hayabusa-mma-shorts-mid-thigh-apex-ash-white",
     "previous_price": 59.95
@@ -49904,7 +50264,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro T-shirt Zwart",
     "size": "164",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-t-shirt-zwart-kopen",
     "previous_price": 14.95
@@ -49914,7 +50274,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Kickboks Broekje Brave Wit",
     "size": "XS",
-    "price": 24.95,
+    "price": 22.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-kickboks-broekje-brave-wit-zwart",
     "previous_price": 24.95
@@ -49924,7 +50284,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Bokshandschoenen Champ Rood",
     "size": "8 oz",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-bokshandschoenen-champ-rood",
     "previous_price": 29.95
@@ -49934,7 +50294,7 @@
     "brand": "Yokkao",
     "product": "Yokkao Bokshandschoenen Thai Camo Desert",
     "size": "12 oz",
-    "price": 99.95,
+    "price": 94.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/yokkao-bokshandschoenen-thai-camo-desert",
     "previous_price": 99.95
@@ -49944,7 +50304,7 @@
     "brand": "Yokkao",
     "product": "Yokkao Bokshandschoenen Thai Camo Desert",
     "size": "14 oz",
-    "price": 99.95,
+    "price": 94.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/yokkao-bokshandschoenen-thai-camo-desert",
     "previous_price": 99.95
@@ -49994,7 +50354,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle Scheenbeschermers Zwart",
     "size": "S",
-    "price": 19.95,
+    "price": 14.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/fightstyle-scheenbeschermers-zwart",
     "previous_price": 19.95
@@ -50004,7 +50364,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle Scheenbeschermers Zwart",
     "size": "M",
-    "price": 19.95,
+    "price": 14.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/fightstyle-scheenbeschermers-zwart",
     "previous_price": 19.95
@@ -50014,7 +50374,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle Scheenbeschermers Zwart",
     "size": "L",
-    "price": 19.95,
+    "price": 14.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/fightstyle-scheenbeschermers-zwart",
     "previous_price": 19.95
@@ -50022,29 +50382,9 @@
   {
     "shop": "Fightstyle.nl",
     "brand": "Yokkao",
-    "product": "Yokkao Kickboks Broekje Angry Tiger Paars",
-    "size": "S",
-    "price": 44.95,
-    "in_stock": false,
-    "url": "https://fightstyle.nl/products/yokkao-kickboks-broekje-angry-tiger-paars",
-    "previous_price": 44.95
-  },
-  {
-    "shop": "Fightstyle.nl",
-    "brand": "Yokkao",
-    "product": "Yokkao Kickboks Broekje Angry Tiger Paars",
-    "size": "L",
-    "price": 44.95,
-    "in_stock": false,
-    "url": "https://fightstyle.nl/products/yokkao-kickboks-broekje-angry-tiger-paars",
-    "previous_price": 44.95
-  },
-  {
-    "shop": "Fightstyle.nl",
-    "brand": "Yokkao",
     "product": "Yokkao Rashguard Stargame Ottanium",
     "size": "XL",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/yokkao-rashguard-stargame-ottanium",
     "previous_price": 29.95
@@ -50054,7 +50394,7 @@
     "brand": "Yokkao",
     "product": "Yokkao Rashguard Grijs",
     "size": "M",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/yokkao-rashguard-grijs",
     "previous_price": 29.95
@@ -50064,7 +50404,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle T-Shirt Zwart",
     "size": "XXS",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/fightstyle-t-shirt-zwart",
     "previous_price": 14.95
@@ -50074,7 +50414,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle T-Shirt Zwart",
     "size": "XS",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/fightstyle-t-shirt-zwart",
     "previous_price": 14.95
@@ -50084,7 +50424,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle T-Shirt Zwart",
     "size": "S",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/fightstyle-t-shirt-zwart",
     "previous_price": 14.95
@@ -50094,7 +50434,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle T-Shirt Zwart",
     "size": "M",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/fightstyle-t-shirt-zwart",
     "previous_price": 14.95
@@ -50104,7 +50444,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle T-Shirt Zwart",
     "size": "L",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/fightstyle-t-shirt-zwart",
     "previous_price": 14.95
@@ -50114,7 +50454,7 @@
     "brand": "Yokkao",
     "product": "Yokkao Sport Shirt Sharknado Zwart",
     "size": "S",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/yokkao-sport-shirt-sharknado-zwart",
     "previous_price": 29.95
@@ -50124,7 +50464,7 @@
     "brand": "Yokkao",
     "product": "Yokkao Sport Shirt Sharknado Zwart",
     "size": "XL",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/yokkao-sport-shirt-sharknado-zwart",
     "previous_price": 29.95
@@ -50254,7 +50594,7 @@
     "brand": "Athena Fightwear",
     "product": "Athena Kickboks Broekje Paars",
     "size": "XS",
-    "price": 39.95,
+    "price": 34.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/athena-kickboks-broekje-paars",
     "previous_price": 39.95
@@ -50264,7 +50604,7 @@
     "brand": "Athena Fightwear",
     "product": "Athena Kickboks Broekje Paars",
     "size": "S",
-    "price": 39.95,
+    "price": 34.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/athena-kickboks-broekje-paars",
     "previous_price": 39.95
@@ -50274,7 +50614,7 @@
     "brand": "Athena Fightwear",
     "product": "Athena Kickboks Broekje Paars",
     "size": "M",
-    "price": 39.95,
+    "price": 34.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/athena-kickboks-broekje-paars",
     "previous_price": 39.95
@@ -50284,7 +50624,7 @@
     "brand": "Athena Fightwear",
     "product": "Athena Sport BH Thessalia Zwart",
     "size": "S",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/athena-sport-bh-thessalia-zwart",
     "previous_price": 29.95
@@ -50294,7 +50634,7 @@
     "brand": "Rival Boxing Gear",
     "product": "Rival MMA Handschoenen Zwart",
     "size": "S/M",
-    "price": 99.95,
+    "price": 89.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/rival-mma-handschoenen-zwart",
     "previous_price": 99.95
@@ -50304,7 +50644,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Kickboks Broekje Kids Wolf",
     "size": "XXS",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-kickboks-broekje-kids-wolf",
     "previous_price": 29.95
@@ -50314,7 +50654,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Kickboks Broekje Kids Wolf",
     "size": "XS",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-kickboks-broekje-kids-wolf",
     "previous_price": 29.95
@@ -50324,7 +50664,7 @@
     "brand": "Yokkao",
     "product": "Yokkao Scheenbeschermers Matrix Wit",
     "size": "M",
-    "price": 119.95,
+    "price": 99.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/yokkao-scheenbeschermers-matrix-wit",
     "previous_price": 119.95
@@ -50334,7 +50674,7 @@
     "brand": "Yokkao",
     "product": "Yokkao Scheenbeschermers Matrix Wit",
     "size": "L",
-    "price": 119.95,
+    "price": 99.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/yokkao-scheenbeschermers-matrix-wit",
     "previous_price": 119.95
@@ -50344,7 +50684,7 @@
     "brand": "Yokkao",
     "product": "Yokkao MMA Handschoenen Zwart",
     "size": "S/M",
-    "price": 99.95,
+    "price": 89.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/yokkao-mma-handschoenen-zwart",
     "previous_price": 99.95
@@ -50354,7 +50694,7 @@
     "brand": "Yokkao",
     "product": "Yokkao Bokshandschoenen Late Show Groen",
     "size": "12 oz",
-    "price": 124.95,
+    "price": 99.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/yokkao-bokshandschoenen-late-show",
     "previous_price": 124.95
@@ -50364,7 +50704,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa Shorts UFC BJJ Women’s Grappling Zwart Rood",
     "size": "L",
-    "price": 54.95,
+    "price": 49.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/hayabusa-shorts-ufc-bjj-womens-grappling-zwart-rood",
     "previous_price": 54.95
@@ -50374,7 +50714,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa Shorts UFC BJJ Women’s Vale Tudo Zwart Rood",
     "size": "L",
-    "price": 44.95,
+    "price": 39.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/ufc-bjj-womens-vale-tudo-shorts-zwart-rood",
     "previous_price": 44.95
@@ -50404,7 +50744,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle Binnenhandschoenen Zwart",
     "size": "S",
-    "price": 7.95,
+    "price": 6.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/fightstyle-binnenhandschoenen-zwart",
     "previous_price": 7.95
@@ -50414,7 +50754,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle Binnenhandschoenen Zwart",
     "size": "L",
-    "price": 7.95,
+    "price": 6.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/fightstyle-binnenhandschoenen-zwart",
     "previous_price": 7.95
@@ -50424,7 +50764,7 @@
     "brand": "Fightstyle",
     "product": "Fightstyle Binnenhandschoenen Zwart",
     "size": "XL",
-    "price": 7.95,
+    "price": 6.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/fightstyle-binnenhandschoenen-zwart",
     "previous_price": 7.95
@@ -50454,7 +50794,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa Rashguard for Women Short Sleeve Apex Ash Wit",
     "size": "XS",
-    "price": 49.95,
+    "price": 44.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/hayabusa-rash-guard-for-women-short-sleeve-apex-ash-wit",
     "previous_price": 49.95
@@ -50464,7 +50804,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa Rashguard for Women Short Sleeve Apex Ash Wit",
     "size": "S",
-    "price": 49.95,
+    "price": 44.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/hayabusa-rash-guard-for-women-short-sleeve-apex-ash-wit",
     "previous_price": 49.95
@@ -50474,7 +50814,7 @@
     "brand": "Braus Fight",
     "product": "Braus Rashguard Short Sleeve Ranked Wit",
     "size": "S",
-    "price": 34.95,
+    "price": 29.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/braus-rashguard-short-sleeve-ranked-wit",
     "previous_price": 34.95
@@ -50484,7 +50824,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Bokshandschoenen Champ Zwart/Goud",
     "size": "16 oz",
-    "price": 29.95,
+    "price": 24.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-bokshandschoenen-champ-zwart-goud",
     "previous_price": 29.95
@@ -50501,20 +50841,10 @@
   },
   {
     "shop": "Fightstyle.nl",
-    "brand": "Hayabusa Fightwear",
-    "product": "Hayabusa Enkelbeschermers Zwart",
-    "size": "S",
-    "price": 14.95,
-    "in_stock": false,
-    "url": "https://fightstyle.nl/products/hayabusa-enkelbeschermers-zwart",
-    "previous_price": 14.95
-  },
-  {
-    "shop": "Fightstyle.nl",
     "brand": "Everlast",
     "product": "Everlast MMA Broekje Metallic Goud",
     "size": "M",
-    "price": 34.95,
+    "price": 29.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/everlast-mma-shorts-metallic-goud",
     "previous_price": 34.95
@@ -50524,7 +50854,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Combat Gear Kickboks Broekje Stripes Blauw",
     "size": "L",
-    "price": 44.95,
+    "price": 34.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-combat-gear-kickboks-short-stripes-blauw",
     "previous_price": 44.95
@@ -50544,7 +50874,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa Boksschoenen Talon Zwart/Rood",
     "size": "38",
-    "price": 109.95,
+    "price": 99.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/hayabusa-boksschoenen-talon-zwart-rood",
     "previous_price": 109.95
@@ -50554,7 +50884,7 @@
     "brand": "Hayabusa Fightwear",
     "product": "Hayabusa Boksschoenen Talon Zwart/Rood",
     "size": "45",
-    "price": 109.95,
+    "price": 99.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/hayabusa-boksschoenen-talon-zwart-rood",
     "previous_price": 109.95
@@ -50564,7 +50894,7 @@
     "brand": "Everlast",
     "product": "Everlast Fastwraps Evergel Zwart",
     "size": "L",
-    "price": 14.95,
+    "price": 12.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/everlast-fastwraps-evergel-zwart",
     "previous_price": 14.95
@@ -50574,7 +50904,7 @@
     "brand": "Everlast",
     "product": "Everlast Fastwraps Evergel Zwart",
     "size": "XL",
-    "price": 14.95,
+    "price": 12.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/everlast-fastwraps-evergel-zwart",
     "previous_price": 14.95
@@ -50584,7 +50914,7 @@
     "brand": "Booster Fight Gear",
     "product": "Booster Elleboog Beschermers B FORCE EKP",
     "size": "M",
-    "price": 19.95,
+    "price": 14.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/booster-elleboog-beschermers-b-force-ekp",
     "previous_price": 19.95
@@ -50594,7 +50924,7 @@
     "brand": "Booster Fight Gear",
     "product": "Booster Elleboog Beschermers B FORCE EKP",
     "size": "L",
-    "price": 19.95,
+    "price": 14.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/booster-elleboog-beschermers-b-force-ekp",
     "previous_price": 19.95
@@ -50604,47 +50934,17 @@
     "brand": "Booster Fight Gear",
     "product": "Booster Elleboog Beschermers B FORCE EKP",
     "size": "XL",
-    "price": 19.95,
+    "price": 14.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/booster-elleboog-beschermers-b-force-ekp",
     "previous_price": 19.95
-  },
-  {
-    "shop": "Fightstyle.nl",
-    "brand": "Hayabusa Fightwear",
-    "product": "Hayabusa Talon Boksschoenen Zwart",
-    "size": "38",
-    "price": 109.95,
-    "in_stock": true,
-    "url": "https://fightstyle.nl/products/hayabusa-talon-boksschoenen-zwart",
-    "previous_price": 109.95
-  },
-  {
-    "shop": "Fightstyle.nl",
-    "brand": "Hayabusa Fightwear",
-    "product": "Hayabusa Talon Boksschoenen Zwart",
-    "size": "39",
-    "price": 109.95,
-    "in_stock": false,
-    "url": "https://fightstyle.nl/products/hayabusa-talon-boksschoenen-zwart",
-    "previous_price": 109.95
-  },
-  {
-    "shop": "Fightstyle.nl",
-    "brand": "Super Pro Combat Gear",
-    "product": "Super Pro Binnenhandschoenen Met Bandage Roze",
-    "size": "L",
-    "price": 9.95,
-    "in_stock": true,
-    "url": "https://fightstyle.nl/products/super-pro-binnenhandschoenen-met-bandage-roze",
-    "previous_price": 9.95
   },
   {
     "shop": "Fightstyle.nl",
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Binnenhandschoenen Met Bandage Zwart",
     "size": "XL",
-    "price": 9.95,
+    "price": 7.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-binnenhandschoenen-met-bandage-zwart",
     "previous_price": 9.95
@@ -50654,7 +50954,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Enkelbescherming Zwart",
     "size": "XXS",
-    "price": 9.95,
+    "price": 6.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-enkelbescherming-zwart",
     "previous_price": 9.95
@@ -50664,7 +50964,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Enkelbescherming Zwart",
     "size": "M",
-    "price": 9.95,
+    "price": 6.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/super-pro-enkelbescherming-zwart",
     "previous_price": 9.95
@@ -50674,7 +50974,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Enkelbescherming Zwart",
     "size": "XL",
-    "price": 9.95,
+    "price": 6.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/super-pro-enkelbescherming-zwart",
     "previous_price": 9.95
@@ -50684,7 +50984,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Binnenhandschoenen Mexican Wrap Zwart",
     "size": "S",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/super-pro-binnenhandschoenen-mexican-wrap-zwart",
     "previous_price": 14.95
@@ -50694,7 +50994,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Binnenhandschoenen Mexican Wrap Zwart",
     "size": "M",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/super-pro-binnenhandschoenen-mexican-wrap-zwart",
     "previous_price": 14.95
@@ -50704,7 +51004,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Binnenhandschoenen Mexican Wrap Zwart",
     "size": "L",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/super-pro-binnenhandschoenen-mexican-wrap-zwart",
     "previous_price": 14.95
@@ -50714,7 +51014,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Binnenhandschoenen Mexican Wrap Zwart",
     "size": "XL",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-binnenhandschoenen-mexican-wrap-zwart",
     "previous_price": 14.95
@@ -50734,7 +51034,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Compressie Shirt Short Sleeve Thunder Zwart",
     "size": "XXL",
-    "price": 19.95,
+    "price": 14.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-compressie-shirt-short-sleeve-thunder-zwart",
     "previous_price": 19.95
@@ -50744,7 +51044,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro T-shirt Blauw",
     "size": "140",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-t-shirt-blauw",
     "previous_price": 14.95
@@ -50784,7 +51084,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Boxing Shorts Club Rood",
     "size": "XXS",
-    "price": 19.95,
+    "price": 14.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-boxing-shorts-club-rood",
     "previous_price": 19.95
@@ -50794,7 +51094,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro Boxing Shorts Club Zwart",
     "size": "XS",
-    "price": 19.95,
+    "price": 14.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-boxing-shorts-club-zwart",
     "previous_price": 19.95
@@ -50804,7 +51104,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro T-shirt Lion Zwart",
     "size": "164",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-t-shirt-lion-zwart",
     "previous_price": 14.95
@@ -50814,7 +51114,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro T-shirt Lion Grijs",
     "size": "152",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-t-shirt-lion-grijs",
     "previous_price": 14.95
@@ -50824,7 +51124,7 @@
     "brand": "Super Pro Combat Gear",
     "product": "Super Pro T-shirt Lion Grijs",
     "size": "XL",
-    "price": 14.95,
+    "price": 9.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/super-pro-t-shirt-lion-grijs",
     "previous_price": 14.95
@@ -50841,30 +51141,10 @@
   },
   {
     "shop": "Fightstyle.nl",
-    "brand": "Super Pro Combat Gear",
-    "product": "Super Pro Bokshandschoenen Warrior Zwart",
-    "size": "16 oz",
-    "price": 49.95,
-    "in_stock": false,
-    "url": "https://fightstyle.nl/products/super-pro-bokshandschoenen-warrior-zwart-wit",
-    "previous_price": 49.95
-  },
-  {
-    "shop": "Fightstyle.nl",
-    "brand": "Super Pro Combat Gear",
-    "product": "Super Pro Kickboks Broekje Brave Roze",
-    "size": "L",
-    "price": 24.95,
-    "in_stock": false,
-    "url": "https://fightstyle.nl/products/super-pro-kickboks-broekje-brave-zwart-roze",
-    "previous_price": 24.95
-  },
-  {
-    "shop": "Fightstyle.nl",
     "brand": "Booster Fight Gear",
     "product": "Booster Enkelbescherming Blauw",
     "size": "S",
-    "price": 7.95,
+    "price": 6.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/booster-enkelbescherming-blauw",
     "previous_price": 7.95
@@ -50874,7 +51154,7 @@
     "brand": "Booster Fight Gear",
     "product": "Booster Enkelbescherming Blauw",
     "size": "XL",
-    "price": 7.95,
+    "price": 6.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/booster-enkelbescherming-blauw",
     "previous_price": 7.95
@@ -50884,7 +51164,7 @@
     "brand": "Booster Fight Gear",
     "product": "Booster Enkelbescherming Roze",
     "size": "XS",
-    "price": 7.95,
+    "price": 6.95,
     "in_stock": true,
     "url": "https://fightstyle.nl/products/booster-enkelbescherming-roze",
     "previous_price": 7.95
@@ -50894,7 +51174,7 @@
     "brand": "Booster Fight Gear",
     "product": "Booster Enkelbescherming Roze",
     "size": "S",
-    "price": 7.95,
+    "price": 6.95,
     "in_stock": false,
     "url": "https://fightstyle.nl/products/booster-enkelbescherming-roze",
     "previous_price": 7.95
@@ -81725,7 +82005,7 @@
     "product": "Kingz Comp 450 V7 All Black Gi",
     "size": "Black / A4",
     "price": 150.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-comp-450-v7-all-black-gi",
     "previous_price": 150.0
   },
@@ -82705,7 +82985,7 @@
     "product": "Kingz Digital Camo Rash Guard",
     "size": "Camo / M",
     "price": 60.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-digital-camo-rash-guard",
     "previous_price": 60.0
   },
@@ -87065,7 +87345,7 @@
     "product": "Kingz Kore V2 Men's Crewneck",
     "size": "Oliver / XXL",
     "price": 55.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-v2-crewneck",
     "previous_price": 55.0
   },
@@ -95475,7 +95755,7 @@
     "product": "Kingz Casual Rip Stop Men's Gi Pants - Brown",
     "size": "A4 / Brown",
     "price": 60.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/casual-rip-stop-gi-pant-brown",
     "previous_price": 60.0
   },
@@ -116351,6 +116631,66 @@
   },
   {
     "shop": "Fuji Sports",
+    "brand": "FUJI Sports",
+    "product": "BJJ Revolution Hoodie Black",
+    "size": "XS",
+    "price": 55.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/bjj-revolution-hoodie-black",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "FUJI Sports",
+    "product": "BJJ Revolution Hoodie Black",
+    "size": "S",
+    "price": 55.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/bjj-revolution-hoodie-black",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "FUJI Sports",
+    "product": "BJJ Revolution Hoodie Black",
+    "size": "M",
+    "price": 55.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/bjj-revolution-hoodie-black",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "FUJI Sports",
+    "product": "BJJ Revolution Hoodie Black",
+    "size": "L",
+    "price": 55.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/bjj-revolution-hoodie-black",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "FUJI Sports",
+    "product": "BJJ Revolution Hoodie Black",
+    "size": "XL",
+    "price": 55.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/bjj-revolution-hoodie-black",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "FUJI Sports",
+    "product": "BJJ Revolution Hoodie Black",
+    "size": "2XL",
+    "price": 55.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/bjj-revolution-hoodie-black",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
     "brand": "Rilion Gracie",
     "product": "Womens Rilion Gracie Suparaito BJJ Gi Blue",
     "size": "W0",
@@ -117625,7 +117965,7 @@
     "product": "Baseline 2.0 Slim Fit BJJ Gi Black on Black",
     "size": "A2H",
     "price": 99.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/baseline-2-0-slim-fit-bjj-gi-black-on-black",
     "previous_price": 99.95
   },
@@ -118305,7 +118645,7 @@
     "product": "Kids Alliance Essential Flex Lite Shorts",
     "size": "YS",
     "price": 54.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/kids-alliance-essential-flex-lite-shorts",
     "previous_price": 54.0
   },
@@ -118335,7 +118675,7 @@
     "product": "Kids Alliance Essential Flex Lite Short Sleeve Rashguard",
     "size": "YS",
     "price": 56.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/kids-alliance-essential-flex-lite-short-sleeve-rashguard",
     "previous_price": 56.0
   },
@@ -126005,7 +126345,7 @@
     "product": "Heritage Keisho Lightweight BJJ Gi Black",
     "size": "A0",
     "price": 224.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/heritage-keisho-lightweight-bjj-gi-black",
     "previous_price": 224.95
   },
@@ -132755,7 +133095,7 @@
     "product": "Iconic Jiu Jitsu Shirt Black",
     "size": "L",
     "price": 27.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/iconic-jiu-jitsu-shirt-black",
     "previous_price": 27.95
   },
@@ -136105,7 +136445,7 @@
     "product": "Elevate Your Journey Shirt Charcoal",
     "size": "L",
     "price": 27.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/elevate-your-journey-shirt-charcoal",
     "previous_price": 27.95
   },
@@ -165275,7 +165615,7 @@
     "product": "Dojo Outfitters x FUJI Judo Gi Blue",
     "size": "1.5",
     "price": 90.5,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/dojo-outfitters-x-fuji-judo-gi-blue",
     "previous_price": 90.5
   },
@@ -165295,7 +165635,7 @@
     "product": "Dojo Outfitters x FUJI Judo Gi Blue",
     "size": "2.5",
     "price": 90.5,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/dojo-outfitters-x-fuji-judo-gi-blue",
     "previous_price": 90.5
   },
@@ -175875,7 +176215,7 @@
     "product": "USA Judo Single Weave Gi 2.0 Blue",
     "size": "1",
     "price": 89.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/usa-judo-single-weave-gi-2-0-blue",
     "previous_price": 89.95
   },
@@ -175975,7 +176315,7 @@
     "product": "USA Judo Single Weave Gi 2.0 White",
     "size": "1",
     "price": 84.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/usa-judo-single-weave-gi-2-0-white",
     "previous_price": 84.95
   },
@@ -177025,7 +177365,7 @@
     "product": "Dojo Outfitters x FUJI Judo Gi",
     "size": "2",
     "price": 90.5,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/dojo-outfitters-judo-gi",
     "previous_price": 90.5
   },
@@ -179085,7 +179425,7 @@
     "product": "Suparaito BJJ Gi (Unisex Size) Black",
     "size": "A2",
     "price": 159.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/suparaito-bjj-gi-unisex-size-black",
     "previous_price": 159.95
   },
@@ -182895,7 +183235,7 @@
     "product": "Suparaito BJJ Gi Black",
     "size": "A2",
     "price": 159.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/suparaito-bjj-gi-black",
     "previous_price": 159.95
   },
@@ -184225,7 +184565,7 @@
     "product": "Green/Blue Judo Belt",
     "size": "4",
     "price": 14.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/green-blue-judo-belt",
     "previous_price": 14.95
   },
@@ -185725,7 +186065,7 @@
     "product": "Suparaito BJJ Gi (Unisex Size)",
     "size": "A2 / Black",
     "price": 99.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/suparaito-womens-bjj-gi",
     "previous_price": 99.95
   },
@@ -187445,7 +187785,7 @@
     "product": "Suparaito BJJ Gi",
     "size": "A2 / Black",
     "price": 99.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/fuji-suparaito-bjj-gi",
     "previous_price": 99.95
   },
@@ -190715,7 +191055,7 @@
     "product": "Hayabusa Jiu Jitsu Band - Paars",
     "size": "A3",
     "price": 27.99,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-jiu-jitsu-band-paars",
     "previous_price": 27.99
   },
@@ -195255,7 +195595,7 @@
     "product": "Fairtex BS1916 Muay Thai Shorts - Golden Jubilee Luster - camo blauw",
     "size": "M",
     "price": 59.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/fairtex-bs1916-muay-thai-shorts-golden-jubilee-luster-camo-blauw",
     "previous_price": 59.95
   },
@@ -197455,7 +197795,7 @@
     "product": "Hayabusa T3 Bokshandschoenen - Zwart",
     "size": "14 oz",
     "price": 179.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-bokshandschoenen-zwart",
     "previous_price": 179.0
   },
@@ -212375,7 +212715,7 @@
     "product": "King Pro Boxing Revo 9 Kickboks Scheenbeschermers - Wit/Goud",
     "size": "L",
     "price": 74.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/king-pro-boxing-revo-9-kickboks-scheenbeschermers-wit-goud",
     "previous_price": 74.95
   },
@@ -227953,16 +228293,6 @@
     "shop": "OLB Sports",
     "brand": "Venum",
     "product": "Venum Wolf Atak Fightshorts Black/Red",
-    "size": "m",
-    "price": 49.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-wolf-atak-fightshorts-black-red/",
-    "previous_price": 49.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Wolf Atak Fightshorts Black/Red",
     "size": "l",
     "price": 49.95,
     "in_stock": true,
@@ -229317,16 +229647,6 @@
     "price": 39.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-x-mike-tyson-tiger-trainingshort-white-deep-black/",
-    "previous_price": 39.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum X Mike Tyson Tiger Trainingshort Deep Black/Intense Red",
-    "size": "m",
-    "price": 39.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-x-mike-tyson-tiger-trainingshort-deep-black-intense-red/",
     "previous_price": 39.99
   },
   {
@@ -234503,16 +234823,6 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Bokshandschoen Falcon White/Gold",
-    "size": "16oz",
-    "price": 99.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-bokshandschoen-falcon-white-gold/",
-    "previous_price": 99.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Bokshandschoen Falcon White/Gold",
     "size": "12oz",
     "price": 99.95,
     "in_stock": true,
@@ -237573,16 +237883,6 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Gear Scheenbeschermers Strike Black/White",
-    "size": "l",
-    "price": 114.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-gear-scheenbeschermers-strike-black/",
-    "previous_price": 114.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Gear Scheenbeschermers Strike Black/White",
     "size": "xl",
     "price": 114.95,
     "in_stock": true,
@@ -238138,16 +238438,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/king-kickboksbroek-flag-1-grijs/",
     "previous_price": 49.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "King",
-    "product": "King Kickboksbroek KPB Baron Zwart/Rood",
-    "size": "l",
-    "price": 49.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/king-kickboksbroek-kpb-baron-zwart-rood/",
-    "previous_price": 49.99
   },
   {
     "shop": "OLB Sports",
@@ -238734,16 +239024,6 @@
     "brand": "King",
     "product": "King Kickboksbroek KPB Storm 1",
     "size": "m",
-    "price": 49.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/king-kickboksbroek-kpb-storm-1/",
-    "previous_price": 49.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "King",
-    "product": "King Kickboksbroek KPB Storm 1",
-    "size": "l",
     "price": 49.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/king-kickboksbroek-kpb-storm-1/",
@@ -240671,16 +240951,6 @@
   },
   {
     "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Bandage Zwart/Goud 450cm",
-    "size": "One Size",
-    "price": 14.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-bandage-zwart-goud-450cm/",
-    "previous_price": 14.99
-  },
-  {
-    "shop": "OLB Sports",
     "brand": "Energia",
     "product": "Energia Fight Wear Ranked Rashguard Bruin Short Sleeve",
     "size": "m",
@@ -240948,16 +241218,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-enkelkous-ag-thai-rood/",
     "previous_price": 14.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Muay Thai Kickboksbroek Classic Zwart",
-    "size": "s",
-    "price": 41.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-muay-thai-kickboksbroek-classic-zwart/",
-    "previous_price": 41.99
   },
   {
     "shop": "OLB Sports",
@@ -242801,16 +243061,6 @@
   },
   {
     "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Sporttas Trainer Lite EVO Black/Gold",
-    "size": "One Size",
-    "price": 74.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-sporttas-trainer-lite-evo-black-gold/",
-    "previous_price": 74.99
-  },
-  {
-    "shop": "OLB Sports",
     "brand": "XXL",
     "product": "XXL Nutrition Caffeine Booster",
     "size": "One Size",
@@ -244488,16 +244738,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-pads-bfg-thai/",
     "previous_price": 109.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "XXL",
-    "product": "XXL Nutrition Delicious Banaan 1kg",
-    "size": "One Size",
-    "price": 44.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/xxl-nutrition-deliciousi-banaan-1kg/",
-    "previous_price": 44.99
   },
   {
     "shop": "OLB Sports",
@@ -246617,7 +246857,7 @@
     "price": 47.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-challenger-mma-handschoenen-zwart/",
-    "previous_price": null
+    "previous_price": 47.99
   },
   {
     "shop": "OLB Sports",
@@ -246698,16 +246938,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/boost-hoofdbeschermer-bhg-2-zwart/",
     "previous_price": 114.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Booster",
-    "product": "Booster Recon Sporttas Zwart/Wit",
-    "size": "One Size",
-    "price": 59.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/booster-recon-sporttas-zwart-wit/",
-    "previous_price": 59.95
   },
   {
     "shop": "OLB Sports",
@@ -248168,16 +248398,6 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-cool-guard-borstbeschermer-zwart/",
     "previous_price": 44.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Enkelkousje Zwart",
-    "size": "s",
-    "price": 9.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-enkelkousje-zwart/",
-    "previous_price": 9.99
   },
   {
     "shop": "OLB Sports",
