@@ -5045,7 +5045,7 @@
     "product": "Hayabusa Men’s Apex Mid-Thigh Fight Shorts",
     "size": "XL / Black",
     "price": 69.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/hayabusa-men-s-apex-mid-thigh-fight-shorts",
     "previous_price": 69.0
   },
@@ -6965,7 +6965,7 @@
     "product": "Fuji Baseline Grappling Spats V2",
     "size": "M",
     "price": 59.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/fuji-baseline-grappling-spats-v2",
     "previous_price": 59.95
   },
@@ -12715,7 +12715,7 @@
     "product": "Kingz Ultralight 2.0 Jiu Jitsu GI",
     "size": "White / A3",
     "price": 146.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/kingz-ultralight-2-0-jiu-jitsu-gi",
     "previous_price": 146.0
   },
@@ -14295,7 +14295,7 @@
     "product": "Fuji Precision Hybrid MMA Gloves",
     "size": "L",
     "price": 59.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/fuji-precision-hybrid-mma-gloves",
     "previous_price": 59.95
   },
@@ -15795,7 +15795,7 @@
     "product": "Ground Game Samurai 2.0 MMA Shorts",
     "size": "XL",
     "price": 54.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://bjjfightgear.com/products/ground-game-samurai-2-0-mma-shorts",
     "previous_price": 54.0
   },
@@ -24435,7 +24435,7 @@
     "product": "Kimono Kingz Legends Never Die Respect - Negro",
     "size": "A3",
     "price": 180.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-kingz-legends-never-die-respect-negro",
     "previous_price": 180.0
   },
@@ -24665,7 +24665,7 @@
     "product": "Kimono BJJ (Gi) BULLTERRIER Mushin Revival - Navy",
     "size": "A2",
     "price": 185.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-bullterrier-mushin-revival-navy",
     "previous_price": 185.0
   },
@@ -25555,7 +25555,7 @@
     "product": "Kingz Box Hoodie- Gris",
     "size": "L",
     "price": 55.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kingz-box-hoodie-gris",
     "previous_price": 55.0
   },
@@ -26695,7 +26695,7 @@
     "product": "Rashguard Kingz Ranked Performance V3 Long Sleeve - Morado",
     "size": "M",
     "price": 52.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.stockbjj.com/products/rashguard-kingz-ranked-performance-v3-long-sleeve-morado",
     "previous_price": 52.0
   },
@@ -33135,7 +33135,7 @@
     "product": "Crown Patch 5-Panel Strapback Hat - Black",
     "size": "Default Title",
     "price": 30.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/crown-patch-5-panel-strapback-hat-black",
     "previous_price": 30.0
   },
@@ -35855,7 +35855,7 @@
     "product": "Kimono BJJ (Gi) Kingz Kore V2 Women´s -Azul",
     "size": "F1",
     "price": 85.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-kore-v2-women-s-azul-2024-edition",
     "previous_price": 85.0
   },
@@ -39295,7 +39295,7 @@
     "product": "Kingz Convertible Backpack 2.0- Verde",
     "size": "Default Title",
     "price": 110.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://www.stockbjj.com/products/kingz-convertible-backpack-2-0-verde",
     "previous_price": 110.0
   },
@@ -39655,7 +39655,7 @@
     "product": "Kimono BJJ (Gi) Kingz Nanõ 3.0 - Azul",
     "size": "A0",
     "price": 115.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-nano-3-0-azul",
     "previous_price": 115.0
   },
@@ -41505,7 +41505,7 @@
     "product": "Kimono BJJ (Gi) Kingz Kore Youth 2.0. Negro con cinturón blanco",
     "size": "M0000",
     "price": 70.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.stockbjj.com/products/kimono-bjj-gi-kingz-kore-youth-2-0-negro-con-cinturon-blanco",
     "previous_price": 70.0
   },
@@ -43395,7 +43395,7 @@
     "product": "Rashguard Kingz Kore V2 Short Sleeve- Negro",
     "size": "L",
     "price": 40.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://www.stockbjj.com/products/rashguard-kingz-kore-v2-short-sleeve-negro",
     "previous_price": 40.0
   },
@@ -50138,6 +50138,16 @@
     "in_stock": false,
     "url": "https://www.stockbjj.com/products/protector-bucal-shock-doctor-max-gel-trans-clear",
     "previous_price": 19.5
+  },
+  {
+    "shop": "Fightstyle.nl",
+    "brand": "Super Pro Combat Gear",
+    "product": "Super Pro Binnenhandschoenen Met Bandage Roze",
+    "size": "L",
+    "price": 7.95,
+    "in_stock": true,
+    "url": "https://fightstyle.nl/products/super-pro-binnenhandschoenen-met-bandage-roze",
+    "previous_price": null
   },
   {
     "shop": "Fightstyle.nl",
@@ -64375,7 +64385,7 @@
     "product": "Gatame Training Backpack",
     "size": "Grey",
     "price": 69.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/gatame-training-backpack",
     "previous_price": 69.99
   },
@@ -66415,7 +66425,7 @@
     "product": "Womens' Leggings and Sports Bra Bundle",
     "size": "M / L",
     "price": 76.49,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/womens-leggings-and-sports-bra-bundle",
     "previous_price": 76.49
   },
@@ -67905,7 +67915,7 @@
     "product": "Women's No-Gi Sports Bra",
     "size": "L",
     "price": 39.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://goldbjj.com/products/no-gi-sports-bra",
     "previous_price": 39.99
   },
@@ -81115,7 +81125,7 @@
     "product": "Kingz Carabiner Keychain",
     "size": "Black",
     "price": 10.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-carabiner-keychain",
     "previous_price": 10.0
   },
@@ -81125,7 +81135,7 @@
     "product": "Kingz Carabiner Keychain",
     "size": "Brown",
     "price": 10.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-carabiner-keychain",
     "previous_price": 10.0
   },
@@ -81135,7 +81145,7 @@
     "product": "Kingz Lanyard",
     "size": "Black",
     "price": 10.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-lanyard",
     "previous_price": 10.0
   },
@@ -81425,7 +81435,7 @@
     "product": "Kingz Kore Sticker Sheet",
     "size": "Black",
     "price": 9.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-kore-sticker-sheet",
     "previous_price": 9.0
   },
@@ -82515,7 +82525,7 @@
     "product": "Kingz Slide Rash Guard",
     "size": "Black / L",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-slide-rash-guard",
     "previous_price": 60.0
   },
@@ -82765,7 +82775,7 @@
     "product": "Kingz Deep River Rash Guard",
     "size": "Deep River / XL",
     "price": 60.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-deep-river-rash-guard",
     "previous_price": 60.0
   },
@@ -84005,7 +84015,7 @@
     "product": "Kingz The One V2 Guava - Black",
     "size": "Black / A2",
     "price": 130.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-the-one-v2-guava-black",
     "previous_price": 130.0
   },
@@ -84755,7 +84765,7 @@
     "product": "Born to Rule Jiu Jitsu Gi",
     "size": "White / A3L",
     "price": 160.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/born-to-rule-jiu-jitsu-gi",
     "previous_price": 160.0
   },
@@ -84935,7 +84945,7 @@
     "product": "Born to Rule Women's Jiu Jitsu Gi",
     "size": "Black / F1",
     "price": 160.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/born-to-rule-womens-jiu-jitsu-gi",
     "previous_price": 160.0
   },
@@ -98125,7 +98135,7 @@
     "product": "Kingz Casual Men's Gi Shorts - Khaki",
     "size": "A3 / Khaki",
     "price": 45.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/casual-gi-shorts-tan",
     "previous_price": 45.0
   },
@@ -101075,7 +101085,7 @@
     "product": "Kingz Kore V2 Men's BJJ Gi - Black",
     "size": "A0 / Black",
     "price": 85.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-v2-jiu-jitsu-gi-black-2024-edition",
     "previous_price": 85.0
   },
@@ -101155,7 +101165,7 @@
     "product": "Kingz Kore V2 Men's BJJ Gi - Black",
     "size": "A3H / Black",
     "price": 85.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-v2-jiu-jitsu-gi-black-2024-edition",
     "previous_price": 85.0
   },
@@ -101165,7 +101175,7 @@
     "product": "Kingz Kore V2 Men's BJJ Gi - Black",
     "size": "A4 / Black",
     "price": 85.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kore-v2-jiu-jitsu-gi-black-2024-edition",
     "previous_price": 85.0
   },
@@ -101465,7 +101475,7 @@
     "product": "Kingz Nano 3.0 Men's BJJ Gi - Black",
     "size": "A3 / Black",
     "price": 110.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/nano-2-0-jiu-jitsu-gi-black-1",
     "previous_price": 110.0
   },
@@ -101825,7 +101835,7 @@
     "product": "Kingz Gold Label V2 BJJ Belts",
     "size": "A0 / White",
     "price": 18.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/kingz-gold-label-v2-bjj-belts",
     "previous_price": 18.0
   },
@@ -103925,7 +103935,7 @@
     "product": "Kingz Hybrid Women's Grappling Shorts - Sage",
     "size": "XXL",
     "price": 50.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/hybrid-womens-shorts-sage",
     "previous_price": 50.0
   },
@@ -106075,7 +106085,7 @@
     "product": "Terra Womens Rashguard - Soil Edition",
     "size": "XL",
     "price": 40.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/terra-womens-rashguard-soil-edition",
     "previous_price": 40.0
   },
@@ -108105,7 +108115,7 @@
     "product": "Kingz Absolute Premium BJJ Belt",
     "size": "A3 / Blue",
     "price": 30.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kingzeurope.com/products/kingz-performance-belt",
     "previous_price": 30.0
   },
@@ -111055,7 +111065,7 @@
     "product": "Kingz Empowered Women's BJJ Gi - Black",
     "size": "F3 / Black",
     "price": 110.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kingzeurope.com/products/empowered-womens-jiu-jitsu-gi",
     "previous_price": 110.0
   },
@@ -116631,6 +116641,66 @@
   },
   {
     "shop": "Fuji Sports",
+    "brand": "Pedro Sauer",
+    "product": "Kids Pedro Sauer BJJ Academy Gi 2.0 White",
+    "size": "C000",
+    "price": 105.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/kids-pedro-sauer-bjj-academy-gi-2-0-white",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "Pedro Sauer",
+    "product": "Kids Pedro Sauer BJJ Academy Gi 2.0 White",
+    "size": "C00",
+    "price": 105.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/kids-pedro-sauer-bjj-academy-gi-2-0-white",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "Pedro Sauer",
+    "product": "Kids Pedro Sauer BJJ Academy Gi 2.0 White",
+    "size": "C0",
+    "price": 105.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/kids-pedro-sauer-bjj-academy-gi-2-0-white",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "Pedro Sauer",
+    "product": "Kids Pedro Sauer BJJ Academy Gi 2.0 White",
+    "size": "C1",
+    "price": 105.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/kids-pedro-sauer-bjj-academy-gi-2-0-white",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "Pedro Sauer",
+    "product": "Kids Pedro Sauer BJJ Academy Gi 2.0 White",
+    "size": "C2",
+    "price": 105.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/kids-pedro-sauer-bjj-academy-gi-2-0-white",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
+    "brand": "Pedro Sauer",
+    "product": "Kids Pedro Sauer BJJ Academy Gi 2.0 White",
+    "size": "C3",
+    "price": 105.0,
+    "in_stock": true,
+    "url": "https://fujisports.com/products/kids-pedro-sauer-bjj-academy-gi-2-0-white",
+    "previous_price": null
+  },
+  {
+    "shop": "Fuji Sports",
     "brand": "FUJI Sports",
     "product": "BJJ Revolution Hoodie Black",
     "size": "XS",
@@ -116915,7 +116985,7 @@
     "product": "Kids SBG Gold Gorilla Comp Long Sleeve Rashguard",
     "size": "YL",
     "price": 52.5,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/kids-sbg-gold-gorilla-comp-long-sleeve-rashguard",
     "previous_price": 52.5
   },
@@ -116965,7 +117035,7 @@
     "product": "SBG Gold Gorilla Comp Long Sleeve Rashguard",
     "size": "XL",
     "price": 52.5,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/sbg-gold-gorilla-comp-long-sleeve-rashguard",
     "previous_price": 52.5
   },
@@ -119115,7 +119185,7 @@
     "product": "SBG Defend T-Shirt Black",
     "size": "L",
     "price": 27.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/sbg-defend-t-shirt-black",
     "previous_price": 27.0
   },
@@ -121565,7 +121635,7 @@
     "product": "FUJI Grappling Dept. Trucker Hat Black",
     "size": "Default Title",
     "price": 29.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/fuji-grappling-dept-trucker-hat-black",
     "previous_price": 29.95
   },
@@ -123295,7 +123365,7 @@
     "product": "FIAS Sambo Kurtka Jacket Red With Red Belt",
     "size": "2",
     "price": 99.95,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://fujisports.com/products/fias-sambo-kurtka-jacket-red-with-red-belt",
     "previous_price": 99.95
   },
@@ -130822,42 +130892,42 @@
   {
     "shop": "Fuji Sports",
     "brand": "vendor-unknown",
-    "product": "Rilion Gracie Long Sleeve Kids Rashguard Gray",
+    "product": "Kids Rilion Gracie Long Sleeve Rashguard Gray",
     "size": "YS",
     "price": 58.5,
     "in_stock": false,
     "url": "https://fujisports.com/products/rilion-gracie-long-sleeve-kids-rashguard-gray",
-    "previous_price": 58.5
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
     "brand": "vendor-unknown",
-    "product": "Rilion Gracie Long Sleeve Kids Rashguard Gray",
+    "product": "Kids Rilion Gracie Long Sleeve Rashguard Gray",
     "size": "YM",
     "price": 58.5,
     "in_stock": true,
     "url": "https://fujisports.com/products/rilion-gracie-long-sleeve-kids-rashguard-gray",
-    "previous_price": 58.5
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
     "brand": "vendor-unknown",
-    "product": "Rilion Gracie Long Sleeve Kids Rashguard Gray",
+    "product": "Kids Rilion Gracie Long Sleeve Rashguard Gray",
     "size": "YL",
     "price": 58.5,
     "in_stock": true,
     "url": "https://fujisports.com/products/rilion-gracie-long-sleeve-kids-rashguard-gray",
-    "previous_price": 58.5
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
     "brand": "vendor-unknown",
-    "product": "Rilion Gracie Long Sleeve Kids Rashguard Gray",
+    "product": "Kids Rilion Gracie Long Sleeve Rashguard Gray",
     "size": "YXL",
     "price": 58.5,
     "in_stock": true,
     "url": "https://fujisports.com/products/rilion-gracie-long-sleeve-kids-rashguard-gray",
-    "previous_price": 58.5
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
@@ -138695,7 +138765,7 @@
     "product": "Sheepdog Response Flex Lite Rashguard Black",
     "size": "M",
     "price": 46.76,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://fujisports.com/products/sheepdog-response-flex-lite-rashguard-black",
     "previous_price": 46.76
   },
@@ -163702,72 +163772,72 @@
   {
     "shop": "Fuji Sports",
     "brand": "Pedro Sauer",
-    "product": "Pedro Sauer BJJ Academy Gi White - Youth",
+    "product": "Kids Pedro Sauer BJJ Academy Gi White",
     "size": "C0000",
     "price": 85.0,
     "in_stock": true,
     "url": "https://fujisports.com/products/pedro-sauer-bjj-academy-gi-white-youth",
-    "previous_price": 85.0
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
     "brand": "Pedro Sauer",
-    "product": "Pedro Sauer BJJ Academy Gi White - Youth",
+    "product": "Kids Pedro Sauer BJJ Academy Gi White",
     "size": "C000",
     "price": 85.0,
     "in_stock": false,
     "url": "https://fujisports.com/products/pedro-sauer-bjj-academy-gi-white-youth",
-    "previous_price": 85.0
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
     "brand": "Pedro Sauer",
-    "product": "Pedro Sauer BJJ Academy Gi White - Youth",
+    "product": "Kids Pedro Sauer BJJ Academy Gi White",
     "size": "C00",
     "price": 85.0,
     "in_stock": false,
     "url": "https://fujisports.com/products/pedro-sauer-bjj-academy-gi-white-youth",
-    "previous_price": 85.0
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
     "brand": "Pedro Sauer",
-    "product": "Pedro Sauer BJJ Academy Gi White - Youth",
+    "product": "Kids Pedro Sauer BJJ Academy Gi White",
     "size": "C0",
     "price": 85.0,
     "in_stock": false,
     "url": "https://fujisports.com/products/pedro-sauer-bjj-academy-gi-white-youth",
-    "previous_price": 85.0
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
     "brand": "Pedro Sauer",
-    "product": "Pedro Sauer BJJ Academy Gi White - Youth",
+    "product": "Kids Pedro Sauer BJJ Academy Gi White",
     "size": "C1",
     "price": 85.0,
     "in_stock": false,
     "url": "https://fujisports.com/products/pedro-sauer-bjj-academy-gi-white-youth",
-    "previous_price": 85.0
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
     "brand": "Pedro Sauer",
-    "product": "Pedro Sauer BJJ Academy Gi White - Youth",
+    "product": "Kids Pedro Sauer BJJ Academy Gi White",
     "size": "C2",
     "price": 85.0,
     "in_stock": false,
     "url": "https://fujisports.com/products/pedro-sauer-bjj-academy-gi-white-youth",
-    "previous_price": 85.0
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
     "brand": "Pedro Sauer",
-    "product": "Pedro Sauer BJJ Academy Gi White - Youth",
+    "product": "Kids Pedro Sauer BJJ Academy Gi White",
     "size": "C3",
     "price": 85.0,
     "in_stock": true,
     "url": "https://fujisports.com/products/pedro-sauer-bjj-academy-gi-white-youth",
-    "previous_price": 85.0
+    "previous_price": null
   },
   {
     "shop": "Fuji Sports",
@@ -197535,7 +197605,7 @@
     "product": "Hayabusa T3 Bokshandschoenen - Rood / Zwart",
     "size": "14 oz",
     "price": 179.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-bokshandschoenen-rood-zwart",
     "previous_price": 179.0
   },
@@ -197625,7 +197695,7 @@
     "product": "Hayabusa T3 Bokshandschoenen - Special Edition - Groen / Oranje",
     "size": "16 oz",
     "price": 179.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-bokshandschoenen-special-edition-groen-oranje",
     "previous_price": 179.0
   },
@@ -201055,7 +201125,7 @@
     "product": "Hayabusa T3 Hybrid Gloves - 7 oz - Zwart",
     "size": "XL",
     "price": 129.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-hybrid-gloves-7-oz-zwart",
     "previous_price": 129.0
   },
@@ -201085,7 +201155,7 @@
     "product": "Hayabusa T3 LX 4 oz MMA Handschoenen - Vintage",
     "size": "L",
     "price": 149.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t3-lx-4-oz-mma-handschoenen-vintage",
     "previous_price": 149.0
   },
@@ -201555,7 +201625,7 @@
     "product": "Primo Emblem 2.0 Bokshandschoenen - Echt Leer - Zwart",
     "size": "12 oz",
     "price": 141.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/primo-emblem-2-onyx-bokshandschoenen-echt-leer-zwart",
     "previous_price": 141.95
   },
@@ -204645,7 +204715,7 @@
     "product": "Twins Special BGVL 3 Bokshandschoenen - Echt leer - Donkerblauw",
     "size": "14 oz",
     "price": 189.95,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/twins-bokshandschoenen-bgvl-3-echt-leer-donkerblauw",
     "previous_price": 189.95
   },
@@ -211625,7 +211695,7 @@
     "product": "Flow Classic Thai Scheenbeschermers - Zwart",
     "size": "L",
     "price": 99.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/flow-thai-scheenbeschermers-zwart",
     "previous_price": 99.99
   },
@@ -211745,7 +211815,7 @@
     "product": "Hayabusa T360 Bokshandschoenen - Echt Leer - Midnight Black",
     "size": "16 oz",
     "price": 239.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t360-bokshandschoenen-echt-leer-midnight-black",
     "previous_price": 239.0
   },
@@ -211775,7 +211845,7 @@
     "product": "Hayabusa T360 Bokshandschoenen - Echt Leer - Cabernet",
     "size": "16 oz",
     "price": 239.0,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/hayabusa-t360-bokshandschoenen-echt-leer-cabernet",
     "previous_price": 239.0
   },
@@ -212405,7 +212475,7 @@
     "product": "Adidas HVC 2 Boksen- & Worstelschoenen – Zwart",
     "size": "40",
     "price": 65.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/adidas-hvc-2-boksen-worstelschoenen-zwart",
     "previous_price": 65.0
   },
@@ -212415,7 +212485,7 @@
     "product": "Adidas HVC 2 Boksen- & Worstelschoenen – Zwart",
     "size": "40 2/3",
     "price": 65.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/adidas-hvc-2-boksen-worstelschoenen-zwart",
     "previous_price": 65.0
   },
@@ -212425,7 +212495,7 @@
     "product": "Adidas HVC 2 Boksen- & Worstelschoenen – Zwart",
     "size": "41 1/3",
     "price": 65.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/adidas-hvc-2-boksen-worstelschoenen-zwart",
     "previous_price": 65.0
   },
@@ -212435,7 +212505,7 @@
     "product": "Adidas HVC 2 Boksen- & Worstelschoenen – Zwart",
     "size": "42",
     "price": 65.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/adidas-hvc-2-boksen-worstelschoenen-zwart",
     "previous_price": 65.0
   },
@@ -212445,7 +212515,7 @@
     "product": "Adidas HVC 2 Boksen- & Worstelschoenen – Zwart",
     "size": "42 2/3",
     "price": 65.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/adidas-hvc-2-boksen-worstelschoenen-zwart",
     "previous_price": 65.0
   },
@@ -212455,7 +212525,7 @@
     "product": "Adidas HVC 2 Boksen- & Worstelschoenen – Zwart",
     "size": "43 1/3",
     "price": 65.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/adidas-hvc-2-boksen-worstelschoenen-zwart",
     "previous_price": 65.0
   },
@@ -212475,7 +212545,7 @@
     "product": "Adidas HVC 2 Boksen- & Worstelschoenen – Zwart",
     "size": "44 2/3",
     "price": 65.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/adidas-hvc-2-boksen-worstelschoenen-zwart",
     "previous_price": 65.0
   },
@@ -212485,7 +212555,7 @@
     "product": "Adidas HVC 2 Boksen- & Worstelschoenen – Zwart",
     "size": "45 1/3",
     "price": 65.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/adidas-hvc-2-boksen-worstelschoenen-zwart",
     "previous_price": 65.0
   },
@@ -212495,7 +212565,7 @@
     "product": "Adidas HVC 2 Boksen- & Worstelschoenen – Zwart",
     "size": "46",
     "price": 65.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://kickboxing-shop.nl/products/adidas-hvc-2-boksen-worstelschoenen-zwart",
     "previous_price": 65.0
   },
@@ -212955,7 +213025,7 @@
     "product": "Hayabusa Perfect Stretch Handwraps - Zwart - 4,5 meter",
     "size": "Default Title",
     "price": 17.99,
-    "in_stock": true,
+    "in_stock": false,
     "url": "https://kickboxing-shop.nl/products/hayabusa-perfect-stretch-handwraps-zwart-4-5-meter",
     "previous_price": 17.99
   },
@@ -213022,12 +213092,442 @@
   {
     "shop": "OLB Sports",
     "brand": "Venum",
+    "product": "Venum Contender Training Short Long Version Green",
+    "size": "l",
+    "price": 49.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-long-version-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Long Version Green",
+    "size": "m",
+    "price": 49.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-long-version-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Short Version Black",
+    "size": "xxl",
+    "price": 39.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-short-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Short Version Black",
+    "size": "s",
+    "price": 39.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-short-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Short Version Black",
+    "size": "l",
+    "price": 39.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-short-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Short Version Black",
+    "size": "m",
+    "price": 39.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-short-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Short Version Black",
+    "size": "xl",
+    "price": 39.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-short-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Long Version Black",
+    "size": "s",
+    "price": 49.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-long-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Long Version Black",
+    "size": "m",
+    "price": 49.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-long-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Long Version Black",
+    "size": "l",
+    "price": 49.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-long-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Long Version Black",
+    "size": "xl",
+    "price": 49.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-long-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Training Short Long Version Black",
+    "size": "xxl",
+    "price": 49.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-training-short-long-version-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Short Sleeve Rashguard Black/Copper",
+    "size": "l",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-short-sleeve-rashguard-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Short Sleeve Rashguard Black/Copper",
+    "size": "xxl",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-short-sleeve-rashguard-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Short Sleeve Rashguard Black/Copper",
+    "size": "m",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-short-sleeve-rashguard-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Short Sleeve Rashguard Black/Copper",
+    "size": "xl",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-short-sleeve-rashguard-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Short Sleeve Rashguard Green",
+    "size": "xl",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-short-sleeve-rashguard-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Short Sleeve Rashguard Green",
+    "size": "m",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-short-sleeve-rashguard-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Short Sleeve Rashguard Green",
+    "size": "l",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-short-sleeve-rashguard-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Long Sleeve Rashguard Black/Copper",
+    "size": "xl",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-long-sleeve-rashguard-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Long Sleeve Rashguard Black/Copper",
+    "size": "m",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-long-sleeve-rashguard-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Long Sleeve Rashguard Black/Copper",
+    "size": "l",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-long-sleeve-rashguard-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Long Sleeve Rashguard Black/Copper",
+    "size": "xxl",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-long-sleeve-rashguard-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Long Sleeve Rashguard Green",
+    "size": "m",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-long-sleeve-rashguard-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Long Sleeve Rashguard Green",
+    "size": "l",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-long-sleeve-rashguard-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Long Sleeve Rashguard Green",
+    "size": "xl",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-long-sleeve-rashguard-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Green",
+    "size": "xl",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Green",
+    "size": "m",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Green",
+    "size": "l",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black/Copper",
+    "size": "s",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black/Copper",
+    "size": "m",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black/Copper",
+    "size": "xxl",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black/Copper",
+    "size": "l",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black/Copper",
+    "size": "xl",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black",
+    "size": "m",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black",
+    "size": "s",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black",
+    "size": "xxl",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black",
+    "size": "l",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Dry Tech T-Shirt Black",
+    "size": "xl",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-dry-tech-t-shirt-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Fightshort Black/Copper",
+    "size": "xl",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-fightshort-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Fightshort Black/Copper",
+    "size": "s",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-fightshort-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Fightshort Black/Copper",
+    "size": "m",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-fightshort-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
+    "product": "Venum Contender Fightshort Black/Copper",
+    "size": "l",
+    "price": 54.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/venum-contender-fightshort-black-copper/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Venum",
     "product": "Venum Scheenbeschermers Contender 1.5 Black/Copper",
     "size": "l",
     "price": 64.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-scheenbeschermers-contender-1-5-black-copper/",
-    "previous_price": null
+    "previous_price": 64.99
   },
   {
     "shop": "OLB Sports",
@@ -213037,7 +213537,7 @@
     "price": 64.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-scheenbeschermers-contender-1-5-black-copper/",
-    "previous_price": null
+    "previous_price": 64.99
   },
   {
     "shop": "OLB Sports",
@@ -213047,7 +213547,7 @@
     "price": 64.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-scheenbeschermers-contender-1-5-black-copper/",
-    "previous_price": null
+    "previous_price": 64.99
   },
   {
     "shop": "OLB Sports",
@@ -213057,7 +213557,7 @@
     "price": 64.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-scheenbeschermers-contender-1-5-pink/",
-    "previous_price": null
+    "previous_price": 64.99
   },
   {
     "shop": "OLB Sports",
@@ -213067,7 +213567,7 @@
     "price": 64.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-scheenbeschermers-contender-1-5-pink/",
-    "previous_price": null
+    "previous_price": 64.99
   },
   {
     "shop": "OLB Sports",
@@ -213077,7 +213577,7 @@
     "price": 44.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-bokshandschoenen-contender-1-5-pink/",
-    "previous_price": null
+    "previous_price": 44.95
   },
   {
     "shop": "OLB Sports",
@@ -213087,7 +213587,7 @@
     "price": 44.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-bokshandschoenen-contender-1-5-pink/",
-    "previous_price": null
+    "previous_price": 44.95
   },
   {
     "shop": "OLB Sports",
@@ -213097,7 +213597,7 @@
     "price": 44.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-bokshandschoenen-contender-1-5-pink/",
-    "previous_price": null
+    "previous_price": 44.95
   },
   {
     "shop": "OLB Sports",
@@ -213107,7 +213607,7 @@
     "price": 44.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-bokshandschoenen-contender-1-5-black-copper/",
-    "previous_price": null
+    "previous_price": 44.95
   },
   {
     "shop": "OLB Sports",
@@ -213117,7 +213617,7 @@
     "price": 44.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-bokshandschoenen-contender-1-5-black-copper/",
-    "previous_price": null
+    "previous_price": 44.95
   },
   {
     "shop": "OLB Sports",
@@ -213127,7 +213627,7 @@
     "price": 44.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-bokshandschoenen-contender-1-5-black-copper/",
-    "previous_price": null
+    "previous_price": 44.95
   },
   {
     "shop": "OLB Sports",
@@ -213137,7 +213637,7 @@
     "price": 44.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-bokshandschoenen-contender-1-5-black-copper/",
-    "previous_price": null
+    "previous_price": 44.95
   },
   {
     "shop": "OLB Sports",
@@ -213673,16 +214173,6 @@
     "shop": "OLB Sports",
     "brand": "Booster",
     "product": "Booster Scheenbeschermers BSG V9 Black/Yellow",
-    "size": "s",
-    "price": 129.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/booster-scheenbeschermers-bsg-v9-black-yellow/",
-    "previous_price": 129.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Booster",
-    "product": "Booster Scheenbeschermers BSG V9 Black/Yellow",
     "size": "m",
     "price": 129.95,
     "in_stock": true,
@@ -214003,16 +214493,6 @@
     "shop": "OLB Sports",
     "brand": "1916",
     "product": "1916 Fight Gear Hybrid Short Moluccan Fighters  Maroon",
-    "size": "m",
-    "price": 49.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/1916-fight-gear-hybrid-short-moluccan-fighters-maroon/",
-    "previous_price": 49.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "1916",
-    "product": "1916 Fight Gear Hybrid Short Moluccan Fighters  Maroon",
     "size": "l",
     "price": 49.95,
     "in_stock": true,
@@ -214194,16 +214674,6 @@
     "brand": "Venum",
     "product": "Venum Amazonia Reborn T-Shirt black/Grey",
     "size": "m",
-    "price": 29.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-amazonia-reborn-t-shirt-black-grey/",
-    "previous_price": 29.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Amazonia Reborn T-Shirt black/Grey",
-    "size": "l",
     "price": 29.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-amazonia-reborn-t-shirt-black-grey/",
@@ -214694,16 +215164,6 @@
     "brand": "Venum",
     "product": "Venum Attack Short Sleeve Rashguard Black/Gold",
     "size": "m",
-    "price": 49.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-attack-short-sleeve-rashguard-black-gold/",
-    "previous_price": 49.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Attack Short Sleeve Rashguard Black/Gold",
-    "size": "l",
     "price": 49.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-attack-short-sleeve-rashguard-black-gold/",
@@ -216553,16 +217013,6 @@
     "shop": "OLB Sports",
     "brand": "Fairtex",
     "product": "Fairtex Bokshandschoenen FXB BG V2 Black/Pink",
-    "size": "10oz",
-    "price": 169.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/fairtex-bokshandschoenen-fxb-bg-v2-black-pink/",
-    "previous_price": 169.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Fairtex",
-    "product": "Fairtex Bokshandschoenen FXB BG V2 Black/Pink",
     "size": "14oz",
     "price": 169.95,
     "in_stock": true,
@@ -217454,16 +217904,6 @@
     "brand": "Joya",
     "product": "Joya Gear MMA Handschoenen Performance Elite Black",
     "size": "m",
-    "price": 144.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-gear-mma-handschoenen-performance-elite-black/",
-    "previous_price": 144.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Gear MMA Handschoenen Performance Elite Black",
-    "size": "xl",
     "price": 144.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-mma-handschoenen-performance-elite-black/",
@@ -219123,16 +219563,6 @@
     "shop": "OLB Sports",
     "brand": "Venum",
     "product": "Venum G-Core Long Sleeve Rashguard Black/Gold",
-    "size": "l",
-    "price": 54.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-g-core-long-sleeve-rashguard-black-gold/",
-    "previous_price": 54.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum G-Core Long Sleeve Rashguard Black/Gold",
     "size": "xl",
     "price": 54.95,
     "in_stock": true,
@@ -220525,7 +220955,7 @@
     "product": "Booster Kickboks Set War Black/Green",
     "size": "One Size",
     "price": 0.0,
-    "in_stock": false,
+    "in_stock": true,
     "url": "https://olbsports.nl/product/booster-kickboks-set-war-black-green/",
     "previous_price": 0.0
   },
@@ -222692,6 +223122,16 @@
   {
     "shop": "OLB Sports",
     "brand": "Booster",
+    "product": "Booster Bokshandschoenen War Black/Green",
+    "size": "16oz",
+    "price": 79.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bokshandschoenen-war-black-green/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
     "product": "Booster Bokshandschoenen BT Starter Pink",
     "size": "10oz",
     "price": 34.95,
@@ -224803,16 +225243,6 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Gear Elite MMA Shirt Black",
-    "size": "s",
-    "price": 39.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-gear-elite-mma-shirt-black/",
-    "previous_price": 39.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Gear Elite MMA Shirt Black",
     "size": "m",
     "price": 39.95,
     "in_stock": true,
@@ -225411,6 +225841,16 @@
   },
   {
     "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster Bandage Wine Red",
+    "size": "One Size",
+    "price": 11.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bandage-wine-red/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
     "brand": "Adidas",
     "product": "Adidas Boksschoenen Box Hog 2 Wit/Zwart",
     "size": "42",
@@ -225664,16 +226104,6 @@
     "brand": "Twins",
     "product": "Twins Special T-Shirt Tee 02 Black",
     "size": "m",
-    "price": 49.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/twins-special-t-shirt-tee-02-black/",
-    "previous_price": 49.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Twins",
-    "product": "Twins Special T-Shirt Tee 02 Black",
-    "size": "xl",
     "price": 49.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/twins-special-t-shirt-tee-02-black/",
@@ -227931,6 +228361,16 @@
   },
   {
     "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster Boksbandage BPC Turquoise",
+    "size": "One Size",
+    "price": 11.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-boksbandage-bpc-turquoise/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
     "brand": "1916",
     "product": "1916 Fight Gear Glory Rashguard Black",
     "size": "m",
@@ -229841,6 +230281,16 @@
   },
   {
     "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Sporttas Butterfly Junior Goud",
+    "size": "One Size",
+    "price": 34.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-sporttas-butterfly-junior-goud/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
     "brand": "Super",
     "product": "Super Pro Bokshandschoenen Bruiser Zwart",
     "size": "12oz",
@@ -229917,16 +230367,6 @@
     "price": 229.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/1916-fight-gear-premium-elite-body-protector-black/",
-    "previous_price": 229.95
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "1916",
-    "product": "1916 Fight Gear Premium Elite Body Protector Maroon",
-    "size": "One Size",
-    "price": 229.95,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/1916-fight-gear-premium-elite-body-protector-maroon/",
     "previous_price": 229.95
   },
   {
@@ -230514,16 +230954,6 @@
     "brand": "1916",
     "product": "1916 Fight Gear Bokshandschoenen Premium Elite  Black/Black",
     "size": "16oz",
-    "price": 195.0,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/1916-fight-gear-bokshandschoenen-premium-elite-black-black/",
-    "previous_price": 195.0
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "1916",
-    "product": "1916 Fight Gear Bokshandschoenen Premium Elite  Black/Black",
-    "size": "18oz",
     "price": 195.0,
     "in_stock": true,
     "url": "https://olbsports.nl/product/1916-fight-gear-bokshandschoenen-premium-elite-black-black/",
@@ -232892,16 +233322,6 @@
   {
     "shop": "OLB Sports",
     "brand": "Joya",
-    "product": "Joya Gear Scheenbeschermers Performance White/Gold",
-    "size": "l",
-    "price": 159.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-gear-scheenbeschermers-performance-white-gold/",
-    "previous_price": 159.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
     "product": "Joya Gear Scheenbeschermers Performance Lime/Black",
     "size": "l",
     "price": 159.99,
@@ -232924,16 +233344,6 @@
     "brand": "Joya",
     "product": "Joya Gear Scheenbeschermers Performance  Black/Carbon",
     "size": "s",
-    "price": 159.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-gear-scheenbeschermers-performance-black-carbon/",
-    "previous_price": 159.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
-    "product": "Joya Gear Scheenbeschermers Performance  Black/Carbon",
-    "size": "xl",
     "price": 159.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-gear-scheenbeschermers-performance-black-carbon/",
@@ -234852,16 +235262,6 @@
   {
     "shop": "OLB Sports",
     "brand": "Joya",
-    "product": "Joya Gear Bokshandschoenen Performance Velcro Green/Gold",
-    "size": "16oz",
-    "price": 174.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/joya-gear-bokshandschoenen-performance-velcro-green-gold/",
-    "previous_price": 174.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Joya",
     "product": "Joya Gear Bokshandschoenen Performance Velcro Lime/Black",
     "size": "14oz",
     "price": 174.99,
@@ -236322,6 +236722,16 @@
   {
     "shop": "OLB Sports",
     "brand": "Stanno",
+    "product": "Stanno Sporttas San Remo Zwart",
+    "size": "One Size",
+    "price": 30.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/stanno-sporttas-san-remo-zwart/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Stanno",
     "product": "Stanno Prime Trainingshort Black",
     "size": "s",
     "price": 29.99,
@@ -237763,6 +238173,16 @@
     "shop": "OLB Sports",
     "brand": "Joya",
     "product": "Joya Gear Kickboksbroek Essential Zwart/Wit",
+    "size": "l",
+    "price": 39.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/joya-gear-kickboksbroek-essential-zwart-wit/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Joya",
+    "product": "Joya Gear Kickboksbroek Essential Zwart/Wit",
     "size": "xl",
     "price": 39.95,
     "in_stock": true,
@@ -237878,6 +238298,16 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-scheenbeschermers-bsg-v3-zwart-rood/",
     "previous_price": 129.95
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Twins",
+    "product": "Twins Scheenbeschermer SGL 7 Rood",
+    "size": "m",
+    "price": 139.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/twins-scheenbeschermer-sgl-7-rood/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -238657,7 +239087,7 @@
     "price": 7.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-budo-band-blauw/",
-    "previous_price": null
+    "previous_price": 7.95
   },
   {
     "shop": "OLB Sports",
@@ -238687,7 +239117,7 @@
     "price": 7.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-budo-band-wit/",
-    "previous_price": null
+    "previous_price": 7.95
   },
   {
     "shop": "OLB Sports",
@@ -238697,7 +239127,7 @@
     "price": 7.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-budo-band-wit/",
-    "previous_price": 8.95
+    "previous_price": 7.95
   },
   {
     "shop": "OLB Sports",
@@ -238707,7 +239137,7 @@
     "price": 7.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-budo-band-wit/",
-    "previous_price": null
+    "previous_price": 7.95
   },
   {
     "shop": "OLB Sports",
@@ -238717,7 +239147,7 @@
     "price": 7.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-budo-band-wit/",
-    "previous_price": null
+    "previous_price": 7.95
   },
   {
     "shop": "OLB Sports",
@@ -239592,6 +240022,16 @@
   {
     "shop": "OLB Sports",
     "brand": "Opro",
+    "product": "Opro Gebitsbeschermer Gold Ultra Fit Zwart/Goud",
+    "size": "senior",
+    "price": 24.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/opro-gebitsbeschermer-gold-ultra-fit-zwart-goud/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Opro",
     "product": "Opro Gebitsbeschermer Gold Ultra Fit Wit/Goud",
     "size": "senior",
     "price": 24.95,
@@ -239778,6 +240218,16 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/adidas-boksschoenen-box-hog-4-zwart-goud/",
     "previous_price": 94.99
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Adidas",
+    "product": "Adidas Boksschoenen Box-Hog 4 Zwart/Goud",
+    "size": "42-2-3",
+    "price": 94.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/adidas-boksschoenen-box-hog-4-zwart-goud/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -240158,6 +240608,36 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/1916-fight-gear-shirt-glory-grijs/",
     "previous_price": 29.95
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster Bandage BCP White",
+    "size": "One Size",
+    "price": 11.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bandage-bcp-white/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster Bandage BCP Grey",
+    "size": "One Size",
+    "price": 11.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bandage-bcp-grey/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster Bandage Retro Groen/Rood",
+    "size": "One Size",
+    "price": 13.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bandage-retro-groen-rood/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -241098,6 +241578,46 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/energia-fight-wear-rashguard-galaxy/",
     "previous_price": 59.95
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "King",
+    "product": "King Enkelkousen KPB AG Thai Black",
+    "size": "m",
+    "price": 14.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/king-enkelkousen-kpb-ag-thai-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "King",
+    "product": "King Enkelkousen KPB AG Thai Black",
+    "size": "l",
+    "price": 14.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/king-enkelkousen-kpb-ag-thai-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "King",
+    "product": "King Enkelkousen KPB AG Thai Black",
+    "size": "xl",
+    "price": 14.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/king-enkelkousen-kpb-ag-thai-black/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "King",
+    "product": "King Enkelkousen KPB AG Pro Black",
+    "size": "One Size",
+    "price": 19.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/king-enkelkousen-kpb-ag-pro-black/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -243491,16 +244011,6 @@
   },
   {
     "shop": "OLB Sports",
-    "brand": "King",
-    "product": "King Rashguard Stormking 2",
-    "size": "xl",
-    "price": 29.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/king-rashguard-stormking-2/",
-    "previous_price": 29.99
-  },
-  {
-    "shop": "OLB Sports",
     "brand": "XXL",
     "product": "XXL Nutrition Pro 85 Protein Banaan 5kg",
     "size": "One Size",
@@ -243548,6 +244058,26 @@
     "in_stock": true,
     "url": "https://olbsports.nl/product/joya-tok-staal/",
     "previous_price": 24.95
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster BJJ Band Wit",
+    "size": "a2",
+    "price": 16.5,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bjj-band-wit/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster BJJ Band Wit",
+    "size": "a3",
+    "price": 16.5,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bjj-band-wit/",
+    "previous_price": null
   },
   {
     "shop": "OLB Sports",
@@ -245202,6 +245732,36 @@
   {
     "shop": "OLB Sports",
     "brand": "Booster",
+    "product": "Booster Bandage BCP Oranje",
+    "size": "One Size",
+    "price": 11.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bandage-bcp-oranje/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster Bandage Retro Zwart/Goud",
+    "size": "One Size",
+    "price": 13.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bandage-retro-zwart-goud/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
+    "product": "Booster Bandage Retro Blauw/Wit",
+    "size": "One Size",
+    "price": 13.95,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bandage-retro-blauw-wit/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
     "product": "Booster Standaard Springtouw",
     "size": "One Size",
     "price": 7.95,
@@ -245907,16 +246467,6 @@
     "price": 36.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/xxl-nutrition-weight-gainer-strawberry/",
-    "previous_price": 36.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "XXL",
-    "product": "XXL Nutrition Weight Gainer Chocolade 2.5kg",
-    "size": "One Size",
-    "price": 36.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/xxl-nutrition-weight-gainer-chocolade/",
     "previous_price": 36.99
   },
   {
@@ -246632,6 +247182,16 @@
   {
     "shop": "OLB Sports",
     "brand": "Booster",
+    "product": "Booster Bandage Roze",
+    "size": "One Size",
+    "price": 11.99,
+    "in_stock": true,
+    "url": "https://olbsports.nl/product/booster-bandage-roze/",
+    "previous_price": null
+  },
+  {
+    "shop": "OLB Sports",
+    "brand": "Booster",
     "product": "Booster Bandage Zwart",
     "size": "One Size",
     "price": 11.99,
@@ -246647,16 +247207,6 @@
     "price": 11.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/booster-bandage-blauw/",
-    "previous_price": 11.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Booster",
-    "product": "Booster Bandage Rood",
-    "size": "One Size",
-    "price": 11.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/booster-bandage-rood/",
     "previous_price": 11.99
   },
   {
@@ -246794,16 +247344,6 @@
     "brand": "Venum",
     "product": "Venum Challenger MMA Handschoenen Matte/Black",
     "size": "m",
-    "price": 47.99,
-    "in_stock": true,
-    "url": "https://olbsports.nl/product/venum-challenger-mma-handschoenen-zwart/",
-    "previous_price": 47.99
-  },
-  {
-    "shop": "OLB Sports",
-    "brand": "Venum",
-    "product": "Venum Challenger MMA Handschoenen Matte/Black",
-    "size": "l-xl",
     "price": 47.99,
     "in_stock": true,
     "url": "https://olbsports.nl/product/venum-challenger-mma-handschoenen-zwart/",
@@ -247747,7 +248287,7 @@
     "price": 47.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-superhand-zwart/",
-    "previous_price": null
+    "previous_price": 47.95
   },
   {
     "shop": "OLB Sports",
@@ -247797,7 +248337,7 @@
     "price": 70.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-karatepak-allround-zwart/",
-    "previous_price": null
+    "previous_price": 70.95
   },
   {
     "shop": "OLB Sports",
@@ -247847,7 +248387,7 @@
     "price": 26.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-judobroek/",
-    "previous_price": null
+    "previous_price": 26.95
   },
   {
     "shop": "OLB Sports",
@@ -247857,7 +248397,7 @@
     "price": 26.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-judobroek/",
-    "previous_price": null
+    "previous_price": 26.95
   },
   {
     "shop": "OLB Sports",
@@ -247887,7 +248427,7 @@
     "price": 81.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-judo-club-met-schouderlabels/",
-    "previous_price": null
+    "previous_price": 81.95
   },
   {
     "shop": "OLB Sports",
@@ -247897,7 +248437,7 @@
     "price": 81.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-judo-club-met-schouderlabels/",
-    "previous_price": null
+    "previous_price": 81.95
   },
   {
     "shop": "OLB Sports",
@@ -247907,7 +248447,7 @@
     "price": 81.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-judo-club-met-schouderlabels/",
-    "previous_price": null
+    "previous_price": 81.95
   },
   {
     "shop": "OLB Sports",
@@ -247917,7 +248457,7 @@
     "price": 81.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-judo-club-met-schouderlabels/",
-    "previous_price": null
+    "previous_price": 81.95
   },
   {
     "shop": "OLB Sports",
@@ -247937,7 +248477,7 @@
     "price": 81.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-judo-club-wit/",
-    "previous_price": null
+    "previous_price": 81.95
   },
   {
     "shop": "OLB Sports",
@@ -247947,7 +248487,7 @@
     "price": 81.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-judo-club-wit/",
-    "previous_price": null
+    "previous_price": 81.95
   },
   {
     "shop": "OLB Sports",
@@ -247957,7 +248497,7 @@
     "price": 81.95,
     "in_stock": true,
     "url": "https://olbsports.nl/product/matsuru-judo-club-wit/",
-    "previous_price": null
+    "previous_price": 81.95
   },
   {
     "shop": "OLB Sports",
