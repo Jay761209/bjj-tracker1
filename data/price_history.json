@@ -1024,5 +1024,11 @@
     "total_products": 23786,
     "price_drops": 50,
     "new_products": 77
+  },
+  {
+    "date": "2026-12-30",
+    "total_products": 23789,
+    "price_drops": 1,
+    "new_products": 17
   }
 ]
